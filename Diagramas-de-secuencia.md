@@ -2,3 +2,8 @@
 ![DiagramaSecuenciaHU1 (1)](https://github.com/Tabby2109/INF236-2023-2-PAR201-GRUPO-01/assets/141444036/25bc7325-5c1f-4b6d-b431-e00ff62819f4)
 
 El mensaje "OK" denota un mensaje de confirmación que indica que el registro fue almacenado.
+
+* Diagrama de secuencia HU2 (""):
+![HU2](https://github.com/Tabby2109/INF236-2023-2-PAR201-GRUPO-01/assets/141444036/09fe9ee1-94e0-4581-90dd-1d5ef743e195)
+
+El mensaje "OK" denota un mensaje de confirmación que indica que el registro fue almacenado.
