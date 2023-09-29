@@ -3,7 +3,7 @@
 
 El mensaje "OK" denota un mensaje de confirmación que indica que el registro fue almacenado.
 
-* Diagrama de secuencia HU2 ("_Como Médico Imageneólogo, quiero tener un sistema automatizado de registro de horas, para reducir los errores que se generan debido a la naturaleza estática del papel._"):Se busca representar el escenario en el que el Médico Imageneológo esta modificando una hora.
+* Diagrama de secuencia HU2 ("_Como Médico Imageneólogo, quiero tener un sistema automatizado de registro de horas, para reducir los errores que se generan debido a la naturaleza estática del papel._"): Se busca representar el escenario en el que el Médico Imageneológo esta modificando una hora.
 ![HU2](https://github.com/Tabby2109/INF236-2023-2-PAR201-GRUPO-01/assets/141444036/09fe9ee1-94e0-4581-90dd-1d5ef743e195)
 
 El mensaje "OK" denota un mensaje de confirmación que indica que el registro fue almacenado.
