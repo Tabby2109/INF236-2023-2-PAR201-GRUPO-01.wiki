@@ -7,3 +7,5 @@ El mensaje "OK" denota un mensaje de confirmación que indica que el registro fu
 ![HU2](https://github.com/Tabby2109/INF236-2023-2-PAR201-GRUPO-01/assets/141444036/09fe9ee1-94e0-4581-90dd-1d5ef743e195)
 
 El mensaje "OK" denota un mensaje de confirmación que indica que el registro fue almacenado.
+
+* Diagrama de secuencia HU5 ("_Como Médico Imageneólogo, quiero garantizar que el sistema de gestión de citas cumpla con los estándares de seguridad de datos para proteger la información confidencial de los pacientes._")
