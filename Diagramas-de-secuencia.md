@@ -8,4 +8,7 @@ El mensaje "OK" denota un mensaje de confirmación que indica que el registro fu
 
 El mensaje "OK" denota un mensaje de confirmación que indica que el registro fue almacenado.
 
-* Diagrama de secuencia HU5 ("_Como Médico Imageneólogo, quiero garantizar que el sistema de gestión de citas cumpla con los estándares de seguridad de datos para proteger la información confidencial de los pacientes._")
+* Diagrama de secuencia HU5 ("_Como Médico Imageneólogo, quiero garantizar que el sistema de gestión de citas cumpla con los estándares de seguridad de datos para proteger la información confidencial de los pacientes._"): Se busca representar el escenario de inicio sesión (autentificación) de algún miembro del personal administrativo en el sistema. Dicha persona no podrá acceder al sistema hasta que se autentifique correctamente.
+![DiagramaSecuenciaHU5](https://github.com/Tabby2109/INF236-2023-2-PAR201-GRUPO-01/assets/141444036/04814b95-946d-4be6-8445-88dd1fdebdf7)
+
+OBS: DatosCuenta adquiere valor Null cuando al hacer la consulta sobre todos los registros de personal, no se encuentren coincidencias en base los datos entregados.
