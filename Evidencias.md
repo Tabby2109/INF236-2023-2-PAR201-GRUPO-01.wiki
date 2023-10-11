@@ -8,7 +8,9 @@ https://github.com/Tabby2109/INF236-2023-2-PAR201-GRUPO-01/assets/119150243/885f
 
 Funcionamiento de Nicolás Schiaffino:
 
-https://github.com/Tabby2109/INF236-2023-2-PAR201-GRUPO-01/assets/115563015/98a01b1e-a412-4aa9-94c2-2d40f23c1a5c
+https://github.com/Tabby2109/INF236-2023-2-PAR201-GRUPO-01/assets/115563015/937ae337-0634-425c-8f08-0631143fd155
+
+
 
 
 
