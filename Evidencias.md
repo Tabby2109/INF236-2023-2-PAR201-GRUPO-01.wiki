@@ -1,6 +1,12 @@
 Funcionamiento de Jan Jorquera:
 
+Conexión al servidor:
 https://github.com/Tabby2109/INF236-2023-2-PAR201-GRUPO-01/assets/141444036/16fa66cd-05bb-4857-8006-5b82fa5346d4
+
+Frontend por defecto:
+
+https://github.com/Tabby2109/INF236-2023-2-PAR201-GRUPO-01/assets/141444036/b081d274-c7b4-47d2-a219-c3f89d70353a
+
 
 Funcionamiento de Matías Villaverde:
 
