@@ -1,4 +1,4 @@
-**Funcionamiento de Jan Jorquera:**
+# **Funcionamiento de Jan Jorquera:**
 
 Conexión al servidor:
 
@@ -8,11 +8,11 @@ Frontend por defecto:
 
 https://github.com/Tabby2109/INF236-2023-2-PAR201-GRUPO-01/assets/141444036/b081d274-c7b4-47d2-a219-c3f89d70353a
 
-**Funcionamiento de Matías Villaverde:**
+# **Funcionamiento de Matías Villaverde:**
 
 https://github.com/Tabby2109/INF236-2023-2-PAR201-GRUPO-01/assets/119150243/885fdcff-c27f-436e-8694-812cd99a3ff4
 
-**Funcionamiento de Nicolás Schiaffino:**
+# **Funcionamiento de Nicolás Schiaffino:**
 
 https://github.com/Tabby2109/INF236-2023-2-PAR201-GRUPO-01/assets/115563015/937ae337-0634-425c-8f08-0631143fd155
 
