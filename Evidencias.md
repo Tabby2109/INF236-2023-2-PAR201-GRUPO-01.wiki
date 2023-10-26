@@ -10,12 +10,19 @@ https://github.com/Tabby2109/INF236-2023-2-PAR201-GRUPO-01/assets/141444036/b081
 
 # **Funcionamiento de Matías Villaverde:**
 
+Conexión al servidor:
+
 https://github.com/Tabby2109/INF236-2023-2-PAR201-GRUPO-01/assets/119150243/885fdcff-c27f-436e-8694-812cd99a3ff4
+
+Frontend por defecto:
 
 # **Funcionamiento de Nicolás Schiaffino:**
 
+Conexión al servidor:
+
 https://github.com/Tabby2109/INF236-2023-2-PAR201-GRUPO-01/assets/115563015/937ae337-0634-425c-8f08-0631143fd155
 
+Frontend por defecto:
 
 
 
