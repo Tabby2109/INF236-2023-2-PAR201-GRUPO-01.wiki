@@ -16,6 +16,8 @@ https://github.com/Tabby2109/INF236-2023-2-PAR201-GRUPO-01/assets/119150243/885f
 
 Frontend por defecto:
 
+https://github.com/Tabby2109/INF236-2023-2-PAR201-GRUPO-01/assets/119150243/e31b4936-9ce2-4c73-b37f-fe0c91e1263a
+
 # **Funcionamiento de Nicolás Schiaffino:**
 
 Conexión al servidor:
