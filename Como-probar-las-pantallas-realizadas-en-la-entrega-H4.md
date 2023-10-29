@@ -1,5 +1,7 @@
 * Pantalla Inicial: El usuario tiene la opción de loguearse o registrarse en el sistema. Dependiendo del botón que presione, es la pantalla que se desplegará.
 
+![image](https://github.com/Tabby2109/INF236-2023-2-PAR201-GRUPO-01/assets/141444036/320f6203-d4e0-4eb6-8348-2adff031169e)
+
 * Pantalla Login: El usuario se autentifica ingresando su nombre de usuario y contraseña. Si los datos son válidos, se le redirige al menú principal. Si no, se le sigue solicitando sus datos. Por esta entrega, como aún no está implementada la lógica de la base de datos, el único usuario válido es "u" y "c", siendo su nombre y contraseña respectivamente.
 
 * Pantalla Registro: El usuario se registra ingresando su nombre de usuario y contraseña. Luego se le redirige al menú principal. Por esta entrega, como aún no está implementada la lógica de la base de datos, no se almacena dicho usuario en la base de datos, por tanto no se podría loguear luego con los datos anteriormente ingresados.
