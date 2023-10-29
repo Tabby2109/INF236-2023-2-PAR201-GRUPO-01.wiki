@@ -1,3 +1,5 @@
+Todas estas pantallas modelan la interacción que tendría la Secretaria en el sistema, que también podría realizar por ejemplo el Médico Imageneólogo.
+
 * Pantalla Inicial: El usuario tiene la opción de loguearse o registrarse en el sistema. Dependiendo del botón que presione, es la pantalla que se desplegará.
 
 ![image](https://github.com/Tabby2109/INF236-2023-2-PAR201-GRUPO-01/assets/141444036/320f6203-d4e0-4eb6-8348-2adff031169e)
