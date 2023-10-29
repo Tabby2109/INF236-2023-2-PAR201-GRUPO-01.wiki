@@ -8,7 +8,7 @@
 
 * Pantalla Registro: El usuario se registra ingresando su nombre de usuario y contraseña. Luego se le redirige al menú principal. Por esta entrega, como aún no está implementada la lógica de la base de datos, no se almacena dicho usuario en la base de datos, por tanto no se podría loguear luego con los datos anteriormente ingresados.
 
-
+![image](https://github.com/Tabby2109/INF236-2023-2-PAR201-GRUPO-01/assets/141444036/81e6eb2d-4cda-4d7a-8b00-f8e05d6338a8)
 
 * Pantalla Menú Principal: El usuario puede elegir reservar una hora, modificar una hora. Si elige reservar una hora, el puede elegir el día, mes y bloque que se desea que esté disponible, para luego ingresar los datos asociados a dicha hora (los cuales no se almacenan en la base de datos pues aún no está dicha parte). También, el usuario puede elegir modificar una hora (por esta entrega muestra una cita u hora por defecto, pues como aún no esta implementada la lógica de la base de datos, no se pueden mostrar las suficientes horas). Por último, puede elegir cerrar sesión, lo que lo redigirá a la Pantalla Inicial.
 
