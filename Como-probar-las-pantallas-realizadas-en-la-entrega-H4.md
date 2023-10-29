@@ -18,7 +18,7 @@ Todas estas pantallas modelan la interacción que tendría la Secretaria en el s
 
 ![image](https://github.com/Tabby2109/INF236-2023-2-PAR201-GRUPO-01/assets/141444036/ba0117f3-95fa-48f2-8c48-1214678711d7)
 
-* Reserva de hora: El usuario vera un calendario, en donde se podra seleccionar el mes y dia(por default mes actual). Del dia seleccionado se desplegaran todos los bloques disponibles del dia, uno puede seleccionar cualquiera de estos bloques para ver disponibilidad en el, tanto el tipo de examen como el especialista en turno seran mostrados correspondientemente. Esta ultima caracteristica aun esta pendiente en cuanto a implementacion, ya que se espera a tener la base de datos operacional para definir un método de visualizacion apropiado.
+* Reserva de hora: El usuario verá un calendario, en donde se podra seleccionar el mes y dia(por default mes actual). Del dia seleccionado se desplegaran todos los bloques disponibles del dia, uno puede seleccionar cualquiera de estos bloques para ver disponibilidad en el, tanto el tipo de examen como el especialista en turno seran mostrados correspondientemente. Esta ultima caracteristica aun esta pendiente en cuanto a implementacion, ya que se espera a tener la base de datos operacional para definir un método de visualizacion apropiado.
 
 <img width="355" alt="image" src="https://github.com/Tabby2109/INF236-2023-2-PAR201-GRUPO-01/assets/115563015/f1c57ef1-5cf8-4b7f-bb71-de0498aaf251">
 <br>
