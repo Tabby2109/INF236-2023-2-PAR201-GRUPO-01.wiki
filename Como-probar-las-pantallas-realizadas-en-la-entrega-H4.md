@@ -1,4 +1,5 @@
-Todas estas pantallas modelan la interacción que tendría la Secretaria en el sistema, que también podría realizar por ejemplo el Médico Imageneólogo.
+Todas estas pantallas modelan la interacción que tendría la Secretaria en el sistema, que también podría realizar, por ejemplo, el Médico Imageneólogo.
+
 
 * Pantalla Inicial: El usuario tiene la opción de loguearse o registrarse en el sistema. Dependiendo del botón que presione, es la pantalla que se desplegará.
 
