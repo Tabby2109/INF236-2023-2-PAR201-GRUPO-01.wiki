@@ -4,6 +4,14 @@
 
 * Pantalla Login: El usuario se autentifica ingresando su nombre de usuario y contraseña. Si los datos son válidos, se le redirige al menú principal. Si no, se le sigue solicitando sus datos. Por esta entrega, como aún no está implementada la lógica de la base de datos, el único usuario válido es "u" y "c", siendo su nombre y contraseña respectivamente.
 
+![image](https://github.com/Tabby2109/INF236-2023-2-PAR201-GRUPO-01/assets/141444036/061cd5b3-529c-42af-a342-cdb3eda76699)
+
 * Pantalla Registro: El usuario se registra ingresando su nombre de usuario y contraseña. Luego se le redirige al menú principal. Por esta entrega, como aún no está implementada la lógica de la base de datos, no se almacena dicho usuario en la base de datos, por tanto no se podría loguear luego con los datos anteriormente ingresados.
 
+
+
 * Pantalla Menú Principal: El usuario puede elegir reservar una hora, modificar una hora. Si elige reservar una hora, el puede elegir el día, mes y bloque que se desea que esté disponible, para luego ingresar los datos asociados a dicha hora (los cuales no se almacenan en la base de datos pues aún no está dicha parte). También, el usuario puede elegir modificar una hora (por esta entrega muestra una cita u hora por defecto, pues como aún no esta implementada la lógica de la base de datos, no se pueden mostrar las suficientes horas). Por último, puede elegir cerrar sesión, lo que lo redigirá a la Pantalla Inicial.
+
+![image](https://github.com/Tabby2109/INF236-2023-2-PAR201-GRUPO-01/assets/141444036/e53da124-1a51-4eff-ab04-6d4dc1b938e5)
+
+![image](https://github.com/Tabby2109/INF236-2023-2-PAR201-GRUPO-01/assets/141444036/c58f26e4-eac5-4bf0-a3f7-d3e34e94dd35)
