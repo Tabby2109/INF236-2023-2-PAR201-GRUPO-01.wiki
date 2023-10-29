@@ -17,4 +17,5 @@ Todas estas pantallas modelan la interacción que tendría la Secretaria en el s
 
 ![image](https://github.com/Tabby2109/INF236-2023-2-PAR201-GRUPO-01/assets/141444036/e53da124-1a51-4eff-ab04-6d4dc1b938e5)
 
-![image](https://github.com/Tabby2109/INF236-2023-2-PAR201-GRUPO-01/assets/141444036/c58f26e4-eac5-4bf0-a3f7-d3e34e94dd35)
+![image](https://github.com/Tabby2109/INF236-2023-2-PAR201-GRUPO-01/assets/141444036/ba0117f3-95fa-48f2-8c48-1214678711d7)
+
