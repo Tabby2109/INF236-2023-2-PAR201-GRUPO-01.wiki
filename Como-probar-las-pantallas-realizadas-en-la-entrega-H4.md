@@ -18,3 +18,4 @@ Todas estas pantallas modelan la interacción que tendría la Secretaria en el s
 
 ![image](https://github.com/Tabby2109/INF236-2023-2-PAR201-GRUPO-01/assets/141444036/ba0117f3-95fa-48f2-8c48-1214678711d7)
 
+El video que ejemplifica la anterior implementación es el siguiente (se encuentra también en el readme): [Video](https://youtu.be/NQQ-IRNuduo)
