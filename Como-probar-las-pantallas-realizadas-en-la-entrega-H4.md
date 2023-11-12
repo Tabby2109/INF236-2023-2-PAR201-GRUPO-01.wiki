@@ -1,4 +1,4 @@
-Todas estas pantallas modelan la interacción que tendría la Secretaria en el sistema, que también podría realizar, por ejemplo, el Médico Imageneólogo. En estas pantallas, se implementa las HU 2, 3 y 5.
+Todas estas pantallas modelan la interacción que tendría la Secretaria en el sistema, que también podría realizar, por ejemplo, el Médico Imageneólogo. En estas pantallas, se implementa las HU 2 (pantalla para modificar horas), 3 y 5 (pantalla login y registro).
 
 * Pantalla Inicial: El usuario tiene la opción de loguearse o registrarse en el sistema. Dependiendo del botón que presione, es la pantalla que se desplegará.
 
