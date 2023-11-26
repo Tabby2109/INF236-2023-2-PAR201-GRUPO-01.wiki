@@ -8,3 +8,4 @@ Pagina de inicio de nuestra Wiki.
 * [Diagramas de secuencia](Diagramas-de-secuencia)
 * [Evidencias levantamiento del proyecto](Evidencias)
 * [Como probar las pantallas realizadas en la entrega H4](Como-probar-las-pantallas-realizadas-en-la-entrega-H4)
+* [Resultados del proyecto](Resultados-del-proyecto)
