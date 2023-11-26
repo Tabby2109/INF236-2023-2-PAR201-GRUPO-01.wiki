@@ -9,3 +9,5 @@ El proyecto de implementación de historias de usuario y mejoras en el sistema d
 * La implementación de las mejoras no solo ha reemplazado el método antiguo de reserva, sino que también ha mejorado significativamente su usabilidad. Los usuarios experimentan ahora un proceso más intuitivo y eficaz al realizar reservas, lo que se traduce en una mayor satisfacción.
 
 En resumen, el proyecto ha superado las expectativas al lograr una implementación completa, un funcionamiento sin problemas, una eficiencia mejorada y una experiencia de usuario optimizada. Estos éxitos reflejan el compromiso y la competencia del equipo, consolidando el proyecto como un hito positivo en el desarrollo y mejora de sistemas dentro de la organización.
+
+El video que muestra esta entrega es el siguiente: [video](https://www.youtube.com/watch?v=e6HoZtsaeAI) (tambien se encuentra en el readme)
