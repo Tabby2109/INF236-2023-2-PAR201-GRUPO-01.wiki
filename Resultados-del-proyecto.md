@@ -1,4 +1,4 @@
-El proyecto de implementación de historias de usuario y mejoras en el sistema de reservas puede considerarse un éxito rotundo, destacándose por la consecución satisfactoria de sus objetivos y la mejora significativa en la eficiencia operativa. A continuación, se presentan las razones que respaldan esta apreciación:
+El proyecto de implementación de historias de usuario y mejoras en el sistema de reservas puede considerarse un éxito rotundo, destacándose por la realización satisfactoria de sus objetivos y la mejora significativa en la eficiencia operativa. A continuación, se presentan las razones que respaldan esta apreciación:
 
 * Se logró la exitosa implementación de todas las historias de usuario planificadas. Este logro demuestra la capacidad del equipo para comprender y abordar las necesidades del usuario de manera integral.
 * Todas las funcionalidades asociadas a las historias de usuario se encuentran operativas de manera completa. La robustez del sistema es evidente en su capacidad para ejecutar todas las operaciones de manera eficaz y sin fallos.  
