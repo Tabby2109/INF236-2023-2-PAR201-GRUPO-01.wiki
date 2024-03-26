@@ -27,9 +27,15 @@ Los requisitos se encuentran en el estado **cumplido**, pues se satisface todas 
 Las partes interesadas aceptaron y acordaron los requisitos del proyecto (cliente como equipo de trabajo), los cuales fueron cumplidos con éxito. Las HU desarrolladas al principio del proyecto, así como su posterior reflejo y construcción en el proyecto entregado dan cuenta de que los requisitos del proyecto fueron elaborados para cumplir con las necesidades del cliente. Lo anterior fue reflejado y reconocido durante todas las sesiones con el cliente que servían para mostrar avance.
 
 
-![image](https://github.com/Tabby2109/INF236-2023-2-PAR201-GRUPO-01/assets/141444036/629ff770-eeaf-42a3-8906-96ebef6fb590)
+
 
 * **Stakeholders:**
+
+<br>
+
+![image](https://github.com/Tabby2109/INF236-2023-2-PAR201-GRUPO-01/assets/141444036/629ff770-eeaf-42a3-8906-96ebef6fb590)
+
+<br>
 
 El Alpha de stakeholder se encuentran en el estado **satisfecho para el despliegue**, pues se satisface todas las checklist de los estados anteriores y de su propio estado, pero no la del siguiente estado **satisfecho en uso**. 
 El cliente entregó la retroalimentación y los comentarios asociados al proyecto, quedando el proyecto listo para el despliegue, pero sin llegar a la etapa de uso real de éste mismo, donde el cliente entrega la retroalimentación con la puesta en marcha del sistema.
