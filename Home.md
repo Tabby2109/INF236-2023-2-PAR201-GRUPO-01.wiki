@@ -1,5 +1,6 @@
 Pagina de inicio de nuestra Wiki.
 
+Avances desarrollados en Análisis y Diseño de Software:
 * [Readme](https://github.com/Tabby2109/INF236-2023-2-PAR201-GRUPO-01/blob/main/README.md)
 * [Objetivos y criterios de éxito](Objetivos-y-criterios-de-éxito-del-proyecto)
 * [Actores relevantes](Actores-relevantes)
@@ -9,3 +10,7 @@ Pagina de inicio de nuestra Wiki.
 * [Evidencias levantamiento del proyecto](Evidencias)
 * [Como probar las pantallas realizadas en la entrega H4](Como-probar-las-pantallas-realizadas-en-la-entrega-H4)
 * [Resultados del proyecto](Resultados-del-proyecto)
+
+Avances desarrollados en Ingeniería de Software:
+
+* [Retrospectiva](Retrospectiva)
