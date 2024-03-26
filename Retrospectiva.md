@@ -23,7 +23,7 @@ Las partes interesadas aceptaron y acordaron los requisitos del proyecto (client
 
 * **Stakeholders:**
 
-El alpha de stakeholder se encuentran en el estado **satisfecho para el despliegue**, pues se satisface todas las checklist de los estados anteriores y de su propio estado, pero no la del siguiente estado **satisfecho en uso**. 
+El Alpha de stakeholder se encuentran en el estado **satisfecho para el despliegue**, pues se satisface todas las checklist de los estados anteriores y de su propio estado, pero no la del siguiente estado **satisfecho en uso**. 
 El cliente entregó la retroalimentación y los comentarios asociados al proyecto, quedando el proyecto listo para el despliegue, pero sin llegar a la etapa de uso real de éste mismo, donde el cliente entrega la retroalimentación con la puesta en marcha del sistema.
 
 
@@ -32,4 +32,12 @@ El cliente entregó la retroalimentación y los comentarios asociados al proyect
 
 * **Sistema de Software:**
 
-El sistema 
+El Alpha del sistema se encuentra en el estado demostrable, 
+
+
+
+![image](https://github.com/Tabby2109/INF236-2023-2-PAR201-GRUPO-01/assets/141444036/05e90750-1bf8-4b26-992c-73faf70f501d)
+
+* **Trabajo**
+
+El trabajo se encuentra en estado **Concluido**, se logra satisfacer la checklist de todos los estados anteriores, de la misma manera que la del estado Concluido. Quedan solo tareas administrativas tales como mantención, agregar horas disponibles, doctores a la base de datos, entre otras tareas administrativas, por otro lado el resultado del software esta completo, se logró llegar formar un sistema funcional y que permite cumplir con los requisitos propuestos, podríamos decir que los resultados son aceptados y evidencian un trabajo concluido.
