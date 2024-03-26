@@ -55,8 +55,14 @@ El cliente entregó la retroalimentación y los comentarios asociados al proyect
 El Alpha del sistema se encuentra en el estado **demostrable**, pues se cumple la checklist de su estado así como de los estados anteriores. Lo que no se cumple es la existencia de una documentación oficial que muestre paso por paso la forma de uso e instalación del sistema para su eventual puesta en marcha, elemento que posee la checklist del siguiente estado. 
 
 
-![image](https://github.com/Tabby2109/INF236-2023-2-PAR201-GRUPO-01/assets/141444036/05e90750-1bf8-4b26-992c-73faf70f501d)
+<br>
 
 * **Trabajo**
+
+<br>
+
+![image](https://github.com/Tabby2109/INF236-2023-2-PAR201-GRUPO-01/assets/141444036/05e90750-1bf8-4b26-992c-73faf70f501d)
+
+<br>
 
 El trabajo se encuentra en estado **Concluido**, se logra satisfacer la checklist de todos los estados anteriores, de la misma manera que la del estado **Concluido**. Quedan solo tareas administrativas tales como mantención, agregar horas disponibles, doctores a la base de datos, entre otras tareas administrativas, por otro lado el resultado del software esta completo, se logró llegar formar un sistema funcional y que permite cumplir con los requisitos propuestos, podríamos decir que los resultados son aceptados y evidencian un trabajo concluido.
