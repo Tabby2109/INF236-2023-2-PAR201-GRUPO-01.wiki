@@ -32,8 +32,7 @@ El cliente entregó la retroalimentación y los comentarios asociados al proyect
 
 * **Sistema de Software:**
 
-El Alpha del sistema se encuentra en el estado demostrable, 
-
+El Alpha del sistema se encuentra en el estado **demostrable**, pues se cumple la checklist de su estado así como de los estados anteriores. Lo que no se cumple es la existencia de una documentación oficial que muestre paso por paso la forma de uso e instalación del sistema para su eventual puesta en marcha, elemento que posee la checklist del siguiente estado. 
 
 
 ![image](https://github.com/Tabby2109/INF236-2023-2-PAR201-GRUPO-01/assets/141444036/05e90750-1bf8-4b26-992c-73faf70f501d)
