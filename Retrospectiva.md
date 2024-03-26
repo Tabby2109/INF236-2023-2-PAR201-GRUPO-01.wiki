@@ -38,7 +38,7 @@ Las partes interesadas aceptaron y acordaron los requisitos del proyecto (client
 
 <br>
 
-La oportunidad se encuentra en el estado Abordado, pues satisface la checklist del estado y sus anteriores. La oportunidad presentada ha sido abordada y trabajada, mostrando una solución que vale la pena implementar, ya que las partes interesadas han resultado satisfechas con el trabajo realizado y la solución creada. Por otro lado, para pasar a un estado Beneficio acumulado, faltaría obtener beneficios más tangibles de la solución para ver un retorno de la inversión aceptable.
+La oportunidad se encuentra en el estado **Abordado**, pues satisface la checklist del estado y sus anteriores. La oportunidad presentada ha sido abordada y trabajada, mostrando una solución que vale la pena implementar, ya que las partes interesadas han resultado satisfechas con el trabajo realizado y la solución creada. Por otro lado, para pasar a un estado Beneficio acumulado, faltaría obtener beneficios más tangibles de la solución para ver un retorno de la inversión aceptable.
 
 <br>
 
