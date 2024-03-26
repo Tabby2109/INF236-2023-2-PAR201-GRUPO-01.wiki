@@ -57,7 +57,7 @@ El Alpha del sistema se encuentra en el estado **demostrable**, pues se cumple l
 
 <br>
 
-* **Trabajo**
+* **Trabajo:**
 
 <br>
 
