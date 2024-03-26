@@ -25,3 +25,11 @@ Las partes interesadas aceptaron y acordaron los requisitos del proyecto (client
 
 El alpha de stakeholder se encuentran en el estado **satisfecho para el despliegue**, pues se satisface todas las checklist de los estados anteriores y de su propio estado, pero no la del siguiente estado **satisfecho en uso**. 
 El cliente entregó la retroalimentación y los comentarios asociados al proyecto, quedando el proyecto listo para el despliegue, pero sin llegar a la etapa de uso real de éste mismo, donde el cliente entrega la retroalimentación con la puesta en marcha del sistema.
+
+
+
+![image](https://github.com/Tabby2109/INF236-2023-2-PAR201-GRUPO-01/assets/141444036/0db6e6e2-b107-47f1-9e2f-f6cdb5e0a818)
+
+* **Sistema de Software:**
+
+El sistema 
