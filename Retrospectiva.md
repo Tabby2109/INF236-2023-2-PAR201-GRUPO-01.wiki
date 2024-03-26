@@ -80,3 +80,15 @@ El Alpha del sistema se encuentra en el estado **demostrable**, pues se cumple l
 <br>
 
 El trabajo se encuentra en estado **Concluido**, se logra satisfacer la checklist de todos los estados anteriores, de la misma manera que la del estado **Concluido**. Quedan solo tareas administrativas tales como mantención, agregar horas disponibles, doctores a la base de datos, entre otras tareas administrativas, por otro lado el resultado del software esta completo, se logró llegar formar un sistema funcional y que permite cumplir con los requisitos propuestos, se puede decir que los resultados son aceptados y evidencian un trabajo concluido.
+
+<br>
+
+* **Equipo:**
+
+<br>
+
+![image](https://github.com/Tabby2109/INF236-2023-2-PAR201-GRUPO-01/assets/141444036/aed92fd8-6582-4754-9ad3-4b7ed37f7394)
+
+<br>
+
+El equipo se encuentra en el estado de ejecutando/desempeñando, pues cumple apropiadamente con los puntos anteriores de la checklist (sembrado, formado, colaborando). Por otro lado se ajusta apropiadamente a los punto del estado 4. En base regular y consistente se cumplen con los objetivos planteados independiente de cual sea. Se adapta continuamente a cambios y/o nuevos requerimientos que puedan ir surgiendo o manifestandose en la labor. Se abordan los problemas encontrados en el desarrollo y se solucion de acuerdo a los requimientos establecidos de manera que no se detenga el avance. La necesidad de corregir/rehacer y/o retroceder en lo realizado es minimizado, lo que esta hecho no requiere ser cambiado. No se presentan desperdicios de ningun tipo, ni de recursos ni temporales.
