@@ -1,9 +1,9 @@
 Integrantes del grupo para el proyecto:
 
-* Matías Villaverde.
-* Fernando Herrera.
-* Nicolás Schiaffino.
-* Jan Jorquera.
+* Jan Jorquera - Rol: 202104567-8
+* Matías Villaverde - Rol:202173618-2
+* Nicolás Schiaffino - Rol: 202111576-5
+* Fernando Herrera - Rol: 202173559-3
 
 Dicho cambio fue actualizado en el [Readme](https://github.com/Tabby2109/INF236-2023-2-PAR201-GRUPO-01/blob/main/README.md).
 
