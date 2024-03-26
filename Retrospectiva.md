@@ -13,5 +13,6 @@ Estados de los principales Alpha:
 
 * **Requisitos:**
 ![image](https://github.com/Tabby2109/INF236-2023-2-PAR201-GRUPO-01/assets/141444036/3290c2af-f59a-4fd6-a589-31a4a5fe123a)
+
 Los requisitos se encuentran en el estado **cumplido**, pues se satisface todas las checklist de los anteriores estados así como también la del estado **cumplido**. Las partes interesadas aceptaron los requisitos del proyecto (cliente como equipo de trabajo), los cuales fueron concretados con éxito. Las HU desarrolladas al principio del proyecto, así como su posterior reflejo y construcción en el proyecto presentado dan cuenta de que los requisitos del proyecto fueron construidos y elaborados para cumplir con las necesidades del cliente, lo que fue reflejado y reconocido durante las sesiones con éste.
 
