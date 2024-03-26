@@ -11,10 +11,12 @@ El proyecto base a utilizar para este semestre es el desarrollado en el 2023-2 p
 
 Estados de los principales Alpha:
 
-![image](https://github.com/Tabby2109/INF236-2023-2-PAR201-GRUPO-01/assets/141444036/3290c2af-f59a-4fd6-a589-31a4a5fe123a)
+
 
 * **Requisitos:**
-
+<br>
+![image](https://github.com/Tabby2109/INF236-2023-2-PAR201-GRUPO-01/assets/141444036/3290c2af-f59a-4fd6-a589-31a4a5fe123a)
+<br>
 Los requisitos se encuentran en el estado **cumplido**, pues se satisface todas las checklist de los estados anteriores (concebido, acotado, coherente, aceptable, tratado) así como también la del estado **cumplido**. 
 Las partes interesadas aceptaron y acordaron los requisitos del proyecto (cliente como equipo de trabajo), los cuales fueron cumplidos con éxito. Las HU desarrolladas al principio del proyecto, así como su posterior reflejo y construcción en el proyecto entregado dan cuenta de que los requisitos del proyecto fueron elaborados para cumplir con las necesidades del cliente. Lo anterior fue reflejado y reconocido durante todas las sesiones con el cliente que servían para mostrar avance.
 
