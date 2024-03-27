@@ -91,7 +91,7 @@ El trabajo se encuentra en estado **Concluido**, se logra satisfacer la checklis
 
 <br>
 
-El equipo se encuentra en el estado de **ejecutando/desempeñando**, pues cumple apropiadamente con los puntos anteriores de la checklist (sembrado, formado, colaborando). Por otro lado se ajusta apropiadamente a los punto del estado 4. En base regular y consistente se cumplen con los objetivos planteados independiente de cual sea. Se adapta continuamente a cambios que puedan ir surgiendo o manifestándose en la labor. Se abordan los problemas encontrados en el desarrollo y se solución de acuerdo a los requerimientos establecidos de manera que no se detenga el avance. La necesidad de corregir/rehacer y/o retroceder en lo realizado es minimizado, lo que esta hecho no requiere ser cambiado. No se presentan desperdicios de ningún tipo, ni de recursos ni temporales.
+El equipo se encuentra en el estado de **ejecutando/desempeñando**, pues cumple apropiadamente con los puntos anteriores de la checklist (sembrado, formado, colaborando). Por otro lado se ajusta apropiadamente a los punto del estado 4. En base regular y consistente se cumplen con los objetivos planteados independiente de cual sea. Se adapta continuamente a cambios que puedan ir surgiendo o manifestándose en la labor. Se abordan los problemas encontrados en el desarrollo y se solución de acuerdo a los requerimientos establecidos de manera que no se detenga el avance. La necesidad de corregir/rehacer y/o retroceder en lo realizado es minimizado, lo que esta hecho no requiere ser cambiado. No se presentan desperdicios de ningún tipo, ni de recursos ni temporales. No se ajusta a un estado superior pues la misión de éste proyecto aún no se ha concluido.
 
 <br>
 
@@ -103,7 +103,7 @@ El equipo se encuentra en el estado de **ejecutando/desempeñando**, pues cumple
 
 <br>
 
-La forma de trabajo se encuentra en estado **en uso**, esto ya que satisface todas las checklist de la forma de trabajo hasta el estado en uso. El siguiente estado implica que todo el equipo esté usando la forma de trabajo, pero recientemente hemos agregado un nuevo integrante al equipo, el cual debe adaptarse lo más pronto posible. Se utilizan las mismas herramientas por el equipo, regularmente es inspeccionado, la forma de trabajo está adaptada al contexto, las prácticas y la comunicación entre el equipo es retroalimentativa y permiten la colaboración.
+La forma de trabajo se encuentra en estado **en uso**, esto ya que satisface todas las checklist de la forma de trabajo hasta el estado en uso. El siguiente estado implica que todo el equipo esté usando la forma de trabajo, pero recientemente hemos agregado un nuevo integrante al equipo, el cual está adaptándose al proyecto. Por otro lado, se utilizan las mismas herramientas en el equipo, la forma de trabajo es inspeccionada, está adaptada al contexto, las prácticas y la comunicación entre el equipo es retroalimentativa y permiten la colaboración.
 
 <br>
 
