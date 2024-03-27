@@ -66,7 +66,7 @@ El cliente entregó la retroalimentación y los comentarios asociados al proyect
 
 <br>
 
-El Alpha del sistema se encuentra en el estado **demostrable**, pues se cumple la checklist de su estado así como de los estados anteriores. Lo que no se cumple es la existencia de una documentación oficial que muestre paso por paso la forma de uso e instalación del sistema para su eventual puesta en marcha, elemento que posee la checklist del siguiente estado. Por otro lado los demás estados de la checklist se evidencian como las interfaces principales, la integración con el ambiente de trabajo y la arquitectura del software.
+El Alpha del sistema se encuentra en el estado **demostrable**, pues se cumple la checklist de su estado así como de los estados anteriores. Lo que no se cumple es la existencia de una documentación oficial que muestre paso por paso la forma de uso e instalación del sistema para su eventual puesta en marcha, elemento que posee la checklist del siguiente estado. Los demás elementos de la checklist se evidencian como las interfaces principales, la integración con el ambiente de trabajo y la arquitectura del software.
 
 
 <br>
