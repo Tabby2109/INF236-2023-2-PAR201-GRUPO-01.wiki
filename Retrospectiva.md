@@ -95,6 +95,16 @@ El equipo se encuentra en el estado de **ejecutando/desempeñando**, pues cumple
 
 <br>
 
+* **Forma de trabajar:**
+
+<br>
+
+<br>
+
+La forma de trabajo se encuentra en estado en uso, esto ya que satisface todas las checklist de la forma de trabajo hasta en uso, además que de manera limitante el siguiente estado implica que todo el equipo este usando la forma de trabajo y recientemente hemos agregado un nuevo integrante al equipo. Se utilizan las mismas herramientas por el equipo, regularmente es inspeccionado, la forma de trabajo está adaptada al contexto, las prácticas y la comunicación entre el equipo es retroalimentativa y permiten la colaboración.
+
+<br>
+
 Alphas prioritarios:
 
 * Sistema de software: Se considera prioritario este Alpha porque su estado es el que se encuentra menos avanzado (comparándolo con otros Alpha). Consideramos que es importante poseer una documentación oficial, así como una forma de instalar y poner en marcha el software en los dispositivos en los que será usado el proyecto desarrollado, pues es necesario para que los clientes puedan probar por su propia cuenta el proyecto. Como medida concreta se debe realizar un documento que muestre como instalar 
