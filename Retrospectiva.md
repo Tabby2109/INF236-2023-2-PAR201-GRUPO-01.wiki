@@ -103,13 +103,13 @@ El equipo se encuentra en el estado de **ejecutando/desempeñando**, pues cumple
 
 <br>
 
-La forma de trabajo se encuentra en estado en uso, esto ya que satisface todas las checklist de la forma de trabajo hasta en uso, además que de manera limitante el siguiente estado implica que todo el equipo este usando la forma de trabajo y recientemente hemos agregado un nuevo integrante al equipo. Se utilizan las mismas herramientas por el equipo, regularmente es inspeccionado, la forma de trabajo está adaptada al contexto, las prácticas y la comunicación entre el equipo es retroalimentativa y permiten la colaboración.
+La forma de trabajo se encuentra en estado **en uso**, esto ya que satisface todas las checklist de la forma de trabajo hasta en uso, además que de manera limitante el siguiente estado implica que todo el equipo este usando la forma de trabajo y recientemente hemos agregado un nuevo integrante al equipo. Se utilizan las mismas herramientas por el equipo, regularmente es inspeccionado, la forma de trabajo está adaptada al contexto, las prácticas y la comunicación entre el equipo es retroalimentativa y permiten la colaboración.
 
 <br>
 
 Alphas prioritarios:
 
-* Sistema de software: Se considera prioritario este Alpha porque su estado es el que se encuentra menos avanzado (comparándolo con otros Alpha). Consideramos que es importante poseer una documentación oficial, así como una forma de instalar y poner en marcha el software en los dispositivos en los que será usado el proyecto desarrollado, pues es necesario para que los clientes puedan probar por su propia cuenta el proyecto. Como medida concreta se debe realizar un documento que muestre como instalar 
+* Sistema de software: Se considera prioritario este Alpha porque su estado es el que se encuentra menos avanzado (comparándolo con otros Alpha). Consideramos que es importante poseer una documentación oficial, así como una forma de instalar y poner en marcha el software en los dispositivos en los que será usado el proyecto desarrollado, pues es necesario para que los clientes puedan probar por su propia cuenta el proyecto. Como medida concreta se debe realizar un documento que muestre como instalar y como usar las principales funcionalidades.
 
 * Forma de trabajar: Pasar del estado en uso a en su lugar (3 al 4) en formas de trabajar es fundamental. Que la totalidad del equipo tenga acceso a las herramientas utilizadas y que estas sean utilizadas de maneras apropiadas en el desarrollo del proyectos. asimismo cercania al sistema desarrollado como tal es de vital importancia para maximizar los recursos disponibles, no solo esto sino que ademas se dificulta la obtencion de un producto cohesivo, que cumpla con las metas y objetivos establecidos. Por lo mismo, todos los involucrados deber haber inspeccionado, adaptado y entendido lo que se esta realizando, sino se dificulta la obtencion de resultados deseables. 
 Por ende el avance del ALPHA formas de trabajar del estado 3 al 4 es fundamental.
