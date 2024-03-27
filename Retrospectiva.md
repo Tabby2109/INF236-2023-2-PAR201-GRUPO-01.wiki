@@ -103,7 +103,7 @@ El equipo se encuentra en el estado de **ejecutando/desempeñando**, pues cumple
 
 <br>
 
-La forma de trabajo se encuentra en estado **en uso**, esto ya que satisface todas las checklist de la forma de trabajo hasta en uso, además que de manera limitante el siguiente estado implica que todo el equipo este usando la forma de trabajo y recientemente hemos agregado un nuevo integrante al equipo. Se utilizan las mismas herramientas por el equipo, regularmente es inspeccionado, la forma de trabajo está adaptada al contexto, las prácticas y la comunicación entre el equipo es retroalimentativa y permiten la colaboración.
+La forma de trabajo se encuentra en estado **en uso**, esto ya que satisface todas las checklist de la forma de trabajo hasta el estado en uso. El siguiente estado implica que todo el equipo esté usando la forma de trabajo y recientemente hemos agregado un nuevo integrante al equipo, el cual debe adaptarse lo más pronto posible. Se utilizan las mismas herramientas por el equipo, regularmente es inspeccionado, la forma de trabajo está adaptada al contexto, las prácticas y la comunicación entre el equipo es retroalimentativa y permiten la colaboración.
 
 <br>
 
