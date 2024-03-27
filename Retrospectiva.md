@@ -99,6 +99,8 @@ El equipo se encuentra en el estado de **ejecutando/desempeñando**, pues cumple
 
 <br>
 
+![image](https://github.com/Tabby2109/INF236-2023-2-PAR201-GRUPO-01/assets/141444036/9a131952-be87-4eec-a1e1-360ea04ff992)
+
 <br>
 
 La forma de trabajo se encuentra en estado en uso, esto ya que satisface todas las checklist de la forma de trabajo hasta en uso, además que de manera limitante el siguiente estado implica que todo el equipo este usando la forma de trabajo y recientemente hemos agregado un nuevo integrante al equipo. Se utilizan las mismas herramientas por el equipo, regularmente es inspeccionado, la forma de trabajo está adaptada al contexto, las prácticas y la comunicación entre el equipo es retroalimentativa y permiten la colaboración.
