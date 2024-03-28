@@ -134,3 +134,9 @@ Alphas prioritarios:
 
 * **Forma de trabajar**: Pasar del estado en uso a en su lugar (3 al 4) en formas de trabajar es fundamental. Que la totalidad del equipo utilice de manera apropiada las tecnologías en el desarrollo del proyecto. Asimismo cercanía al sistema desarrollado como tal es de vital importancia para maximizar los recursos disponibles, no solo esto sino que además se dificulta la obtención de un producto cohesivo, que cumpla con las metas y objetivos establecidos. Por lo mismo, todos los involucrados deber haber inspeccionado, adaptado y entendido lo que se esta realizando, sino se dificulta la obtención de resultados deseables. Es fundamental que el nuevo integrante del equipo inspeccione y se adapte a la forma de trabajo. 
 El avance del ALPHA formas de trabajar del estado 3 al 4 es fundamental pues todos los miembros del equipo pueden aportar de forma significativa al desarrollo del proyecto.
+
+<br>
+
+Riesgos:
+
+* ------------------- . Éste riesgo afecta a ---------------. El riesgo se encuentra en estado -------------- y algunas medidas de mitigación para el riesgo son ------------------. Su impacto es ------------ y su probabilidad de ocurrencia es ------------------, por tanto corresponde a un riesgo de -------------------- exposición.
