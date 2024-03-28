@@ -77,8 +77,13 @@ El cliente entregó la retroalimentación y los comentarios asociados al proyect
 
 <br>
 
-El Alpha del sistema se encuentra en el estado **demostrable**, pues se cumple la checklist de su estado así como de los estados anteriores. Lo que no se cumple es la existencia de una documentación oficial que muestre paso por paso la forma de uso e instalación del sistema para su eventual puesta en marcha, elemento que posee la checklist del siguiente estado. Los demás elementos de la checklist se evidencian como las interfaces principales, la integración con el ambiente de trabajo y la arquitectura del software.
+El Alpha del sistema se encuentra en el estado **demostrable**, pues se cumple la checklist de su estado así como de los estados anteriores. 
 
+El estado arquitectura seleccionada se cumple pues ---------------------------------------------------------------------------------------------------------------------------- las plataformas de HW a utilizar son identificadas, las tecnologías seleccionadas también (React, Node.js, Javascript, Mongodb), los límites del sistema son conocidos, las decisiones en la organización del sistema fueron realizadas, las decisiones de comprar, construir y reutilizar fueron tomadas (se construye desde "cero" solo con el apoyo de frameworks).
+
+Los elementos de la checklist del estado demostrable pues se evidencian las interfaces principales, la integración con el ambiente de trabajo y la arquitectura del software fue aceptada por el equipo de trabajo.
+
+Lo que no se cumple es la existencia de una documentación oficial que muestre paso por paso la forma de uso e instalación del sistema para su eventual puesta en marcha, elemento que posee la checklist del siguiente estado. Los demás elementos de dicho estado se cumplen, a excepción de la documentación del sistema, el sistema si es operable, su desempeño es aceptable, su funcionalidad ha sido testeada por el equipo de trabajo, el valor añadido del software es claro pues presentaría una mejora sustancial al sistema de reservas del hospital, mayor a los costos de incurrir en su construcción.
 
 <br>
 
