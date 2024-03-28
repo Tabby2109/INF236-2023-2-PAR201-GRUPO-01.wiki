@@ -125,7 +125,13 @@ Quedan solo tareas administrativas tales como mantención, agregar horas disponi
 
 <br>
 
-El equipo se encuentra en el estado de **ejecutando/desempeñando**, pues cumple apropiadamente con los puntos anteriores de la checklist (sembrado, formado, colaborando). Por otro lado se ajusta apropiadamente a los punto del estado 4. En base regular y consistente se cumplen con los objetivos planteados independiente de cual sea. Se adapta continuamente a cambios que puedan ir surgiendo o manifestándose en la labor. Se abordan los problemas encontrados en el desarrollo y se solucionan de acuerdo a los requerimientos establecidos de manera que no se detenga el avance. La necesidad de corregir/rehacer y/o retroceder en lo realizado es minimizado, lo que esta hecho no requiere ser cambiado. No se presentan desperdicios de ningún tipo, ni de recursos ni temporales. No se ajusta a un estado superior pues la misión de éste proyecto aún no se ha concluido.
+El equipo se encuentra en el estado de **ejecutando/desempeñando**, pues cumple apropiadamente con los puntos anteriores de la checklist (sembrado, formado, colaborando). Por otro lado se ajusta apropiadamente a los punto del estado 4. 
+
+El estado **sembrado** se cumple pues la misión y las responsabilidades de cada integrante fueron definidas, las restricciones del problema son conocidas, el nivel de compromiso requerido con el proyecto es claro por todo el equipo.
+
+El estado **formado** se cumple pues los miembros saben los roles que ejerce cada uno, así como el mecanismo de trabajo del equipo 
+
+Para el estado **desempeñando** En base regular y consistente se cumplen con los objetivos planteados independiente de cual sea. Se adapta continuamente a cambios que puedan ir surgiendo o manifestándose en la labor. Se abordan los problemas encontrados en el desarrollo y se solucionan de acuerdo a los requerimientos establecidos de manera que no se detenga el avance. La necesidad de corregir/rehacer y/o retroceder en lo realizado es minimizado, lo que esta hecho no requiere ser cambiado. No se presentan desperdicios de ningún tipo, ni de recursos ni temporales. No se ajusta a un estado superior pues la misión de éste proyecto aún no se ha concluido.
 
 <br>
 
@@ -137,7 +143,14 @@ El equipo se encuentra en el estado de **ejecutando/desempeñando**, pues cumple
 
 <br>
 
-La forma de trabajo se encuentra en estado **en uso**, esto ya que satisface todas las checklist de la forma de trabajo hasta el estado en uso. El siguiente estado implica que todo el equipo esté usando la forma de trabajo, pero recientemente hemos agregado un nuevo integrante al equipo, el cual está adaptándose al proyecto. Los otros elementos de la checklist se cumplen pues se utilizan las mismas herramientas en el equipo, la forma de trabajo es inspeccionada, está adaptada al contexto, las prácticas y la comunicación entre el equipo es retroalimentativa y permiten la colaboración.
+La forma de trabajo se encuentra en estado **en uso**, esto ya que satisface todas las checklist de la forma de trabajo hasta el estado en uso. 
+
+El estado **principios establecidos** se cumple ya que el equipo acordó los principios de apoyo, los stakeholders están de acuerdo con los principios, las herramientas necesarias han sido acordadas, se ha definido el enfoque del proyecto y su contexto operacional, es de conocimiento las prácticas y herramientas a utilizar.
+ 
+El estado **fundación** se cumple ya que las herramientas y prácticas han sido seleccionadas, practicas necesarias para partir están realizadas, se comprenden las brechas entre la forma de trabajar y la forma de trabajar necesaria, se tiene conocimiento de las brechas de capacidad y existe una forma integrada de trabajo.
+
+
+El siguiente estado implica que todo el equipo esté usando la forma de trabajo, pero recientemente hemos agregado un nuevo integrante al equipo, el cual está adaptándose al proyecto. Los otros elementos de la checklist se cumplen pues se utilizan las mismas herramientas en el equipo, la forma de trabajo es inspeccionada, está adaptada al contexto, las prácticas y la comunicación entre el equipo es retroalimentativa y permiten la colaboración.
 
 <br>
 
