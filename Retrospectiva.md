@@ -129,7 +129,9 @@ El equipo se encuentra en el estado de **ejecutando/desempeñando**, pues cumple
 
 El estado **sembrado** se cumple pues la misión y las responsabilidades de cada integrante fueron definidas, las restricciones del problema son conocidas, el nivel de compromiso requerido con el proyecto es claro por todo el equipo.
 
-El estado **formado** se cumple pues los miembros saben los roles que ejerce cada uno, así como el mecanismo de trabajo del equipo 
+El estado **formado** se cumple pues los miembros saben los roles y responsabilidades que tiene cada uno, así como el mecanismo de trabajo del equipo. Todos los integrantes del equipo están comprometidos con el equipo.
+
+El estado **colaborando** se cumple pues se trabaja como unidad, los miembros se conocen (los integrantes del equipo han trabajado juntos en anteriores proyectos), la comunicación es abierta entre todas las partes y el equipo está centrado en el proyecto.
 
 Para el estado **desempeñando** En base regular y consistente se cumplen con los objetivos planteados independiente de cual sea. Se adapta continuamente a cambios que puedan ir surgiendo o manifestándose en la labor. Se abordan los problemas encontrados en el desarrollo y se solucionan de acuerdo a los requerimientos establecidos de manera que no se detenga el avance. La necesidad de corregir/rehacer y/o retroceder en lo realizado es minimizado, lo que esta hecho no requiere ser cambiado. No se presentan desperdicios de ningún tipo, ni de recursos ni temporales. No se ajusta a un estado superior pues la misión de éste proyecto aún no se ha concluido.
 
