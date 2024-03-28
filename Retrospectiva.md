@@ -116,11 +116,11 @@ Lo que no se cumple es la existencia de una documentación oficial que muestre p
 El trabajo se encuentra en estado **Bajo Control**, se logra satisfacer la checklist de todos los estados anteriores, de la misma manera que la del estado **Bajo Control**. 
 
 El estado **iniciado** se cumple ya que los requerimientos y restricciones del proyecto son claros y funcionales, el inicio del trabajo está definido, los stakeholder han aceptado el proyecto y las prioridades del proyecto son claras.
- 
+
 El estado **preparado** se cumple ya que el comité de trabajo ha sido organizado, se maneja la cantidad de recursos a usar y el riesgo de exposición, se ha establecido un criterio para abordar el proyecto, proyecto listo para comenzar a desarrollarse. Las tareas fueron identificadas, priorizadas y asignadas, se ha puesto el plan de desarrollo en marcha, el equipo está listo para comenzar a trabajar y los puntos de integración están definidos.
- 
+
 El estado **started** se cumple ya que el desarrollo ya ha sido iniciado, el progreso del proyecto y sus avances es monitoreado, por otro lado se ha acordado la definición de trabajo realizado y las tareas asignadas a el equipo están teniendo progreso.
- 
+
 El estado **bajo control** se cumple ya que las tareas han sido completadas, están los trabajos no planeados bajo control, los riesgos iniciales están bajo control,  el progreso del proyecto ha ido de acuerdo a lo programado, todo problema o tarea está bajo control.
 
 Quedan solo tareas administrativas tales como mantención, agregar horas disponibles, doctores a la base de datos, entre otras tareas administrativas, por otro lado el resultado del software esta completo, se logró llegar formar un sistema funcional y que permite cumplir con los requisitos propuestos, se puede decir que los resultados son aceptados y evidencian un trabajo **Bajo Control**.
