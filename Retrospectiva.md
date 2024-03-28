@@ -66,11 +66,11 @@ El Alpha de stakeholder se encuentran en el estado **satisfecho para el desplieg
 
 El estado reconocido se cumple pues las responsabilidades fueron definidas, las partes interesadas y los grupos interesados clave fueron identificados correctamente.
 
-El estado representado se cumple pues las responsabilidades fueron acordadas, la forma de trabajo es apoyada y respetada por el equipo de trabajo, el enfoque de colaboración y distribución de trabajo fue acordado desde el primer momento. El representante del equipo fue seleccionado y es Jan Jorquera, miembro de éste equipo de trabajo, pues fue el que asistió a todas las sesiones con el cliente aclarando y respondiendo sus inquietudes. Al ser un proyecto pequeño no es necesario contratar mas personal.
+El estado representado se cumple pues las responsabilidades fueron acordadas, la forma de trabajo es apoyada y respetada por el equipo de trabajo, el enfoque de colaboración y distribución de trabajo fue acordado desde el primer momento.
 
-El estado involucrado se cumple pues el representante asiste al equipo (es parte del mismo), la retroalimentación es entregada de forma oportuna por parte del cliente y los cambios son comunicados y mostrados apropiadamente al cliente (en cada sesión mostrando el estado de avance al cliente).
+El estado involucrado se cumple pues la retroalimentación es entregada de forma oportuna por parte del cliente y los cambios son comunicados y mostrados apropiadamente al cliente (en cada sesión mostrando el estado de avance al cliente).
 
-El estado en acuerdo se cumple pues el representante asiste al equipo (es parte del mismo), la retroalimentación es entregada de forma oportuna por parte del cliente y los cambios son comunicados y mostrados apropiadamente al cliente (en cada sesión mostrando el estado de avance al cliente).
+El estado en acuerdo se cumple pues las expectativas mínimas del proyecto fueron especificadas por el cliente y aceptadas por el equipo, el aporte de cada integrante del equipo es valorado por la totalidad del equipo de trabajo y las prioridades del software son claras para el equipo.
 
 Para el estado satisfecho para el despliego, el cliente entregó la retroalimentación y los comentarios asociados al proyecto, quedando el proyecto listo para el despliegue, pero sin llegar a la etapa de uso real de éste mismo, donde el cliente entrega la retroalimentación con la puesta en marcha del sistema.
 
