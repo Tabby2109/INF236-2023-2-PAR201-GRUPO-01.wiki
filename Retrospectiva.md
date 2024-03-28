@@ -25,7 +25,7 @@ Estados de los principales Alpha:
 
 Los requisitos se encuentran en el estado **cumplido**, pues se satisface todas las checklist de los estados anteriores (concebido, acotado, coherente, aceptable, tratado) así como también la del estado **cumplido**. 
 
-El estado concebido se cumple pues se acordó los requerimientos del software en la primera sesión (reunión) con el cliente, así como también los usuarios del software, las partes interesadas del proyecto, quedando en claro la oportunidad de proyecto a desarrollar (construir un sistema que automatice las reservas en un hospital).
+El estado concebido se cumple pues se acordó los requerimientos del software en la primera sesión (reunión) con el cliente, así como también quienes serían los usuarios del software, las partes interesadas del proyecto, quedando en claro la oportunidad de proyecto a desarrollar (construir un sistema que automatice las reservas en un hospital).
 
 El estado acotado se cumple pues se identificaron las restricciones del sistema en las sesiones con el cliente, el propósito del sistema así como sus criterios de éxito. Además la gestión de requisitos apropiada así como la priorización de requisitos quedo clara antes de comenzar con la construcción del software.
 
