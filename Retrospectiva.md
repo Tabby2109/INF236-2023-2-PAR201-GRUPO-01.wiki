@@ -63,7 +63,12 @@ La oportunidad se encuentra en el estado **Abordado**, pues satisface la checkli
 <br>
 
 El Alpha de stakeholder se encuentran en el estado **satisfecho para el despliegue**, pues se satisface todas las checklist de los estados anteriores y de su propio estado, pero no la del siguiente estado **satisfecho en uso**. 
-El cliente entregó la retroalimentación y los comentarios asociados al proyecto, quedando el proyecto listo para el despliegue, pero sin llegar a la etapa de uso real de éste mismo, donde el cliente entrega la retroalimentación con la puesta en marcha del sistema.
+
+El estado reconocido se cumple pues las responsabilidades fueron definidas, las partes interesadas y los grupos interesados clave fueron identificados correctamente.
+
+El estado representado se cumple pues las responsabilidades fueron acordadas, la forma de trabajo es apoyada y respetada por el equipo de trabajo, el enfoque de colaboración y distribución de trabajo fue acordado desde el primer momento.------------------------------------------------------------------
+
+Para el estado satisfecho para el despliego, el cliente entregó la retroalimentación y los comentarios asociados al proyecto, quedando el proyecto listo para el despliegue, pero sin llegar a la etapa de uso real de éste mismo, donde el cliente entrega la retroalimentación con la puesta en marcha del sistema.
 
 
 
