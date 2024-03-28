@@ -64,15 +64,15 @@ La oportunidad se encuentra en el estado **Abordado**, pues satisface la checkli
 
 El Alpha de stakeholder se encuentran en el estado **satisfecho para el despliegue**, pues se satisface todas las checklist de los estados anteriores y de su propio estado, pero no la del siguiente estado **satisfecho en uso**. 
 
-El estado reconocido se cumple pues las responsabilidades fueron definidas, las partes interesadas y los grupos interesados clave fueron identificados correctamente.
+El estado **reconocido** se cumple pues las responsabilidades fueron definidas, las partes interesadas y los grupos interesados clave fueron identificados correctamente.
 
-El estado representado se cumple pues las responsabilidades fueron acordadas, la forma de trabajo es apoyada y respetada por el equipo de trabajo, el enfoque de colaboración y distribución de trabajo fue acordado desde el primer momento.
+El estado **representado** se cumple pues las responsabilidades fueron acordadas, la forma de trabajo es apoyada y respetada por el equipo de trabajo, el enfoque de colaboración y distribución de trabajo fue acordado desde el primer momento.
 
-El estado involucrado se cumple pues la retroalimentación es entregada de forma oportuna por parte del cliente y los cambios son comunicados y mostrados apropiadamente al cliente (en cada sesión mostrando el estado de avance al cliente).
+El estado **involucrado** se cumple pues la retroalimentación es entregada de forma oportuna por parte del cliente y los cambios son comunicados y mostrados apropiadamente al cliente (en cada sesión mostrando el estado de avance al cliente).
 
-El estado en acuerdo se cumple pues las expectativas mínimas del proyecto fueron especificadas por el cliente y aceptadas por el equipo, el aporte de cada integrante del equipo es valorado por la totalidad del equipo de trabajo y las prioridades del software son claras para el equipo.
+El estado **en acuerdo** se cumple pues las expectativas mínimas del proyecto fueron especificadas por el cliente y aceptadas por el equipo, el aporte de cada integrante del equipo es valorado por la totalidad del equipo de trabajo y las prioridades del software son claras para el equipo.
 
-Para el estado satisfecho para el despliego, el cliente entregó la retroalimentación y los comentarios asociados al proyecto, quedando el proyecto listo para el despliegue, pero sin llegar a la etapa de uso real de éste mismo, donde el cliente entrega la retroalimentación con la puesta en marcha del sistema.
+Para el estado **satisfecho para el despliegue**, el cliente entregó la retroalimentación y los comentarios asociados al proyecto, quedando el proyecto listo para el despliegue, pero sin llegar a la etapa de uso real de éste mismo, donde el cliente entrega la retroalimentación con la puesta en marcha del sistema.
 
 <br>
 
@@ -86,9 +86,9 @@ Para el estado satisfecho para el despliego, el cliente entregó la retroaliment
 
 El Alpha del sistema se encuentra en el estado **demostrable**, pues se cumple la checklist de su estado así como de los estados anteriores. 
 
-El estado arquitectura seleccionada se cumple pues fue impuesta al ser impuesta las tecnologías a usar (React, Node.js, Javascript, Mongodb), los límites del sistema son conocidos, las decisiones en la organización del sistema fueron realizadas, las decisiones de comprar, construir y reutilizar fueron tomadas (se construye desde "cero" solo con el apoyo de frameworks).
+El estado **arquitectura seleccionada** se cumple pues fue impuesta al ser impuesta las tecnologías a usar (React, Node.js, Javascript, Mongodb), los límites del sistema son conocidos, las decisiones en la organización del sistema fueron realizadas, las decisiones de comprar, construir y reutilizar fueron tomadas (se construye desde "cero" solo con el apoyo de frameworks).
 
-El estado estado demostrable se cumple pues se evidencian las interfaces principales, la integración con el ambiente de trabajo y la arquitectura del software fue aceptada por el equipo de trabajo (fue impuesta).
+El estado **demostrable** se cumple pues se evidencian las interfaces principales, la integración con el ambiente de trabajo y la arquitectura del software fue aceptada por el equipo de trabajo (fue impuesta).
 
 Lo que no se cumple es la existencia de una documentación oficial que muestre paso por paso la forma de uso e instalación del sistema para su eventual puesta en marcha, elemento que posee la checklist del siguiente estado. Los demás elementos de dicho estado se cumplen, a excepción de la documentación del sistema, el sistema si es operable, su desempeño es aceptable, su funcionalidad ha sido testeada por el equipo de trabajo, el valor añadido del software es claro pues presentaría una mejora sustancial al sistema de reservas del hospital, permitiendo rapidez a la hora de atender pacientes, mayor a los costos de incurrir en su construcción.
 
@@ -105,13 +105,13 @@ Lo que no se cumple es la existencia de una documentación oficial que muestre p
 
 El trabajo se encuentra en estado **Bajo Control**, se logra satisfacer la checklist de todos los estados anteriores, de la misma manera que la del estado **Bajo Control**. 
 
-El estado iniciado se cumple ya que los requerimientos y restricciones del proyecto son claros y funcionales, el inicio del trabajo está definido, los stakeholder han aceptado el proyecto y las prioridades del proyecto son claras.
+El estado **iniciado** se cumple ya que los requerimientos y restricciones del proyecto son claros y funcionales, el inicio del trabajo está definido, los stakeholder han aceptado el proyecto y las prioridades del proyecto son claras.
  
-El estado preparado se cumple ya que el comité de trabajo ha sido organizado, se maneja la cantidad de recursos a usar y el riesgo de exposición, se ha establecido un criterio para abordar el proyecto, proyecto listo para comenzar a desarrollarse. Las tareas fueron identificadas, priorizadas y asignadas, se ha puesto el plan de desarrollo en marcha, el equipo está listo para comenzar a trabajar y los puntos de integración están definidos.
+El estado **preparado** se cumple ya que el comité de trabajo ha sido organizado, se maneja la cantidad de recursos a usar y el riesgo de exposición, se ha establecido un criterio para abordar el proyecto, proyecto listo para comenzar a desarrollarse. Las tareas fueron identificadas, priorizadas y asignadas, se ha puesto el plan de desarrollo en marcha, el equipo está listo para comenzar a trabajar y los puntos de integración están definidos.
  
-El estado started se cumple ya que el desarrollo ya ha sido iniciado, el progreso del proyecto y sus avances es monitoreado, por otro lado se ha acordado la definición de trabajo realizado y las tareas asignadas a el equipo están teniendo progreso.
+El estado **started** se cumple ya que el desarrollo ya ha sido iniciado, el progreso del proyecto y sus avances es monitoreado, por otro lado se ha acordado la definición de trabajo realizado y las tareas asignadas a el equipo están teniendo progreso.
  
-El estado bajo control se cumple ya que las tareas han sido completadas, están los trabajos no planeados bajo control, los riesgos iniciales están bajo control,  el progreso del proyecto ha ido de acuerdo a lo programado, todo problema o tarea está bajo control.
+El estado **bajo control** se cumple ya que las tareas han sido completadas, están los trabajos no planeados bajo control, los riesgos iniciales están bajo control,  el progreso del proyecto ha ido de acuerdo a lo programado, todo problema o tarea está bajo control.
 
 Quedan solo tareas administrativas tales como mantención, agregar horas disponibles, doctores a la base de datos, entre otras tareas administrativas, por otro lado el resultado del software esta completo, se logró llegar formar un sistema funcional y que permite cumplir con los requisitos propuestos, se puede decir que los resultados son aceptados y evidencian un trabajo **Bajo Control**.
 
