@@ -66,7 +66,7 @@ El Alpha de stakeholder se encuentran en el estado **satisfecho para el desplieg
 
 El estado reconocido se cumple pues las responsabilidades fueron definidas, las partes interesadas y los grupos interesados clave fueron identificados correctamente.
 
-El estado representado se cumple pues las responsabilidades fueron acordadas, la forma de trabajo es apoyada y respetada por el equipo de trabajo, el enfoque de colaboración y distribución de trabajo fue acordado desde el primer momento.------------------------------------------------------------------
+El estado representado se cumple pues las responsabilidades fueron acordadas, la forma de trabajo es apoyada y respetada por el equipo de trabajo, el enfoque de colaboración y distribución de trabajo fue acordado desde el primer momento. El representante del equipo fue seleccionado y es Jan Jorquera, miembro de éste equipo de trabajo, pues fue el que asistió a todas las sesiones con el cliente aclarando y respondiendo sus inquietudes.
 
 Para el estado satisfecho para el despliego, el cliente entregó la retroalimentación y los comentarios asociados al proyecto, quedando el proyecto listo para el despliegue, pero sin llegar a la etapa de uso real de éste mismo, donde el cliente entrega la retroalimentación con la puesta en marcha del sistema.
 
@@ -84,7 +84,7 @@ Para el estado satisfecho para el despliego, el cliente entregó la retroaliment
 
 El Alpha del sistema se encuentra en el estado **demostrable**, pues se cumple la checklist de su estado así como de los estados anteriores. 
 
-El estado arquitectura seleccionada se cumple pues ---------------------------------------------------------------------------------------------------------------------------- las plataformas de HW a utilizar son identificadas, las tecnologías seleccionadas también (React, Node.js, Javascript, Mongodb), los límites del sistema son conocidos, las decisiones en la organización del sistema fueron realizadas, las decisiones de comprar, construir y reutilizar fueron tomadas (se construye desde "cero" solo con el apoyo de frameworks).
+El estado arquitectura seleccionada se cumple pues fue impuesta al ser impuesta las tecnologías a  las plataformas de HW a utilizar son identificadas, las tecnologías seleccionadas también (React, Node.js, Javascript, Mongodb), los límites del sistema son conocidos, las decisiones en la organización del sistema fueron realizadas, las decisiones de comprar, construir y reutilizar fueron tomadas (se construye desde "cero" solo con el apoyo de frameworks).
 
 Los elementos de la checklist del estado demostrable pues se evidencian las interfaces principales, la integración con el ambiente de trabajo y la arquitectura del software fue aceptada por el equipo de trabajo.
 
