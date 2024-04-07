@@ -16,3 +16,8 @@ Avances desarrollados en Análisis y Diseño de Software:
 Avances desarrollados en Ingeniería de Software:
 
 * [Retrospectiva](Retrospectiva)
+* [Objetivos y criterios de éxito](Objetivos-y-criterios-de-éxito-del-proyecto)
+* [Actores relevantes](Actores-relevantes)
+* [Diagrama de contexto](Diagrama-de-contexto)
+* [Modelo de dominio](Modelo-de-dominio)
+* [Proceso descrito por el cliente](Proceso-descrito-por-el-cliente)
