@@ -21,4 +21,4 @@ Avances desarrollados en Ingeniería de Software:
 * [Diagrama de contexto 1.1](Diagrama-de-contexto-1.1)
 * [Modelo de dominio 1.1](Modelo-de-dominio-1.1)
 * [Proceso descrito por el cliente](Proceso-descrito-por-el-cliente)
-* [HU seleccionadas para el hito 2](HU-seleccionadas-para-el-hito-2)
+* [HU seleccionadas para el hito 2](HU-seleccionada-para-el-Hito-2)
