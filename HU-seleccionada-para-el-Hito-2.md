@@ -1,0 +1,1 @@
+Se seleccionó la HU6, pues es importante poder visualizar las horas reservadas a los pacientes solo con el rut de éstos mismos. No se seleccionó la HU7 pues ya se registra gran parte de dichos datos en la base de datos al momento de realizar una reserva de horas. Solo falta por incluir alergias, Tramo Fonasa.
