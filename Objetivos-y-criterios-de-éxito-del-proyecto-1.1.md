@@ -9,19 +9,19 @@ Objetivos:
 
 * En lapsos de tiempo variables se deben poder generar estadisticas en base a la cantidad de atenciones.
 
-* Distintos miembros del equio deben poder realizar distintas tareas dentro del software.
+* Distintos miembros del equipo deben poder realizar distintas tareas dentro del software.
 
-* Pacientes deben poder gestionar sus horas a traves de un portal web.
+* Pacientes deben poder gestionar sus horas a través de un portal web.
 
-* Datos de los pacientes y resultados de sus examenes deben quedar guardados.
+* Datos de los pacientes y resultados de sus exámenes deben quedar guardados.
 
 Criterios de éxito:
 
 * El personal debe estar satisfecho con el nuevo sistema.
 
-* El sistema debe estar disponible cuando sea necesario y garantizar la seguridadde los datos de los pacientes.
+* El sistema debe estar disponible cuando sea necesario y garantizar la seguridad de los datos de los pacientes.
 
-* El sistema debe resguardar datos de los pacientes y del serivio recibido, toda accion de este debe ser registrada.
+* El sistema debe resguardar datos de los pacientes y del servicio recibido, toda acción de este debe ser registrada.
 
 * Se considerara un proyecto exitoso si se logra reemplazar el actual sistema, reduciendo la cantidad de errores y mejorando la experiencia de funcionarios del hospital y clientes. Se debe mantener la funcionalidad.
 
