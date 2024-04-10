@@ -17,7 +17,7 @@ El proyecto base a utilizar para este semestre es el desarrollado en el 2023-2 p
 
 <br>
 
-###Requisitos:
+### Requisitos:
 
 <br>
 
