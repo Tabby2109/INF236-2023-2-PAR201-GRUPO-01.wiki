@@ -25,19 +25,22 @@ El proyecto base a utilizar para este semestre es el desarrollado en el 2023-2 p
 
 <br>
 
-Los requisitos se encuentran en el estado **cumplido**, pues se satisface todas las checklist de los estados anteriores (concebido, acotado, coherente, aceptable, tratado) así como también la del estado **cumplido**. 
+> Los requisitos se encuentran en el estado **cumplido**, pues se satisface todas las checklist de los estados anteriores (concebido, acotado, coherente, aceptable, tratado) así como también la del estado **cumplido**. 
 
-El estado **concebido se cumple** pues se acordó los requerimientos del software en la primera sesión (reunión) con el cliente, así como también quienes serían los usuarios del software y las partes interesadas del proyecto. Además quedo en claro la oportunidad de proyecto a desarrollar (construir un sistema que automatice las reservas en un hospital).
+> El estado **concebido se cumple** pues se acordó los requerimientos del software en la primera sesión (reunión) con el cliente, así como también quienes serían los usuarios del software y las partes interesadas del proyecto. Además quedo en claro la oportunidad de proyecto a desarrollar (construir un sistema que automatice las reservas en un hospital).
 
-El estado **acotado se cumple** pues se identificaron las restricciones del sistema en las sesiones con el cliente, el propósito del sistema así como sus criterios de éxito. Además la gestión de requisitos apropiada así como la priorización de requisitos quedo clara antes de comenzar con la construcción del software.
+> El estado **acotado se cumple** pues se identificaron las restricciones del sistema en las sesiones con el cliente, el propósito del sistema así como sus criterios de éxito. Además la gestión de requisitos apropiada así como la priorización de requisitos quedo clara antes de comenzar con la construcción del software.
 
-El estado **coherente se cumple** pues el origen de los requisitos así como la justificación de éstos quedo clara en las reuniones con el cliente. Dichos requisitos son reflejados perfectamente en las HU desarrolladas. Las prioridades siempre fueron claras, las características esenciales del software también, desde funcionalidades como reserva de horas hasta requisitos no funcionales como que debe ser práctico, rápido, sencillo. El impacto quedo claro y el equipo conoce que se debe entregar.
+> El estado **coherente se cumple** pues el origen de los requisitos así como la justificación de éstos quedo clara en las reuniones con el cliente. Dichos requisitos son reflejados perfectamente en las HU desarrolladas. Las prioridades siempre fueron claras, las características esenciales del software también, desde funcionalidades como reserva de horas hasta requisitos no funcionales como que debe ser práctico, rápido, sencillo. El impacto quedo claro y el equipo conoce que se debe entregar.
 
-El estado **aceptable se cumple** pues la solución descrita al cliente fue aceptada por éste último en las sesiones (reuniones con éste). El cambio está bajo control. Quedó claro como se abordó la oportunidad para el proyecto. Por último el software, que es un reflejo de los requerimientos, es totalmente testeable.
+> El estado **aceptable se cumple** pues la solución descrita al cliente fue aceptada por éste último en las sesiones (reuniones con éste). El cambio está bajo control. Quedó claro como se abordó la oportunidad para el proyecto. Por último el software, que es un reflejo de los requerimientos, es totalmente testeable.
 
-El estado **dirigido se cumple** pues el sistema vale la pena poner en funcionamiento (reconocido durante las sesiones con el cliente), los requerimientos con el sistema calzan, el proyecto esta lo suficiente dirigido para cumplir con los requisitos y el valor del proyecto realizado es claro.
+> El estado **dirigido se cumple** pues el sistema vale la pena poner en funcionamiento (reconocido durante las sesiones con el cliente), los requerimientos con el sistema calzan, el proyecto esta lo suficiente dirigido para cumplir con los requisitos y el valor del proyecto realizado es claro.
 
-Para el estado **cumplido**, las partes interesadas aceptaron y acordaron los requisitos del proyecto (cliente como equipo de trabajo), los cuales fueron cumplidos con éxito. Las HU desarrolladas al principio del proyecto, así como su posterior reflejo y construcción en el proyecto entregado dan cuenta de que los requisitos del proyecto fueron elaborados para cumplir con las necesidades del cliente. Lo anterior fue reflejado y reconocido durante todas las sesiones con el cliente que servían para mostrar avance.
+> Para el estado **cumplido**, las partes interesadas aceptaron y acordaron los requisitos del proyecto (cliente como equipo de trabajo), los cuales fueron cumplidos con éxito. Las HU desarrolladas al principio del proyecto, así como su posterior reflejo y construcción en el proyecto entregado dan cuenta de que los requisitos del proyecto fueron elaborados para cumplir con las necesidades del cliente. Lo anterior fue reflejado y reconocido durante todas las sesiones con el cliente que servían para mostrar avance.
+
+
+***
 
 
 <br>
