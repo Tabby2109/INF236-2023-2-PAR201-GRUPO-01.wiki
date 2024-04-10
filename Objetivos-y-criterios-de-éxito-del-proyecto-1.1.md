@@ -1,34 +1,37 @@
-Objetivos:
-* Crear un software que automatice la agenda de horas de pacientes en el área de imagenología de un hospital público de manera eficaz y ordenada.
+### Objetivos:
 
-* Debe minimizar cualquier falla o error en la toma de citas y mantener la posibilidad de anular y/o cambiar horas, se deben poder generar sobrecupos.
+> * Crear un software que automatice la agenda de horas de pacientes en el área de imagenología de un hospital público de manera eficaz y ordenada.
 
-* Se debe asegurar que la información registrada sea legible y esté organizada de manera eficiente para su fácil recuperación y referencia.
+> * Debe minimizar cualquier falla o error en la toma de citas y mantener la posibilidad de anular y/o cambiar horas, se deben poder generar sobrecupos.
 
-* Cada equipo de toma de imágenes debe contar con su propia vista de la agenda diferenciada de las otras.
+> * Se debe asegurar que la información registrada sea legible y esté organizada de manera eficiente para su fácil recuperación y referencia.
 
-* En lapsos de tiempo variables se deben poder generar estadisticas en base a la cantidad de atenciones.
+> * Cada equipo de toma de imágenes debe contar con su propia vista de la agenda diferenciada de las otras.
 
-* Distintos miembros del equipo deben poder realizar distintas tareas dentro del software.
+> * En lapsos de tiempo variables se deben poder generar estadisticas en base a la cantidad de atenciones.
 
-* Pacientes deben poder gestionar sus horas a través de un portal web.
+> * Distintos miembros del equipo deben poder realizar distintas tareas dentro del software.
 
-* Datos de los pacientes y resultados de sus exámenes deben quedar guardados.
+> * Pacientes deben poder gestionar sus horas a través de un portal web.
 
-Criterios de éxito:
+> * Datos de los pacientes y resultados de sus exámenes deben quedar guardados.
 
-* El personal debe estar satisfecho con el nuevo sistema.
+***
 
-* El sistema debe estar disponible cuando sea necesario y garantizar la seguridad de los datos de los pacientes.
+### Criterios de éxito:
 
-* El sistema debe resguardar datos de los pacientes y del servicio recibido, toda acción de este debe ser registrada.
+> * El personal debe estar satisfecho con el nuevo sistema.
 
-* Se considerara un proyecto exitoso si se logra reemplazar el actual sistema, reduciendo la cantidad de errores y mejorando la experiencia de funcionarios del hospital y clientes. Se debe mantener la funcionalidad.
+> * El sistema debe estar disponible cuando sea necesario y garantizar la seguridad de los datos de los pacientes.
 
-* La información registrada en el sistema debe ser fácilmente legible, y los registros deben mantenerse de manera ordenada.
+> * El sistema debe resguardar datos de los pacientes y del servicio recibido, toda acción de este debe ser registrada.
 
-* Se diferencia claramente el uso previsto para cada usuario del sistema.
+> * Se considerara un proyecto exitoso si se logra reemplazar el actual sistema, reduciendo la cantidad de errores y mejorando la experiencia de funcionarios del hospital y clientes. Se debe mantener la funcionalidad.
 
-* El sistema ayuda a respetar los tiempos establecidos para la toma de exámenes.
+> * La información registrada en el sistema debe ser fácilmente legible, y los registros deben mantenerse de manera ordenada.
 
-* No se generan confusiones ni discrepancias en las horas.
+> * Se diferencia claramente el uso previsto para cada usuario del sistema.
+
+> * El sistema ayuda a respetar los tiempos establecidos para la toma de exámenes.
+
+> * No se generan confusiones ni discrepancias en las horas.
