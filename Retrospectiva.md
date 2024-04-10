@@ -45,7 +45,7 @@ El proyecto base a utilizar para este semestre es el desarrollado en el 2023-2 p
 
 <br>
 
-* **Oportunidad**:
+### Oportunidad:
 
 <br>
 
@@ -54,17 +54,21 @@ El proyecto base a utilizar para este semestre es el desarrollado en el 2023-2 p
 
 <br>
 
-La oportunidad se encuentra en el estado **Abordado**, pues satisface la checklist del estado y sus anteriores (Identificado, Solución necesaria, Valor establecido y Viable).
+> La oportunidad se encuentra en el estado **Abordado**, pues satisface la checklist del estado y sus anteriores (Identificado, Solución necesaria, Valor establecido y Viable).
 
-El estado **Identificado** se cumple, ya que se ha identificado la idea de que hacer con esta oportunidad presentada, además se tiene como parte interesada inversora al hospital en el cual se implementará el proyecto. Por otro lado, el personal administrativo que gestiona las horas cumple como otra parte interesada, ya que el software les ayudará en su trabajo diario.
+> El estado **Identificado** se cumple, ya que se ha identificado la idea de que hacer con esta oportunidad presentada, además se tiene como parte interesada inversora al hospital en el cual se implementará el proyecto. Por otro lado, el personal administrativo que gestiona las horas cumple como otra parte interesada, ya que el software les ayudará en su trabajo diario.
 
-El estado **Solución** necesaria también se cumple, pues los problemas y causas de raíz han sido identificados, posteriormente se ha confirmado la necesidad de resolver estos problemas y se ha identificado una posible solución. Teniendo en cuenta lo anterior, las partes interesadas se han establecido y se ha propuesto una solución para ellas. 
+> El estado **Solución** necesaria también se cumple, pues los problemas y causas de raíz han sido identificados, posteriormente se ha confirmado la necesidad de resolver estos problemas y se ha identificado una posible solución. Teniendo en cuenta lo anterior, las partes interesadas se han establecido y se ha propuesto una solución para ellas. 
 
-En cuanto al estado **Valor establecido**, éste se cumple, ya que se comprende el impacto y el valor que otorgará la solución a las partes interesadas, además se comprenden y están claros los criterios de éxito y lo que se espera del sistema, así como los resultados, que están identificados y cuantificados.
+> En cuanto al estado **Valor establecido**, éste se cumple, ya que se comprende el impacto y el valor que otorgará la solución a las partes interesadas, además se comprenden y están claros los criterios de éxito y lo que se espera del sistema, así como los resultados, que están identificados y cuantificados.
 
-El estado **Viable** se cumple, pues la solución es rentable y está dentro de las limitaciones, además se comprenden las razones para su desarrollo y hasta el momento los riesgos han sido aceptables y manejables, pues no han resultado en problemas significativos. 
+> El estado **Viable** se cumple, pues la solución es rentable y está dentro de las limitaciones, además se comprenden las razones para su desarrollo y hasta el momento los riesgos han sido aceptables y manejables, pues no han resultado en problemas significativos. 
 
-Para el estado **Abordado**, la oportunidad presentada ha sido abordada y trabajada, mostrando una solución que vale la pena implementar, ya que las partes interesadas han resultado satisfechas con el trabajo realizado y la solución creada. Por otro lado, para pasar a un estado Beneficio acumulado, faltaría obtener beneficios más tangibles de la solución para ver un retorno de la inversión aceptable.
+> Para el estado **Abordado**, la oportunidad presentada ha sido abordada y trabajada, mostrando una solución que vale la pena implementar, ya que las partes interesadas han resultado satisfechas con el trabajo realizado y la solución creada. Por otro lado, para pasar a un estado Beneficio acumulado, faltaría obtener beneficios más tangibles de la solución para ver un retorno de la inversión aceptable.
+
+
+***
+
 
 <br>
 
