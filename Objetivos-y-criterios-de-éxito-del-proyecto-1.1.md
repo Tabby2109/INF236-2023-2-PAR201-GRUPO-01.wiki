@@ -1,37 +1,37 @@
 ### Objetivos:
 
-> * Crear un software que automatice la agenda de horas de pacientes en el área de imagenología de un hospital público de manera eficaz y ordenada.
+> Crear un software que automatice la agenda de horas de pacientes en el área de imagenología de un hospital público de manera eficaz y ordenada.
 
-> * Debe minimizar cualquier falla o error en la toma de citas y mantener la posibilidad de anular y/o cambiar horas, se deben poder generar sobrecupos.
+> Debe minimizar cualquier falla o error en la toma de citas y mantener la posibilidad de anular y/o cambiar horas, se deben poder generar sobrecupos.
 
-> * Se debe asegurar que la información registrada sea legible y esté organizada de manera eficiente para su fácil recuperación y referencia.
+> Se debe asegurar que la información registrada sea legible y esté organizada de manera eficiente para su fácil recuperación y referencia.
 
-> * Cada equipo de toma de imágenes debe contar con su propia vista de la agenda diferenciada de las otras.
+> Cada equipo de toma de imágenes debe contar con su propia vista de la agenda diferenciada de las otras.
 
-> * En lapsos de tiempo variables se deben poder generar estadisticas en base a la cantidad de atenciones.
+> En lapsos de tiempo variables se deben poder generar estadisticas en base a la cantidad de atenciones.
 
-> * Distintos miembros del equipo deben poder realizar distintas tareas dentro del software.
+> Distintos miembros del equipo deben poder realizar distintas tareas dentro del software.
 
-> * Pacientes deben poder gestionar sus horas a través de un portal web.
+> Pacientes deben poder gestionar sus horas a través de un portal web.
 
-> * Datos de los pacientes y resultados de sus exámenes deben quedar guardados.
+> Datos de los pacientes y resultados de sus exámenes deben quedar guardados.
 
 ***
 
 ### Criterios de éxito:
 
-> * El personal debe estar satisfecho con el nuevo sistema.
+> El personal debe estar satisfecho con el nuevo sistema.
 
-> * El sistema debe estar disponible cuando sea necesario y garantizar la seguridad de los datos de los pacientes.
+> El sistema debe estar disponible cuando sea necesario y garantizar la seguridad de los datos de los pacientes.
 
-> * El sistema debe resguardar datos de los pacientes y del servicio recibido, toda acción de este debe ser registrada.
+> El sistema debe resguardar datos de los pacientes y del servicio recibido, toda acción de este debe ser registrada.
 
-> * Se considerara un proyecto exitoso si se logra reemplazar el actual sistema, reduciendo la cantidad de errores y mejorando la experiencia de funcionarios del hospital y clientes. Se debe mantener la funcionalidad.
+> Se considerara un proyecto exitoso si se logra reemplazar el actual sistema, reduciendo la cantidad de errores y mejorando la experiencia de funcionarios del hospital y clientes. Se debe mantener la funcionalidad.
 
-> * La información registrada en el sistema debe ser fácilmente legible, y los registros deben mantenerse de manera ordenada.
+> La información registrada en el sistema debe ser fácilmente legible, y los registros deben mantenerse de manera ordenada.
 
-> * Se diferencia claramente el uso previsto para cada usuario del sistema.
+> Se diferencia claramente el uso previsto para cada usuario del sistema.
 
-> * El sistema ayuda a respetar los tiempos establecidos para la toma de exámenes.
+> El sistema ayuda a respetar los tiempos establecidos para la toma de exámenes.
 
-> * No se generan confusiones ni discrepancias en las horas.
+> No se generan confusiones ni discrepancias en las horas.
