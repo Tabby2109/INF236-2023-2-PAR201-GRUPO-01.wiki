@@ -73,7 +73,7 @@ El proyecto base a utilizar para este semestre es el desarrollado en el 2023-2 p
 <br>
 
 
-* **Stakeholders:**
+### Stakeholders:
 
 <br>
 
@@ -81,21 +81,24 @@ El proyecto base a utilizar para este semestre es el desarrollado en el 2023-2 p
 
 <br>
 
-El Alpha de stakeholder se encuentran en el estado **satisfecho para el despliegue**, pues se satisface todas las checklist de los estados anteriores y de su propio estado, pero no la del siguiente estado **satisfecho en uso**. 
+> El Alpha de stakeholder se encuentran en el estado **satisfecho para el despliegue**, pues se satisface todas las checklist de los estados anteriores y de su propio estado, pero no la del siguiente estado **satisfecho en uso**. 
 
-El estado **reconocido** se cumple pues las responsabilidades fueron definidas, las partes interesadas y los grupos interesados clave fueron identificados correctamente.
+> El estado **reconocido** se cumple pues las responsabilidades fueron definidas, las partes interesadas y los grupos interesados clave fueron identificados correctamente.
 
-El estado **representado** se cumple pues las responsabilidades fueron acordadas, la forma de trabajo es apoyada y respetada por el equipo de trabajo, el enfoque de colaboración y distribución de trabajo fue acordado desde el primer momento.
+> El estado **representado** se cumple pues las responsabilidades fueron acordadas, la forma de trabajo es apoyada y respetada por el equipo de trabajo, el enfoque de colaboración y distribución de trabajo fue acordado desde el primer momento.
 
-El estado **involucrado** se cumple pues la retroalimentación es entregada de forma oportuna por parte del cliente y los cambios son comunicados y mostrados apropiadamente al cliente (en cada sesión mostrando el estado de avance al cliente).
+> El estado **involucrado** se cumple pues la retroalimentación es entregada de forma oportuna por parte del cliente y los cambios son comunicados y mostrados apropiadamente al cliente (en cada sesión mostrando el estado de avance al cliente).
 
-El estado **en acuerdo** se cumple pues las expectativas mínimas del proyecto fueron especificadas por el cliente y aceptadas por el equipo, el aporte de cada integrante del equipo es valorado por la totalidad del equipo de trabajo y las prioridades del software son claras para el equipo.
+> El estado **en acuerdo** se cumple pues las expectativas mínimas del proyecto fueron especificadas por el cliente y aceptadas por el equipo, el aporte de cada integrante del equipo es valorado por la totalidad del equipo de trabajo y las prioridades del software son claras para el equipo.
 
-Para el estado **satisfecho para el despliegue**, el cliente entregó la retroalimentación y los comentarios asociados al proyecto, quedando el proyecto listo para el despliegue, pero sin llegar a la etapa de uso real de éste mismo, donde el cliente entrega la retroalimentación con la puesta en marcha del sistema.
+> Para el estado **satisfecho para el despliegue**, el cliente entregó la retroalimentación y los comentarios asociados al proyecto, quedando el proyecto listo para el despliegue, pero sin llegar a la etapa de uso real de éste mismo, donde el cliente entrega la retroalimentación con la puesta en marcha del sistema.
+
+
+***
 
 <br>
 
-* **Sistema de Software:**
+### Sistema de Software:
 
 <br>
 
@@ -103,17 +106,20 @@ Para el estado **satisfecho para el despliegue**, el cliente entregó la retroal
 
 <br>
 
-El Alpha del sistema se encuentra en el estado **demostrable**, pues se cumple la checklist de su estado así como de los estados anteriores. 
+> El Alpha del sistema se encuentra en el estado **demostrable**, pues se cumple la checklist de su estado así como de los estados anteriores. 
 
-El estado **arquitectura seleccionada** se cumple pues fue impuesta al ser impuesta las tecnologías a usar (React, Node.js, Javascript, Mongodb), los límites del sistema son conocidos, las decisiones en la organización del sistema fueron realizadas, las decisiones de comprar, construir y reutilizar fueron tomadas (se construye desde "cero" solo con el apoyo de frameworks).
+> El estado **arquitectura seleccionada** se cumple pues fue impuesta al ser impuesta las tecnologías a usar (React, Node.js, Javascript, Mongodb), los límites del sistema son conocidos, las decisiones en la organización del sistema fueron realizadas, las decisiones de comprar, construir y reutilizar fueron tomadas (se construye desde "cero" solo con el apoyo de frameworks).
 
-El estado **demostrable** se cumple pues se evidencian las interfaces principales, la integración con el ambiente de trabajo y la arquitectura del software fue aceptada por el equipo de trabajo (fue impuesta).
+> El estado **demostrable** se cumple pues se evidencian las interfaces principales, la integración con el ambiente de trabajo y la arquitectura del software fue aceptada por el equipo de trabajo (fue impuesta).
 
-Lo que no se cumple es la existencia de una documentación oficial que muestre paso por paso la forma de uso e instalación del sistema para su eventual puesta en marcha, elemento que posee la checklist del siguiente estado. Los demás elementos de dicho estado se cumplen, a excepción de la documentación del sistema, el sistema si es operable, su desempeño es aceptable, su funcionalidad ha sido testeada por el equipo de trabajo, el valor añadido del software es claro pues presentaría una mejora sustancial al sistema de reservas del hospital, permitiendo rapidez a la hora de atender pacientes, mayor a los costos de incurrir en su construcción.
+> Lo que no se cumple es la existencia de una documentación oficial que muestre paso por paso la forma de uso e instalación del sistema para su eventual puesta en marcha, elemento que posee la checklist del siguiente estado. Los demás elementos de dicho estado se cumplen, a excepción de la documentación del sistema, el sistema si es operable, su desempeño es aceptable, su funcionalidad ha sido testeada por el equipo de trabajo, el valor añadido del software es claro pues presentaría una mejora sustancial al sistema de reservas del hospital, permitiendo rapidez a la hora de atender pacientes, mayor a los costos de incurrir en su construcción.
+
+
+***
 
 <br>
 
-* **Trabajo:**
+### Trabajo:
 
 <br>
 
@@ -122,21 +128,24 @@ Lo que no se cumple es la existencia de una documentación oficial que muestre p
 <br>
 
 
-El trabajo se encuentra en estado **Bajo Control**, se logra satisfacer la checklist de todos los estados anteriores, de la misma manera que la del estado **Bajo Control**. 
+> El trabajo se encuentra en estado **Bajo Control**, se logra satisfacer la checklist de todos los estados anteriores, de la misma manera que la del estado **Bajo Control**. 
 
-El estado **iniciado** se cumple ya que los requerimientos y restricciones del proyecto son claros y funcionales, el inicio del trabajo está definido, los stakeholder han aceptado el proyecto y las prioridades del proyecto son claras.
+> El estado **iniciado** se cumple ya que los requerimientos y restricciones del proyecto son claros y funcionales, el inicio del trabajo está definido, los stakeholder han aceptado el proyecto y las prioridades del proyecto son claras.
 
-El estado **preparado** se cumple ya que el comité de trabajo ha sido organizado, se maneja la cantidad de recursos a usar y el riesgo de exposición, se ha establecido un criterio para abordar el proyecto, proyecto listo para comenzar a desarrollarse. Las tareas fueron identificadas, priorizadas y asignadas, se ha puesto el plan de desarrollo en marcha, el equipo está listo para comenzar a trabajar y los puntos de integración están definidos.
+> El estado **preparado** se cumple ya que el comité de trabajo ha sido organizado, se maneja la cantidad de recursos a usar y el riesgo de exposición, se ha establecido un criterio para abordar el proyecto, proyecto listo para comenzar a desarrollarse. Las tareas fueron identificadas, priorizadas y asignadas, se ha puesto el plan de desarrollo en marcha, el equipo está listo para comenzar a trabajar y los puntos de integración están definidos.
 
-El estado **started** se cumple ya que el desarrollo ya ha sido iniciado, el progreso del proyecto y sus avances es monitoreado, por otro lado se ha acordado la definición de trabajo realizado y las tareas asignadas a el equipo están teniendo progreso.
+> El estado **started** se cumple ya que el desarrollo ya ha sido iniciado, el progreso del proyecto y sus avances es monitoreado, por otro lado se ha acordado la definición de trabajo realizado y las tareas asignadas a el equipo están teniendo progreso.
 
-El estado **bajo control** se cumple ya que las tareas han sido completadas, están los trabajos no planeados bajo control, los riesgos iniciales están bajo control,  el progreso del proyecto ha ido de acuerdo a lo programado, todo problema o tarea está bajo control.
+> El estado **bajo control** se cumple ya que las tareas han sido completadas, están los trabajos no planeados bajo control, los riesgos iniciales están bajo control,  el progreso del proyecto ha ido de acuerdo a lo programado, todo problema o tarea está bajo control.
 
-Quedan solo tareas administrativas tales como mantención, agregar horas disponibles, doctores a la base de datos, entre otras tareas administrativas, por otro lado el resultado del software esta completo, se logró llegar formar un sistema funcional y que permite cumplir con los requisitos propuestos, se puede decir que los resultados son aceptados y evidencian un trabajo **Bajo Control**.
+> Quedan solo tareas administrativas tales como mantención, agregar horas disponibles, doctores a la base de datos, entre otras tareas administrativas, por otro lado el resultado del software esta completo, se logró llegar formar un sistema funcional y que permite cumplir con los requisitos propuestos, se puede decir que los resultados son aceptados y evidencian un trabajo **Bajo Control**.
+
+
+***
 
 <br>
 
-* **Equipo:**
+### Equipo:
 
 <br>
 
@@ -144,19 +153,21 @@ Quedan solo tareas administrativas tales como mantención, agregar horas disponi
 
 <br>
 
-El equipo se encuentra en el estado de **ejecutando/desempeñando**, pues cumple apropiadamente con los puntos anteriores de la checklist (sembrado, formado, colaborando). Por otro lado se ajusta apropiadamente a los punto del estado 4. 
+> El equipo se encuentra en el estado de **ejecutando/desempeñando**, pues cumple apropiadamente con los puntos anteriores de la checklist (sembrado, formado, colaborando). Por otro lado se ajusta apropiadamente a los punto del estado 4. 
 
-El estado **sembrado** se cumple pues la misión y las responsabilidades de cada integrante fueron definidas, las restricciones del problema son conocidas, el nivel de compromiso requerido con el proyecto es claro por todo el equipo.
+> El estado **sembrado** se cumple pues la misión y las responsabilidades de cada integrante fueron definidas, las restricciones del problema son conocidas, el nivel de compromiso requerido con el proyecto es claro por todo el equipo.
 
-El estado **formado** se cumple pues los miembros saben los roles y responsabilidades que tiene cada uno, así como el mecanismo de trabajo del equipo. Todos los integrantes del equipo están comprometidos con el equipo.
+> El estado **formado** se cumple pues los miembros saben los roles y responsabilidades que tiene cada uno, así como el mecanismo de trabajo del equipo. Todos los integrantes del equipo están comprometidos con el equipo.
 
-El estado **colaborando** se cumple pues se trabaja como unidad, los miembros se conocen (los integrantes del equipo han trabajado juntos en anteriores proyectos), la comunicación es abierta entre todas las partes y el equipo está centrado en el proyecto.
+> El estado **colaborando** se cumple pues se trabaja como unidad, los miembros se conocen (los integrantes del equipo han trabajado juntos en anteriores proyectos), la comunicación es abierta entre todas las partes y el equipo está centrado en el proyecto.
 
-Para el estado **desempeñando** En base regular y consistente se cumplen con los objetivos planteados independiente de cual sea. Se adapta continuamente a cambios que puedan ir surgiendo o manifestándose en la labor. Se abordan los problemas encontrados en el desarrollo y se solucionan de acuerdo a los requerimientos establecidos de manera que no se detenga el avance. La necesidad de corregir/rehacer y/o retroceder en lo realizado es minimizado, lo que esta hecho no requiere ser cambiado. No se presentan desperdicios de ningún tipo, ni de recursos ni temporales. No se ajusta a un estado superior pues la misión de éste proyecto aún no se ha concluido.
+> Para el estado **desempeñando** En base regular y consistente se cumplen con los objetivos planteados independiente de cual sea. Se adapta continuamente a cambios que puedan ir surgiendo o manifestándose en la labor. Se abordan los problemas encontrados en el desarrollo y se solucionan de acuerdo a los requerimientos establecidos de manera que no se detenga el avance. La necesidad de corregir/rehacer y/o retroceder en lo realizado es minimizado, lo que esta hecho no requiere ser cambiado. No se presentan desperdicios de ningún tipo, ni de recursos ni temporales. No se ajusta a un estado superior pues la misión de éste proyecto aún no se ha concluido.
+ 
+***
 
 <br>
 
-* **Forma de trabajar:**
+### Forma de trabajar:
 
 <br>
 
@@ -164,28 +175,32 @@ Para el estado **desempeñando** En base regular y consistente se cumplen con lo
 
 <br>
 
-La forma de trabajo se encuentra en estado **en uso**, esto ya que satisface todas las checklist de la forma de trabajo hasta el estado en uso. 
+> La forma de trabajo se encuentra en estado **en uso**, esto ya que satisface todas las checklist de la forma de trabajo hasta el estado en uso. 
 
-El estado **principios establecidos** se cumple ya que el equipo acordó los principios de apoyo, los stakeholders están de acuerdo con los principios, las herramientas necesarias han sido acordadas, se ha definido el enfoque del proyecto y su contexto operacional, es de conocimiento las prácticas y herramientas a utilizar.
+> El estado **principios establecidos** se cumple ya que el equipo acordó los principios de apoyo, los stakeholders están de acuerdo con los principios, las herramientas necesarias han sido acordadas, se ha definido el enfoque del proyecto y su contexto operacional, es de conocimiento las prácticas y herramientas a utilizar.
 
-El estado **fundación** se cumple ya que las herramientas y prácticas han sido seleccionadas, practicas necesarias para partir están realizadas, se comprenden las brechas entre la forma de trabajar y la forma de trabajar necesaria, se tiene conocimiento de las brechas de capacidad y existe una forma integrada de trabajo.
+> El estado **fundación** se cumple ya que las herramientas y prácticas han sido seleccionadas, practicas necesarias para partir están realizadas, se comprenden las brechas entre la forma de trabajar y la forma de trabajar necesaria, se tiene conocimiento de las brechas de capacidad y existe una forma integrada de trabajo.
 
-El siguiente estado implica que todo el equipo esté usando la forma de trabajo, pero recientemente hemos agregado un nuevo integrante al equipo, el cual está adaptándose al proyecto. Los otros elementos de la checklist se cumplen pues se utilizan las mismas herramientas en el equipo, la forma de trabajo es inspeccionada, está adaptada al contexto, las prácticas y la comunicación entre el equipo es retroalimentativa y permiten la colaboración.
+> El siguiente estado implica que todo el equipo esté usando la forma de trabajo, pero recientemente hemos agregado un nuevo integrante al equipo, el cual está adaptándose al proyecto. Los otros elementos de la checklist se cumplen pues se utilizan las mismas herramientas en el equipo, la forma de trabajo es inspeccionada, está adaptada al contexto, las prácticas y la comunicación entre el equipo es retroalimentativa y permiten la colaboración.
 
 <br>
 
-Alphas prioritarios:
+***
 
-* **Sistema de software**: Se considera prioritario este Alpha porque su estado es el que se encuentra menos avanzado (comparándolo con otros Alpha). Consideramos que es importante poseer una documentación oficial, que incluya una forma de instalar y poner en marcha el software en los dispositivos en los que será usado el proyecto desarrollado, pues es necesario para que los clientes puedan probar por su propia cuenta el proyecto. Como medida concreta se debe realizar un documento que muestre como instalar y como usar las principales funcionalidades que provee el software.
+# Alphas prioritarios:
 
-* **Forma de trabajar**: Pasar del estado en uso a en su lugar (3 al 4) en formas de trabajar es fundamental. Que la totalidad del equipo utilice de manera apropiada las tecnologías en el desarrollo del proyecto. Asimismo cercanía al sistema desarrollado como tal es de vital importancia para maximizar los recursos disponibles, no solo esto sino que además se dificulta la obtención de un producto cohesivo, que cumpla con las metas y objetivos establecidos. Por lo mismo, todos los involucrados deber haber inspeccionado, adaptado y entendido lo que se esta realizando, sino se dificulta la obtención de resultados deseables. Es fundamental que el nuevo integrante del equipo inspeccione y se adapte a la forma de trabajo. 
+> 1.   **Sistema de software**: Se considera prioritario este Alpha porque su estado es el que se encuentra menos avanzado (comparándolo con otros Alpha). Consideramos que es importante poseer una documentación oficial, que incluya una forma de instalar y poner en marcha el software en los dispositivos en los que será usado el proyecto desarrollado, pues es necesario para que los clientes puedan probar por su propia cuenta el proyecto. Como medida concreta se debe realizar un documento que muestre como instalar y como usar las principales funcionalidades que provee el software.
+
+> 2.  **Forma de trabajar**: Pasar del estado en uso a en su lugar (3 al 4) en formas de trabajar es fundamental. Que la totalidad del equipo utilice de manera apropiada las tecnologías en el desarrollo del proyecto. Asimismo cercanía al sistema desarrollado como tal es de vital importancia para maximizar los recursos disponibles, no solo esto sino que además se dificulta la obtención de un producto cohesivo, que cumpla con las metas y objetivos establecidos. Por lo mismo, todos los involucrados deber haber inspeccionado, adaptado y entendido lo que se esta realizando, sino se dificulta la obtención de resultados deseables. Es fundamental que el nuevo integrante del equipo inspeccione y se adapte a la forma de trabajo. 
 El avance del ALPHA formas de trabajar del estado 3 al 4 es fundamental pues todos los miembros del equipo pueden aportar de forma significativa al desarrollo del proyecto.
 
 <br>
 
-Riesgos:
+***
 
-* Un riesgo identificado  es cuando la plataforma experimente una sobrecarga repentina debido a un aumento inesperado en la cantidad de agendas médicas, lo que podría resultar en fallas en el sistema y un rendimiento ineficiente de la interfaz. Esta sobrecarga podría exponer la plataforma a vulnerabilidades de seguridad y comprometer la integridad y confidencialidad de los datos médicos de los pacientes. Además, la incapacidad de la interfaz para manejar eficientemente la carga de agendas medicas podría generar una experiencia frustrante para los usuarios, disminuyendo el ingreso de el hospital. El riesgo se encuentra en estado no activo y algunas medidas de mitigación para el riesgo son implementar medidas para aumentar la capacidad del sistema, de esta forma garantizar su disponibilidad y rendimiento adecuado, ante un aumento repentino en la demanda. Esto podría incluir la utilización de servicios en la nube, la optimización del código y la infraestructura de la aplicación. Además, se deben establecer protocolos de seguridad, como la encriptación de datos y la autenticación de usuarios, para proteger la confidencialidad y la integridad de la información. Su impacto es alto y su probabilidad de ocurrencia es bajo, por tanto corresponde a un riesgo de media exposición.
-* Un riesgo que podría sufrir el proyecto es una falta de formación de los usuario en el software. Éste riesgo afecta al objetivo de despliegue del software. El riesgo se encuentra en estado no activo (depende principalmente del nivel de capacitación de los usuarios/personal administrativo del hospital) y algunas medidas de mitigación para el riesgo son tener una documentación adecuada de como usar el software (desde el punto de vista del usuario), así como una interfaz sencilla y práctica del sistema. Su impacto es medio y su probabilidad de ocurrencia es baja, por tanto corresponde a un riesgo de media-baja exposición.
-* Otro riesgo que podría existir es una falta de documentación del software lo cual afecte a posibles . Éste riesgo afecta principalmente al objetivo de mantenimiento y etapa posterior a la puesta en marcha. El riesgo se encuentra en estado activo y no mitigado (no se han tomado medidas para desarrollar dicha documentación) y una medida de mitigación para el riesgo es añadir la documentación para facilitar la comprensión del código a los desarrolladores que hagan el mantenimiento al software. Su impacto es medio y su probabilidad de ocurrencia es baja, por tanto corresponde a un riesgo de media baja exposición.
-* Un riesgo a considerar son rápidos cambios tecnológicos, el cual pone en peligro la eficiencia del proyecto en el mediano plazo, que quede obsoleto frente a las tecnologías. Éste riesgo afecta al objetivo de mantenimiento y etapa posterior a la puesta en marcha. El riesgo se encuentra en estado no activo y algunas medidas de mitigación para el riesgo son estar al tanto de las tendencias tecnológicas para saber si es necesario adaptar el proyecto. Su impacto es medio y su probabilidad de ocurrencia es media, por tanto corresponde a un riesgo de media exposición.
+# Riesgos:
+
+> * Un riesgo identificado  es cuando la plataforma experimente una sobrecarga repentina debido a un aumento inesperado en la cantidad de agendas médicas, lo que podría resultar en fallas en el sistema y un rendimiento ineficiente de la interfaz. Esta sobrecarga podría exponer la plataforma a vulnerabilidades de seguridad y comprometer la integridad y confidencialidad de los datos médicos de los pacientes. Además, la incapacidad de la interfaz para manejar eficientemente la carga de agendas medicas podría generar una experiencia frustrante para los usuarios, disminuyendo el ingreso de el hospital. El riesgo se encuentra en estado no activo y algunas medidas de mitigación para el riesgo son implementar medidas para aumentar la capacidad del sistema, de esta forma garantizar su disponibilidad y rendimiento adecuado, ante un aumento repentino en la demanda. Esto podría incluir la utilización de servicios en la nube, la optimización del código y la infraestructura de la aplicación. Además, se deben establecer protocolos de seguridad, como la encriptación de datos y la autenticación de usuarios, para proteger la confidencialidad y la integridad de la información. Su impacto es alto y su probabilidad de ocurrencia es bajo, por tanto corresponde a un riesgo de media exposición.
+> * Un riesgo que podría sufrir el proyecto es una falta de formación de los usuario en el software. Éste riesgo afecta al objetivo de despliegue del software. El riesgo se encuentra en estado no activo (depende principalmente del nivel de capacitación de los usuarios/personal administrativo del hospital) y algunas medidas de mitigación para el riesgo son tener una documentación adecuada de como usar el software (desde el punto de vista del usuario), así como una interfaz sencilla y práctica del sistema. Su impacto es medio y su probabilidad de ocurrencia es baja, por tanto corresponde a un riesgo de media-baja exposición.
+> * Otro riesgo que podría existir es una falta de documentación del software lo cual afecte a posibles . Éste riesgo afecta principalmente al objetivo de mantenimiento y etapa posterior a la puesta en marcha. El riesgo se encuentra en estado activo y no mitigado (no se han tomado medidas para desarrollar dicha documentación) y una medida de mitigación para el riesgo es añadir la documentación para facilitar la comprensión del código a los desarrolladores que hagan el mantenimiento al software. Su impacto es medio y su probabilidad de ocurrencia es baja, por tanto corresponde a un riesgo de media baja exposición.
+> * Un riesgo a considerar son rápidos cambios tecnológicos, el cual pone en peligro la eficiencia del proyecto en el mediano plazo, que quede obsoleto frente a las tecnologías. Éste riesgo afecta al objetivo de mantenimiento y etapa posterior a la puesta en marcha. El riesgo se encuentra en estado no activo y algunas medidas de mitigación para el riesgo son estar al tanto de las tendencias tecnológicas para saber si es necesario adaptar el proyecto. Su impacto es medio y su probabilidad de ocurrencia es media, por tanto corresponde a un riesgo de media exposición.
