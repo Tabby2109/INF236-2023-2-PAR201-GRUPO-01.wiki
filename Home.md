@@ -15,7 +15,7 @@ Pagina de inicio de nuestra Wiki.
 
 ***
 
-## Avances desarrollados en Ingeniería de Software:
+# Avances desarrollados en Ingeniería de Software:
 
 > * [Retrospectiva](Retrospectiva)
 > * [Objetivos y criterios de éxito 1.1](Objetivos-y-criterios-de-éxito-del-proyecto-1.1)
