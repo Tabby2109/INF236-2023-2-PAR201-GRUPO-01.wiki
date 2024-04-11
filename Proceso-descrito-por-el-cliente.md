@@ -43,4 +43,5 @@
 
 ***
 
-En resumen: 
+6. Tareas administrativas:
+* 
