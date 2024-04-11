@@ -42,6 +42,3 @@
 ![image](https://github.com/Tabby2109/INF236-2023-2-PAR201-GRUPO-01/assets/119150243/55635247-bf02-4b90-b40d-2a95f1a98a5d)
 
 ***
-
-6. Tareas administrativas:
-* 
