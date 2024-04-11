@@ -2,7 +2,7 @@
 * El paciente accede al portal web del hospital y se autentica.
 * Navega por el calendario de citas disponible y selecciona la fecha y hora para su examen de imagenología.
 * Si surge alguna pregunta o problema durante el proceso, el paciente puede comunicarse con la secretaria de la unidad para recibir asistencia.
-* Si el paciente asiste presencialmente al centro de salud, se comunica con la secretaria o los Tens los cuales inician sesión en el sistema y reservan la hora del paciente.
+* Si el paciente asiste presencialmente al centro de salud, se comunica con la secretaria o los Tens los cuales inician sesión en el sistema y reservan la hora del paciente, quedando dicha acción registrada y asociada a la cuenta de la secretaria/Tens en el sistema.
 * Una vez que la cita está confirmada, el paciente recibe una notificación de confirmación por correo electrónico o SMS.
 > 
 ![image](https://github.com/Tabby2109/INF236-2023-2-PAR201-GRUPO-01/assets/119150243/db7fc1e4-6c9a-4507-97e5-6517b1aeda48)
