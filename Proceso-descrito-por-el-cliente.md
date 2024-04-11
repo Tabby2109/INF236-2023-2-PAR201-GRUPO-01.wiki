@@ -12,7 +12,7 @@
 2. Gestionar citas existentes:
 * Si el paciente necesita cambiar o cancelar una cita existente, puede hacerlo fácilmente iniciando sesión en el portal web.
 * El paciente puede comunicarse con la secretaria de la unidad si necesita ayuda para modificar o cancelar una cita.
-* Si se requiere la aprobación del jefe de la unidad para realizar cambios en la cita, la secretaria puede encargarse de coordinar esta solicitud y confirmar los cambios una vez aprobados en el sistema.
+* Si se requiere la aprobación del jefe de la unidad para realizar cambios en la cita, la secretaria puede encargarse de coordinar esta solicitud y confirmar los cambios una vez aprobados en el sistema. Luego es el Jefe de Unidad el que ingresa al sistema y realiza la modificación.
 > 
 ![image](https://github.com/Tabby2109/INF236-2023-2-PAR201-GRUPO-01/assets/119150243/090554aa-5f04-440f-b549-3f137a961da0)
 
