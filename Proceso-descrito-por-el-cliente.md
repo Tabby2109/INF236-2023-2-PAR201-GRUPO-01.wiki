@@ -36,12 +36,11 @@
 ***
 
 5. Acceder a los resultados:
-* Una vez que se completa el examen, los resultados se procesan y quedan registrados en el sistema junto con la información del paciente.
-* Si el paciente tiene alguna pregunta sobre los resultados o necesita acceder a ellos, puede comunicarse con los TENS o con el médico radiólogo responsable del examen.
+* Una vez que se completa el examen, los resultados se procesan y quedan registrados en el sistema junto con la información del paciente. Dichos datos son registrados por el especialista que toma el examen / Tens que apoya en el sistema.
+* Si el paciente tiene alguna pregunta sobre los resultados o necesita acceder a ellos, puede comunicarse con los TENS o con el especialista responsable del examen.
 * Los TENS y el médico radiólogo trabajan en colaboración para asegurarse de que los resultados estén disponibles para el paciente de manera oportuna y que cualquier pregunta o inquietud sea abordada adecuadamente.
 ![image](https://github.com/Tabby2109/INF236-2023-2-PAR201-GRUPO-01/assets/119150243/55635247-bf02-4b90-b40d-2a95f1a98a5d)
 
 ***
 
-6. Otros procesos administrativos:
-* Gestión de equipos: El personal puede ver 
+En resumen: 
