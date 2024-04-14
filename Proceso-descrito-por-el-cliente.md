@@ -29,7 +29,18 @@
 
 ***
 
-### 4. Asistir a la cita:
+### 4. Visualizar disponibilidad de equipo:
+> * El personal médico y técnico puede acceder a una interfaz del sistema que muestra la disponibilidad de los equipos de imagenología.
+> * Esta interfaz muestra un calendario con los horarios disponibles para cada equipo, lo que permite al personal planificar las citas de manera eficiente y evitar conflictos de programación
+> * Si un equipo está programado para mantenimiento o reparación, esta información también se refleja en la interfaz para evitar que se asignen citas durante ese período.
+
+> ![image](https://github.com/Tabby2109/INF236-2023-2-PAR201-GRUPO-01/assets/119150243/d12bbf59-28c8-4230-9246-ce5fdb51b209)
+
+
+***
+
+
+### 5. Asistir a la cita:
 > * El día de la cita, el paciente llega al hospital a la hora programada y se registra en el área de imagenología.
 > * Los TENS se encarga de recibir al paciente, confirmar su cita en el sistema y dirigirlo al área correspondiente para su examen.
 > * Si el paciente necesita alguna asistencia adicional o tiene alguna pregunta antes o durante el examen, el TENS está disponible para 
@@ -41,7 +52,7 @@ brindar apoyo.
 
 ***
 
-### 5. Acceder a los resultados:
+### 6. Acceder a los resultados:
 > * Una vez que se completa el examen, los resultados se procesan y quedan registrados en el sistema junto con la información del paciente. Dichos datos son registrados por el especialista que toma el examen / Tens que apoya en el sistema.
 > * Si el paciente tiene alguna pregunta sobre los resultados o necesita acceder a ellos, puede comunicarse con los TENS o con el especialista responsable del examen.
 > * Los TENS y el médico radiólogo trabajan en colaboración para asegurarse de que los resultados estén disponibles para el paciente de manera oportuna y que cualquier pregunta o inquietud sea abordada adecuadamente.
