@@ -37,6 +37,6 @@
 > No se generan confusiones ni discrepancias en las horas.
 
 
-# Explicación de los nuevos requisitos y criterios de éxito añadidos: 
+### Explicación de los nuevos requisitos y criterios de éxito añadidos: 
 
 >
