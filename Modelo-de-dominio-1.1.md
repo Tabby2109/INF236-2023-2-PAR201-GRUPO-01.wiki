@@ -6,4 +6,4 @@
 
 > La adición de la entidad Equipo corresponde a una mejora en el modelo de dominio, pues consideramos que este nuevo modelo evita confusiones o errores de interpretación. Nuestro anterior modelo se podía prestar a malas interpretaciones al considerar directamente las áreas de Radiología, Scanner, Resonancia Magnética como las máquinas o dispositivos con los que se realizan los exámenes. Dichas áreas fueron colocadas como atributo a los exámenes.
 
-> Por último se añadieron nuevos atributos en el paciente para reflejar la nueva información que se requiere de dicho agente: Tramo Fonasa, dirección y alergias.
+> Por último se añadieron nuevos atributos en el paciente para reflejar la nueva información que se requiere de dicho actor: Tramo Fonasa, dirección y alergias.
