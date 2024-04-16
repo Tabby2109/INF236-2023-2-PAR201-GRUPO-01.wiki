@@ -62,12 +62,4 @@
 > * El sistema ayuda a respetar los tiempos establecidos para la toma de exámenes.
 > * No se generan confusiones ni discrepancias en las horas.
 
-
-> Se añadieron estos objetivos porque forman parte de nuevos requisitos del cliente. El primer objetivo resulta en una mayor eficiencia operativa, reduciendo posibles conflictos de horarios y mejorando la calidad del servicio al paciente. El segundo objetivo añadido ayuda a mejorar la planificación a largo plazo y poder cumplir con los requisitos de atención mínima de un centro de salud público exigido por el Estado de Chile. El tercer objetivo resulta en una mejor experiencia para el cliente y una reducción de la carga administrativa para el personal.
-
-<br>
-
-> * Distintos miembros del equipo deben poder realizar distintas tareas dentro del software.
-> * Datos de los pacientes y resultados de sus exámenes deben quedar guardados.
-
-> Se añadieron estos objetivos porque son esenciales en todos los proyectos de sistemas de software. Son requisitos básicos que deben cumplirse para asegurar el correcto funcionamiento del sistema y el cumplimiento de las normativas. El primer objetivo resulta en garantizar la seguridad y la integridad de los datos. El segundo objetivo resulta en un seguimiento adecuado de la evolución de los pacientes y su historial médico.
+> Estos criterios de éxito son fundamentales para garantizar la seguridad, la eficiencia y la calidad del servicio en un centro de salud. El sistema debe garantizar la seguridad y la integridad de los datos de los pacientes, así como también registrar todas las acciones realizadas en el sistema. Esto garantiza la trazabilidad de las actividades y rendición de cuentas. El sistema debe respetar los tiempos establecidos para la toma de exámenes, influyendo en la gestión eficiente de citas.
