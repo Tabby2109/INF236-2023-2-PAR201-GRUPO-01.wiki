@@ -1,4 +1,4 @@
 # Historia de usuario prioritaria:
-### Se seleccióno la HU6
+### Se seleccionó la HU6
 * Como Jefe de Unidad, quiero que con el rut de la persona se pueda buscar si tiene citas pendientes, para evitar que se reserve una hora adicional para un examen que ya esta reservado.
 > La anterior historia de usuario es importante para evitar la reserva de citas adicionales, lo cual evita el registro de citas en las cuales no se presenta el paciente (generando una pérdida desde el punto de vista del negocio en el Hospital). Es una funcionalidad importante y necesaria para el negocio, la cual fue construida y se encuentra reflejada en el repositorio ([ver código](https://github.com/Tabby2109/INF236-2023-2-PAR201-GRUPO-01/tree/main/Avance2.0_proyecto_entrega2)). No se seleccionó la HU7 pues ya se registra gran parte de dichos datos en la base de datos al momento de realizar una reserva de horas. Solo falta incluir alergias, Tramo Fonasa y dirección del paciente (nueva información no solicitada en los anteriores requerimientos del proyecto). Es un requisito menos importante pues ya está casi completo, el cual se terminará en futuras entregas. 
