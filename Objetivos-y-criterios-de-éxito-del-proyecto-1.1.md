@@ -35,3 +35,8 @@
 > El sistema ayuda a respetar los tiempos establecidos para la toma de exámenes.
 
 > No se generan confusiones ni discrepancias en las horas.
+
+
+# Explicación de los nuevos requisitos y criterios de éxito añadidos: 
+
+>
