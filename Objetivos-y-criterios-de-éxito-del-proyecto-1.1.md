@@ -57,10 +57,11 @@ La información registrada en el sistema debe ser fácilmente legible, y los reg
 > * En lapsos de tiempo variables se deben poder generar estadísticas en base a la cantidad de atenciones.
 > * Pacientes deben poder gestionar sus horas a través de un portal web.
 
-> Se añadieron estos objetivos porque forman parte de nuevos requisitos del cliente los cuales antes no habían sido mencionados.
+> Se añadieron estos objetivos porque forman parte de nuevos requisitos del cliente los cuales antes no habían sido mencionados. El primer objetivo resulta en una mayor eficiencia operativa, reduciendo posibles conflictos de horarios y mejorando la calidad del servicio al paciente. El segundo objetivo añadido ayuda a mejorar la planificación a largo plazo y poder cumplir con los requisitos de atención mínima de un centro de salud público exigido por el Estado de Chile. El tercer objetivo resulta en una mejor experiencia para el cliente y una reducción de la carga administrativa para el personal.
 
+<br>
 
 > Distintos miembros del equipo deben poder realizar distintas tareas dentro del software.
-
-
 > Datos de los pacientes y resultados de sus exámenes deben quedar guardados.
+
+> Se añadieron estos objetivos porque consideramos que son necesarios de especificar.
