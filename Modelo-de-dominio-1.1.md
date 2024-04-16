@@ -2,6 +2,6 @@
 
 La adición de nuevas entidades TENS y Resultados atención se debe a los nuevos requerimientos y actores añadidos por el cliente. En el desarrollo del proyecto del anterior semestre, no fueron mencionados los TENS ni tampoco que se debían almacenar los resultados de la atención a un examen. Se estableció que era sólo un sistema de reserva de citas.
 
-La adición de la entidad Equipo corresponde a una mejora en el modelo de dominio, pues consideramos que este nuevo modelo evita confusiones o errores de interpretación. Nuestro anterior modelo se podía prestar a malas interpretaciones al considerar directamente las áreas de Radiología, Scanner, Resonancia Magnética como las máquinas o dispositivos con los que se realizan los exámenes. Dichas áreas fueron colocadas como atributo a los examenes
+La adición de la entidad Equipo corresponde a una mejora en el modelo de dominio, pues consideramos que este nuevo modelo evita confusiones o errores de interpretación. Nuestro anterior modelo se podía prestar a malas interpretaciones al considerar directamente las áreas de Radiología, Scanner, Resonancia Magnética como las máquinas o dispositivos con los que se realizan los exámenes. Dichas áreas fueron colocadas como atributo a los exámenes.
 
 Por último se añadieron nuevos atributos en el paciente para reflejar la nueva información que se requiere de dicho agente: Tramo Fonasa y alergias.
