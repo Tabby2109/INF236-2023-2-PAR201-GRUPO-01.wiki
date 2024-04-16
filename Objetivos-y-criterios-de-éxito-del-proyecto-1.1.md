@@ -43,8 +43,6 @@ El sistema debe estar disponible cuando sea necesario y garantizar la seguridad 
 Se considerara un proyecto exitoso si se logra reemplazar el actual sistema, reduciendo la cantidad de errores y mejorando la experiencia de funcionarios del hospital y clientes. Se debe mantener la funcionalidad.
 La información registrada en el sistema debe ser fácilmente legible, y los registros deben mantenerse de manera ordenada.
 
-<br>
-
 ***
 
 ### Explicación de los nuevos objetivos añadidos: 
