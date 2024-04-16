@@ -60,4 +60,4 @@ La información registrada en el sistema debe ser fácilmente legible, y los reg
 > * Distintos miembros del equipo deben poder realizar distintas tareas dentro del software.
 > * Datos de los pacientes y resultados de sus exámenes deben quedar guardados.
 
-> Se añadieron estos objetivos porque es necesario que todos los proyectos de sistemas de software los cumplan, por muy evidentes que sean. Son requisitos básicos que deben cumplirse para asegurar el correcto funcionamiento del sistema y el cumplimiento de las normativas.
+> Se añadieron estos objetivos porque es necesario que todos los proyectos de sistemas de software los cumplan. Son requisitos básicos que deben cumplirse para asegurar el correcto funcionamiento del sistema y el cumplimiento de las normativas.
