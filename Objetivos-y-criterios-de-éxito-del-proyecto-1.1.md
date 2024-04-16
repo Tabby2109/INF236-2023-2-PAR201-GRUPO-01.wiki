@@ -54,9 +54,9 @@ La información registrada en el sistema debe ser fácilmente legible, y los reg
 ### Explicación de los nuevos objetivos añadidos: 
 
 > * Cada equipo de toma de imágenes debe contar con su propia vista de la agenda diferenciada de las otras. 
-* En lapsos de tiempo variables se deben poder generar estadísticas en base a la cantidad de atenciones.
-* Pacientes deben poder gestionar sus horas a través de un portal web.
-Se añadieron estos objetivos porque forman parte de nuevos requisitos del cliente los cuales antes no habían sido mencionados.
+> * En lapsos de tiempo variables se deben poder generar estadísticas en base a la cantidad de atenciones.
+> * Pacientes deben poder gestionar sus horas a través de un portal web.
+> Se añadieron estos objetivos porque forman parte de nuevos requisitos del cliente los cuales antes no habían sido mencionados.
 
 
 > Distintos miembros del equipo deben poder realizar distintas tareas dentro del software.
