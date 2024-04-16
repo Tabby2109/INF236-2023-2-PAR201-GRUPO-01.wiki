@@ -6,7 +6,7 @@
 > 4.  TENS: Apoya a los pacientes en el proceso de obtención de horas, genera estadísticas diarias de la atención realizada en la unidad y el origen de la solicitud de exámenes. 
 > 5.  Paciente: Es quien solicita agendar la hora o directamente la solicita desde la plataforma online, también puede modificar y gestionarlas.
 
-# Modificaciones realizadas:
+### Modificaciones realizadas:
 
 > La adición del actor TENS en el modelo se debe a que en el desarrollo del proyecto del anterior semestre, no fue mencionado. Es necesario añadirlo pues los TENS interactúan directamente con el sistema, realizando tareas cruciales como el ingreso de horas y la generación de estadísticas.
 
