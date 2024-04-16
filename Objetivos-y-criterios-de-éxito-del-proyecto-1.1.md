@@ -48,6 +48,7 @@ La información registrada en el sistema debe ser fácilmente legible, y los reg
 ***
 
 <br>
+
 ### Explicación de los nuevos objetivos añadidos: 
 
 > * Cada equipo de toma de imágenes debe contar con su propia vista de la agenda diferenciada de las otras. 
