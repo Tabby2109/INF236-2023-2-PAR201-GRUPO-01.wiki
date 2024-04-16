@@ -8,7 +8,7 @@
 
 > Cada equipo de toma de imágenes debe contar con su propia vista de la agenda diferenciada de las otras.
 
-> En lapsos de tiempo variables se deben poder generar estadisticas en base a la cantidad de atenciones.
+> En lapsos de tiempo variables se deben poder generar estadísticas en base a la cantidad de atenciones.
 
 > Distintos miembros del equipo deben poder realizar distintas tareas dentro del software.
 
@@ -51,6 +51,15 @@ El sistema debe estar disponible cuando sea necesario y garantizar la seguridad 
 Se considerara un proyecto exitoso si se logra reemplazar el actual sistema, reduciendo la cantidad de errores y mejorando la experiencia de funcionarios del hospital y clientes. Se debe mantener la funcionalidad.
 La información registrada en el sistema debe ser fácilmente legible, y los registros deben mantenerse de manera ordenada.
 
-### Explicación de los nuevos requisitos y criterios de éxito añadidos: 
+### Explicación de los nuevos objetivos añadidos: 
 
->
+> * Cada equipo de toma de imágenes debe contar con su propia vista de la agenda diferenciada de las otras. 
+* En lapsos de tiempo variables se deben poder generar estadísticas en base a la cantidad de atenciones.
+* Pacientes deben poder gestionar sus horas a través de un portal web.
+Se añadieron estos objetivos porque forman parte de nuevos requisitos del cliente los cuales antes no habían sido mencionados.
+
+
+> Distintos miembros del equipo deben poder realizar distintas tareas dentro del software.
+
+
+> Datos de los pacientes y resultados de sus exámenes deben quedar guardados.
