@@ -11,3 +11,5 @@
 > La adición del actor TENS en el modelo se debe a que en el desarrollo del proyecto del anterior semestre, no fue mencionado. Es necesario añadirlo pues los TENS interactúan directamente con el sistema, realizando tareas cruciales como el ingreso de horas y la generación de estadísticas.
 
 > Además, se añadieron más tareas/acciones que realizan los actores con el sistema dados los nuevos requerimientos, como por ejemplo que los pacientes ahora pueden agendar sus horas de forma online.
+
+> El Jefe de Unidad, corresponde al mismo Médico Imagenólogo definido en la anterior etapa del proyecto. Para los nuevos requerimientos, dicho Médico es definido como Jefe de Unidad.
