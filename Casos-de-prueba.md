@@ -1,5 +1,5 @@
 ## Endpoints y HU:
-* Visualización eficiente de citas.
-* Búsqueda de citas pendientes.
+1.  Visualización eficiente de citas.
+2.  Búsqueda de citas pendientes.
 
 ***
