@@ -1,6 +1,7 @@
 ## Endpoints y HU:
-1.  Visualización eficiente de citas (HU4).
-2.  Búsqueda de citas pendientes (HU6).
+1.  ### Visualización eficiente de citas (HU4).
+2.  ### Búsqueda de citas pendientes (HU6).
+> * Como Jefe de Unidad, quiero con el rut de la persona se pueda buscar si tiene citas pendientes, para evitar que se reserve una hora adicional para un examen que ya esta reservado.
 
 ***
 ##  Casos de pruebas:
