@@ -1,6 +1,6 @@
 ## Endpoints y HU:
-1.  Visualización eficiente de citas.
-2.  Búsqueda de citas pendientes.
+1.  Visualización eficiente de citas (HU4).
+2.  Búsqueda de citas pendientes (HU6).
 
 ***
 ##  Casos de pruebas:
