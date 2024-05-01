@@ -9,7 +9,8 @@
 ###   Visualización eficiente de citas.
 > 1. Ingresamos una **fecha adecuada al contexto**, el resultado esperado son las **citas reservadas para ese día**.
 > 2. Ingresar una **fecha que no sea adecuada al contexto**, el resultado esperado es que **no aparezca nada** para ese día.
-> <img width="1392" alt="Captura de pantalla 2024-05-01 a la(s) 13 56 37" src="https://github.com/Tabby2109/INF236-2023-2-PAR201-GRUPO-01/assets/119150243/3fd60259-7301-4c14-a68f-ac1736b991db">
+> <img width="1440" alt="Captura de pantalla 2024-05-01 a la(s) 14 18 44" src="https://github.com/Tabby2109/INF236-2023-2-PAR201-GRUPO-01/assets/119150243/f22c471d-3af6-48df-9757-eaa690fd3a38">
+
 
 ###   Búsqueda de citas pendientes.
 > 1. Ingresamos un **rut valido**, el resultado esperado son las **citas asociadas a ese rut**.
