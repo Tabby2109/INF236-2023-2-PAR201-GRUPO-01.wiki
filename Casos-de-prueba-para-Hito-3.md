@@ -8,9 +8,9 @@
 ##  Casos de pruebas:
 ###   Visualización eficiente de citas.
 > Se definen las clases de equivalencia: 
-* Ingresar una fecha que posee citas en la base de datos.
-* Ingresar una fecha que no posee citas en la base de datos.
-* Se utiliza como valor frontera una fecha que no tiene cita pero es bastante parecida a una fecha que si tiene cita, es decir coinciden en el día y el año, pero varían el mes.
+> * Ingresar una fecha que posee citas en la base de datos.
+> * Ingresar una fecha que no posee citas en la base de datos.
+> * Se utiliza como valor frontera una fecha que no tiene cita pero es bastante parecida a una fecha que si tiene cita, es decir coinciden en el día y el año, pero varían el mes.
 
 > 1. Ingresamos una **fecha adecuada al contexto**, el resultado esperado son las **citas reservadas para ese día**.
 > 2. Ingresar una **fecha que no sea adecuada al contexto**, el resultado esperado es que **no aparezca nada** para ese día.
