@@ -1,4 +1,4 @@
-## Pagina de inicio de nuestra Wiki.
+# Pagina de inicio de nuestra Wiki.
 
 * [Readme](https://github.com/Tabby2109/INF236-2023-2-PAR201-GRUPO-01/blob/main/README.md)
 
@@ -19,7 +19,7 @@
 
 ***
 
-## Anexo:
+# Anexo:
 
 * [Avances desarrollados en Análisis y Diseño de Software](Avances-desarrollados-en-Análisis-y-Diseño-de-Software)
 
