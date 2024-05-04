@@ -22,7 +22,10 @@ Luego con los casos de prueba definidos anteriormente ejecutamos el código de u
 Lo cual indica que se cumplieron los resultados esperados en las pruebas (para más detalle revisar los archivos incluidos en /test de este repositorio).
 
 ###   Búsqueda de citas pendientes.
-> Se definen las clases de equivalencia al ingresar un rut válido almacenado en la base de datos, y un rut inválido que no se encuentra en la base de datos. Se utiliza como valor frontera un rut que está casi válido, pero que en vez del guión del dígito verificador, posee un signo peso.
+> Se definen las clases de equivalencia y valor frontera: 
+> * Ingresar un rut válido almacenado en la base de datos.
+> * Ingresar un rut inválido que no se encuentra en la base de datos. 
+> * Se utiliza como valor frontera un rut que está casi válido, pero que en vez del guión del dígito verificador, posee un signo peso.
 
 > 1. Ingresamos un **rut valido**, el resultado esperado son las **citas asociadas a ese rut**.
 > 2. Ingreasamos un **rut invalido**, el resultado esperado es un mensaje que indique **"Rut Invalido"**.
