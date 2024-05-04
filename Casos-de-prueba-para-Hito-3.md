@@ -7,6 +7,11 @@
 ***
 ##  Casos de pruebas:
 ###   Visualización eficiente de citas.
+> Se definen las clases de equivalencia: 
+* Ingresar una fecha que posee citas en la base de datos.
+* Ingresar una fecha que no posee citas en la base de datos.
+* Se utiliza como valor frontera una fecha que no tiene cita pero es bastante parecida a una fecha que si tiene cita, es decir coinciden en el día y el año, pero varían el mes.
+
 > 1. Ingresamos una **fecha adecuada al contexto**, el resultado esperado son las **citas reservadas para ese día**.
 > 2. Ingresar una **fecha que no sea adecuada al contexto**, el resultado esperado es que **no aparezca nada** para ese día.
 > <img width="1440" alt="Captura de pantalla 2024-05-01 a la(s) 14 18 44" src="https://github.com/Tabby2109/INF236-2023-2-PAR201-GRUPO-01/assets/119150243/f22c471d-3af6-48df-9757-eaa690fd3a38">
@@ -17,6 +22,8 @@ Luego con los casos de prueba definidos anteriormente ejecutamos el código de u
 Lo cual indica que se cumplieron los resultados esperados en las pruebas (para más detalle revisar los archivos incluidos en /test de este repositorio).
 
 ###   Búsqueda de citas pendientes.
+> Se definen las clases de equivalencia al ingresar un rut válido almacenado en la base de datos, y un rut inválido que no se encuentra en la base de datos. Se utiliza como valor frontera un rut que está casi válido, pero que en vez del guión del dígito verificador, posee un signo peso.
+
 > 1. Ingresamos un **rut valido**, el resultado esperado son las **citas asociadas a ese rut**.
 > 2. Ingreasamos un **rut invalido**, el resultado esperado es un mensaje que indique **"Rut Invalido"**.
 > <img width="1437" alt="Captura de pantalla 2024-05-01 a la(s) 14 09 56" src="https://github.com/Tabby2109/INF236-2023-2-PAR201-GRUPO-01/assets/119150243/16d72694-751b-4d7d-a78a-d4af56c6d66f">
