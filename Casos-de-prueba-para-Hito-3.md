@@ -14,7 +14,7 @@
 Luego con los casos de prueba definidos anteriormente ejecutamos el código de unittest y nos arroja lo siguiente:
 ![image](https://github.com/Tabby2109/INF236-2023-2-PAR201-GRUPO-01/assets/141444036/1ff16c07-160c-4422-a796-278dbd202fa2)
 
-Lo cual indica que se cumplieron los resultados esperados en las pruebas.
+Lo cual indica que se cumplieron los resultados esperados en las pruebas (para más detalle revisar los archivos incluidos en /test de este repositorio).
 
 ###   Búsqueda de citas pendientes.
 > 1. Ingresamos un **rut valido**, el resultado esperado son las **citas asociadas a ese rut**.
@@ -25,4 +25,4 @@ Lo cual indica que se cumplieron los resultados esperados en las pruebas.
 Luego con los casos de prueba definidos anteriormente ejecutamos el código de unittest y nos arroja lo siguiente:
 ![image](https://github.com/Tabby2109/INF236-2023-2-PAR201-GRUPO-01/assets/141444036/01f85ba9-3fef-494e-a57f-587d664f8569)
 
-Lo cual indica que se cumplieron los resultados esperados en las pruebas.
+Lo cual indica que se cumplieron los resultados esperados en las pruebas (para más detalle revisar los archivos incluidos en /test de este repositorio).
