@@ -7,7 +7,7 @@
 ***
 ##  Casos de pruebas:
 ###   Visualización eficiente de citas.
-> Se definen las clases de equivalencia: 
+> Se definen las clases de equivalencia y valor frontera: 
 > * Ingresar una fecha que posee citas en la base de datos.
 > * Ingresar una fecha que no posee citas en la base de datos.
 > * Se utiliza como valor frontera una fecha que no tiene cita pero es bastante parecida a una fecha que si tiene cita, es decir coinciden en el día y el año, pero varían el mes.
