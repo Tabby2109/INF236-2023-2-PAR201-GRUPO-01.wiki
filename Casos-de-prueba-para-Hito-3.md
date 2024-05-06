@@ -29,7 +29,7 @@ Lo cual indica que se cumplieron los resultados esperados en las pruebas: La pru
 
 > 1. Ingresamos un **rut valido**, el resultado esperado son las **citas asociadas a ese rut**.
 > 2. Ingreasamos un **rut invalido**, el resultado esperado es un mensaje que indique **"Rut Invalido"**.
-> <img width="1437" alt="Captura de pantalla 2024-05-01 a la(s) 14 09 56" src="https://github.com/Tabby2109/INF236-2023-2-PAR201-GRUPO-01/assets/119150243/16d72694-751b-4d7d-a78a-d4af56c6d66f">
+> <img width="1377" alt="Captura de pantalla 2024-05-05 a la(s) 22 50 24" src="https://github.com/Tabby2109/INF236-2023-2-PAR201-GRUPO-01/assets/119150243/7c139049-e9e3-48f7-9974-012265f9ef7b">
 
 
 Luego con los casos de prueba definidos anteriormente ejecutamos el código de unittest y nos arroja lo siguiente:
