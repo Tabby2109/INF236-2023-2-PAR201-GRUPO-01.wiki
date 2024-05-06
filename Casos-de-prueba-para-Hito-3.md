@@ -31,7 +31,7 @@
 
 > 1. Ingresamos un **rut valido**, el resultado esperado son las **citas asociadas a ese rut**.
 > 2. Ingresamos un **rut invalido**, el resultado esperado es una lista vacía.
-> <img width="1377" alt="Captura de pantalla 2024-05-05 a la(s) 22 50 24" src="https://github.com/Tabby2109/INF236-2023-2-PAR201-GRUPO-01/assets/119150243/7c139049-e9e3-48f7-9974-012265f9ef7b">
+> ![image](https://github.com/Tabby2109/INF236-2023-2-PAR201-GRUPO-01/assets/141444036/af2005f4-58c0-4f04-9e35-7bdbdbf2ac9d)
 
 
 > Luego con los casos de prueba definidos anteriormente ejecutamos el código de unittest y nos arroja lo siguiente:
