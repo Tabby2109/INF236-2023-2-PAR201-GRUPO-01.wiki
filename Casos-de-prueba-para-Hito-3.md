@@ -14,7 +14,8 @@
 
 > 1. Ingresamos una **fecha adecuada al contexto**, el resultado esperado son las **citas reservadas para ese día**.
 > 2. Ingresar una **fecha que no sea adecuada al contexto**, el resultado esperado es que **no aparezca nada** para ese día.
-> <img width="1440" alt="Captura de pantalla 2024-05-01 a la(s) 14 18 44" src="https://github.com/Tabby2109/INF236-2023-2-PAR201-GRUPO-01/assets/119150243/f22c471d-3af6-48df-9757-eaa690fd3a38">
+> <img width="1475" alt="Captura de pantalla 2024-05-05 a la(s) 23 01 14" src="https://github.com/Tabby2109/INF236-2023-2-PAR201-GRUPO-01/assets/119150243/a6f7d9b7-3082-4884-91d1-f1142eb60c17">
+
 
 Luego con los casos de prueba definidos anteriormente ejecutamos el código de unittest y nos arroja lo siguiente:
 ![image](https://github.com/Tabby2109/INF236-2023-2-PAR201-GRUPO-01/assets/141444036/1ff16c07-160c-4422-a796-278dbd202fa2)
