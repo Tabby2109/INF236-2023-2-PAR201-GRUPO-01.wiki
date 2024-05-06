@@ -13,7 +13,7 @@
 > * Se utiliza como valor frontera una fecha que no tiene cita pero es bastante parecida a una fecha que si tiene cita, es decir coinciden en el día y el año, pero varían el mes.
 
 > 1. Ingresamos una **fecha adecuada al contexto**, el resultado esperado son las **citas reservadas para ese día**.
-> 2. Ingresar una **fecha que no sea adecuada al contexto**, el resultado esperado es que **no aparezca nada** para ese día.
+> 2. Ingresar una **fecha que no sea adecuada al contexto**, el resultado esperado es una lista vacía.
 > <img width="1475" alt="Captura de pantalla 2024-05-05 a la(s) 23 01 14" src="https://github.com/Tabby2109/INF236-2023-2-PAR201-GRUPO-01/assets/119150243/a6f7d9b7-3082-4884-91d1-f1142eb60c17">
 
 > Luego con los casos de prueba definidos anteriormente ejecutamos el código de unittest y nos arroja lo siguiente:
