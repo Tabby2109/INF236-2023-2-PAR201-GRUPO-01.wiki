@@ -4,7 +4,7 @@
 2.  ### Búsqueda de citas pendientes (HU6).
 > * Como Jefe de Unidad, quiero con el rut de la persona se pueda buscar si tiene citas pendientes, para evitar que se reserve una hora adicional para un examen que ya esta reservado.
 
-> Se utilizan como Endpoints la API asociada a cada HU (para más detalle ver código).
+> Se utilizan como Endpoints la API asociada a cada HU (para más detalle ver [código](https://github.com/Tabby2109/INF236-2023-2-PAR201-GRUPO-01/tree/main/test)).
 
 ***
 ##  Casos de pruebas:
