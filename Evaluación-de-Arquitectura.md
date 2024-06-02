@@ -56,9 +56,9 @@ Más seguridad puede llevar a pasos adicionales para la autenticación, lo cual 
 > Pacientes: Los pacientes deben poder ver sus citas y recibir notificaciones, garantizando que tengan la información actualizada para asistir a sus consultas.
  
 > Esta compartición de datos asegura que todos los actores involucrados en el proceso tengan acceso a información actualizada y consistente, permitiendo una gestión coordinada y eficiente de las citas y otros recursos, y asegurando así una operación fluida y de alta calidad en el servicio.
- 
+
 > Interoperabilidad
- 
+
 > El concern impacta directamente con el atributo de calidad **Interoperabilidad**, el cual implica equilibrar múltiples factores para asegurar que los datos puedan ser compartidos de manera segura, eficiente y consistente. La interoperabilidad es crítica para que los usuarios puedan comunicarse y trabajar juntos sin problemas. A continuación se presentan algunas estrategias utilizadas para abordar el concern:
 
 > * Uso de APIs:
