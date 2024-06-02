@@ -15,6 +15,7 @@
 > * [Proceso descrito por el cliente](Proceso-descrito-por-el-cliente)
 > * [HU seleccionada para el Hito 2](HU-seleccionada-para-el-Hito-2)
 > * [Casos de prueba para Hito 3](Casos-de-prueba-para-Hito-3)
+> * [Evaluación de Arquitectura](Evaluación-de-Arquitectura)
 
 
 ***
