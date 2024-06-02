@@ -15,6 +15,23 @@
 > **2. Complejidad vs. Mantenibilidad:** El registro detallado de acciones puede agregar complejidad al sistema, lo que puede dificultar su mantenimiento a largo plazo, ya que cada cambio en el registro de acciones podría requerir modificaciones significativas en el código. Esto plantea como principal riesgo la _Ralentización del Desarrollo_, pues requiere realizar una revisión sobre cada funcionalidad nueva añadida al sistema para que cumpla con el registro de acciones.
 
 
+* ## **Usabilidad-Facilidad de uso**
+
+> Este concern viene ligado con la preocupación de los stakeholders sobre la usabilidad y la experiencia del usuario al interactuar con el software. Está relacionado con hacer la tecnología accesible y sencilla de usar.
+
+> Se dio gran énfasis en este "concern" en un principio, sobre garantizar la facilidad y sencillez de uso. De cómo todos sus usuarios, tanto por parte de funcionarios del hospital como pacientes/clientes, deben ser capaces de intuitivamente usar la plataforma.
+
+> A la hora de diseñar las interfaces del proyecto, se tomó en cuenta:
+
+> UX(User Experience): Buscando mejorar la experiencia para entregar una mayor satisfacción. 
+
+> Productividad: El Sistema busca ser complementario, algo que contribuya a la productividad, es decir no algo que termine restando por sobre complicar las cosas, en este caso mientras más sencillo y fácil de aprender mejor, de esta forma no se pierde tiempo tratando de aprender si no es una mejora casi directa a lo que había previamente.
+
+> Costo de Soporte: Un sistema que sea user-friendly reducirá la necesidad de una amplia formación y soporte.
+
+> Éxito de mercado: Desde la perspectiva de los paciente/clientes una plataforma fácil de usar será mucho más atractiva que algo contra lo que uno tiene que luchar para conseguir lo que uno quiere. Abarcando una audiencia más amplia.
+
+> Los trade-offs asociados a la facilidad de uso, son la pérdida de funcionalidad avanzada, ya que debe existir un balance entre la facilidad de uso, la funcionalidad y el user-friendliness. Mientras más tenga de uno, menos tendré de la otra. Inherentemente, un software mientras más complejo y más funcionalidades posea, será más difícil su uso apropiado, tornándose en un software profesional. Por el contrario, uno más general e intuitivo perderá capacidades. Seguridad o conveniencia, más seguridad puede llevar a pasos adicionales para la autenticación y, dependiendo del contexto, como en este, podría no llegar a valer la molestia y hasta convertirse en algo tedioso.
 
 
 
