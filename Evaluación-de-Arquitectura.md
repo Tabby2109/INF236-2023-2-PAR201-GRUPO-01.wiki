@@ -67,9 +67,9 @@
 
 > **Trade-offs y sus riesgos**
  
-> 1. Implementar medidas de seguridad robustas (como cifrado y control de acceso) puede hacer que el sistema sea más difícil de usar, especialmente para usuarios menos técnicos, por otro lado el no implementar estas medida de seguridad , podría inducir accesos no autorizados y filtración de datos sensibles.
+> 1. **Usabilidad vs Seguridad**: El cumplir con el atributo de calidad de **Interoperabilidad**, requiere implementar medidas de seguridad robustas (como cifrado y control de acceso) puede hacer que el sistema sea más difícil de usar, especialmente para usuarios menos técnicos, por otro lado el no implementar estas medida de seguridad , podría inducir accesos no autorizados y filtración de datos sensibles.
 
-> 2. Compartir datos en tiempo real entre múltiples sistemas puede aumentar la complejidad del sistema y afectar su rendimiento. El sistema podría volverse más lento o experimentar tiempos de respuesta más largos debido a la sobrecarga de gestionar múltiples conexiones y sincronizaciones de datos.
+> 2. **Interoperabilidad vs Complejidad y Rendimiento**: Compartir datos en tiempo real entre múltiples sistemas puede aumentar la complejidad del sistema y afectar su rendimiento. El sistema podría volverse más lento o experimentar tiempos de respuesta más largos debido a la sobrecarga de gestionar múltiples conexiones y sincronizaciones de datos.
 
 > En resumen, la compartición de recursos y datos es esencial para la interoperabilidad en nuestro software. Al asegurar que los datos sean accesibles, consistentes y seguros para todos los actores relevantes, se mejora la eficiencia y la calidad del servicio. El uso de APIs y infraestructuras en la nube son estrategias clave que permiten alcanzar estos objetivos. Sin embargo, es crucial gestionar los trade-offs y mitigar los riesgos asociados para lograr un sistema equilibrado y efectivo.
 
