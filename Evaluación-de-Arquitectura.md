@@ -67,7 +67,7 @@
 
 > **Trade-offs y sus riesgos**
  
-> 1. **Usabilidad vs Seguridad**: El cumplir con el atributo de calidad de **Interoperabilidad**, requiere implementar medidas de seguridad robustas (como cifrado y control de acceso) puede hacer que el sistema sea más difícil de usar, especialmente para usuarios menos técnicos, por otro lado el no implementar estas medida de seguridad , podría inducir accesos no autorizados y filtración de datos sensibles.
+> 1. **Usabilidad vs Seguridad**: El cumplir con el atributo de calidad de **Interoperabilidad**, requiere implementar medidas de seguridad robustas (como cifrado y control de acceso), pero puede hacer que el sistema sea más difícil de usar, especialmente para usuarios menos técnicos, por otro lado el no implementar estas medida de seguridad , podría inducir accesos no autorizados y filtración de datos sensibles.
 
 > 2. **Interoperabilidad vs Complejidad y Rendimiento**: Compartir datos en tiempo real entre múltiples sistemas puede aumentar la complejidad del sistema y afectar su rendimiento. El sistema podría volverse más lento o experimentar tiempos de respuesta más largos debido a la sobrecarga de gestionar múltiples conexiones y sincronizaciones de datos.
 
