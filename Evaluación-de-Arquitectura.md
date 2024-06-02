@@ -21,7 +21,7 @@
 
 > Se dio gran énfasis en este "concern" en un principio, sobre garantizar la facilidad y sencillez de uso. De cómo todos sus usuarios, tanto por parte de funcionarios del hospital como pacientes/clientes, deben ser capaces de intuitivamente usar la plataforma.
 
-> A la hora de diseñar las interfaces del proyecto, se tomó en cuenta:
+> A la hora de diseñar las interfaces del proyecto, se tomó en cuenta las siguientes decisiones de diseño de arquitectura:
 
 > **UX(User Experience)**: 
 > * Descripción: Se priorizó el desarrollo de una interfaz de usuario intuitiva y simple. La intención fue mejorar la experiencia del usuario para entregar mayor satisfacción y eficiencia a todos los actores involucrados.
