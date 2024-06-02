@@ -59,7 +59,7 @@
 > Descripción: Las APIs permiten que diferentes sistemas se comuniquen y compartan datos de manera estándar y controlada.
 > Impacto: Facilita la integración de sistemas internos y externos, mejorando la eficiencia y la coherencia de los datos compartidos.
  
-> Infraestructuras en la Nube:
+> * Infraestructuras en la Nube:
 > Descripción: Utilizar servicios en la nube para alojar el sistema de citas y agendas permite una mayor escalabilidad, disponibilidad y seguridad.
 > Impacto: Mejora la disponibilidad y capacidad de manejar altos volúmenes de datos y solicitudes, garantizando acceso constante para todos los usuarios.
  
