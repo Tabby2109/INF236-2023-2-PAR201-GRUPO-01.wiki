@@ -62,7 +62,8 @@
 > * Infraestructuras en la Nube:
 > Descripción: Utilizar servicios en la nube para alojar el sistema de citas y agendas permite una mayor escalabilidad, disponibilidad y seguridad.
 > Impacto: Mejora la disponibilidad y capacidad de manejar altos volúmenes de datos y solicitudes, garantizando acceso constante para todos los usuarios.
- 
+
+> Los requisitos derivados de la Compartición de Recursos y Datos
 
 > **Trade-offs y sus riesgos**
  
