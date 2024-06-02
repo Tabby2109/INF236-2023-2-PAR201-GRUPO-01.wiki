@@ -17,7 +17,7 @@
 
 * ## **Usabilidad-Facilidad de uso**:
 
-> Este concern viene ligado con la preocupación de los stakeholders sobre la usabilidad y la experiencia del usuario al interactuar con el software. Está relacionado con hacer la tecnología accesible y sencilla de usar.
+> Este concern viene ligado con la preocupación de los stakeholders sobre el atributo de calidad de **Usabilidad** y la experiencia del usuario al interactuar con el software. Está relacionado con hacer la tecnología accesible y sencilla de usar.
 
 > Se dio gran énfasis en este "concern" en un principio, sobre garantizar la facilidad y sencillez de uso. De cómo todos sus usuarios, tanto por parte de funcionarios del hospital como pacientes/clientes, deben ser capaces de intuitivamente usar la plataforma.
 
