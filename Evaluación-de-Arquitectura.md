@@ -23,15 +23,20 @@
 
 > A la hora de diseñar las interfaces del proyecto, se tomó en cuenta:
 
-> UX(User Experience): Buscando mejorar la experiencia para entregar una mayor satisfacción. 
+UX(User Experience): 
+* Descripción: Se priorizó el desarrollo de una interfaz de usuario intuitiva y simple. La intención fue mejorar la experiencia del usuario para entregar mayor satisfacción y eficiencia a todos los actores involucrados.
+Impacto: Una buena experiencia de usuario reduce el tiempo de capacitación, disminuye la frustración del usuario y aumenta la productividad y la satisfacción general.
 
-> Productividad: El Sistema busca ser complementario, algo que contribuya a la productividad, es decir no algo que termine restando por sobre complicar las cosas, en este caso mientras más sencillo y fácil de aprender mejor, de esta forma no se pierde tiempo tratando de aprender si no es una mejora casi directa a lo que había previamente.
+Aplicación web: 
+* Descripción: Se desarrolló una aplicación web para facilitar el uso por parte de los diferentes actores y sus interacciones, permitiendo un acceso más sencillo y universal al sistema.
+Impacto: Las aplicaciones web son accesibles desde cualquier dispositivo con conexión a internet, lo que facilita el acceso y la interacción de todos los usuarios, independientemente de su ubicación o dispositivo.
 
-> Costo de Soporte: Un sistema que sea user-friendly reducirá la necesidad de una amplia formación y soporte.
+> **Trade-offs y sus riesgos**
 
-> Éxito de mercado: Desde la perspectiva de los paciente/clientes una plataforma fácil de usar será mucho más atractiva que algo contra lo que uno tiene que luchar para conseguir lo que uno quiere. Abarcando una audiencia más amplia.
-
-> Los trade-offs asociados a la facilidad de uso, son la pérdida de funcionalidad avanzada, ya que debe existir un balance entre la facilidad de uso, la funcionalidad y el user-friendliness. Mientras más tenga de uno, menos tendré de la otra. Inherentemente, un software mientras más complejo y más funcionalidades posea, será más difícil su uso apropiado, tornándose en un software profesional. Por el contrario, uno más general e intuitivo perderá capacidades. Seguridad o conveniencia, más seguridad puede llevar a pasos adicionales para la autenticación y, dependiendo del contexto, como en este, podría no llegar a valer la molestia y hasta convertirse en algo tedioso.
+>1. **Usabilidad vs Complejidad de Funcionalidades**:
+Enfocarse demasiado en la simplicidad podría limitar la inclusión de funcionalidades avanzadas que podrían ser necesarias para ciertos usuarios expertos. Mientras más tenga de uno, menos tendré de la otra. Un software más complejo y con más funcionalidades será más difícil de usar, tornándose en un software profesional, mientras que uno más general e intuitivo perderá capacidades.
+>2. **Seguridad vs Conveniencia**:
+Más seguridad puede llevar a pasos adicionales para la autenticación, lo cual puede ser tedioso y molesto para los usuarios. Mientras más seguridad se implemente, más se puede afectar la conveniencia del usuario.
 
 
 
