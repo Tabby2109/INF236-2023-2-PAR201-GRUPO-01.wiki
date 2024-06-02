@@ -1,6 +1,6 @@
 Concerns:
 
-* Autorización: Este proyecto de salud tiene como requerimiento que al sistema sólo puedan acceder quienes estén autorizados, pues se maneja información sensible y privada sobre los datos de cada paciente. La cliente solicita expresamente que cada persona tenga su cuenta de acceso, así como también que quede un registro de las acciones realizadas por cada usuario. Lo anterior afecta el atributo de calidad de Seguridad.
+* Autorización: Este proyecto de salud tiene como requerimiento que al sistema sólo puedan acceder quienes estén autorizados, pues se maneja información sensible y privada sobre los datos de cada paciente. La cliente solicita expresamente que cada persona tenga su cuenta de acceso, así como también que quede un registro de las acciones realizadas por cada usuario. Lo anterior impacta en el atributo de calidad de Seguridad y impacta en decisiones de diseño de arquitectura como la necesidad de tener Módulo de Autenticación el cual incluya un login, así como una verificación de credenciales. Además, tiene un impacto en la decisión de diseño de arquitectura de tener un registro de Acciones los cuales son almacenados en una base de datos en la nube como lo es MongoDB Atlas.
 
 
 
