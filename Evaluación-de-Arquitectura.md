@@ -8,9 +8,9 @@
 
 > Lo anterior plantea los siguientes **trafe-offs**, junto con sus riesgos:
 
-> **1. Seguridad vs. Usabilidad:** Implementar un sistema de autenticación robusto puede aumentar la seguridad, pero también puede complicar el proceso de acceso para los usuarios.
+> **1. Seguridad vs. Usabilidad:** Implementar un sistema de autenticación robusto puede aumentar la seguridad, pero también puede complicar el proceso de acceso para los usuarios. Si se implementa un sistema de autenticación demasiado robusto incurre en riesgo de _Confusión para los Usuarios_, podría llevar a errores en el proceso de acceso y posiblemente a un aumento en la frustración del usuario.
 
-> **2. Complejidad vs. Mantenibilidad:** El registro detallado de acciones puede agregar complejidad al sistema, lo que puede dificultar su mantenimiento a largo plazo, ya que cada cambio en el registro de acciones podría requerir modificaciones significativas en el código. Esto plantea como principal riesgo la Ralentización del Desarrollo, pues requiere realizar una revisión sobre cada funcionalidad nueva añadida al sistema para que cumpla con el registro de acciones.
+> **2. Complejidad vs. Mantenibilidad:** El registro detallado de acciones puede agregar complejidad al sistema, lo que puede dificultar su mantenimiento a largo plazo, ya que cada cambio en el registro de acciones podría requerir modificaciones significativas en el código. Esto plantea como principal riesgo la _Ralentización del Desarrollo_, pues requiere realizar una revisión sobre cada funcionalidad nueva añadida al sistema para que cumpla con el registro de acciones.
 
 
 
