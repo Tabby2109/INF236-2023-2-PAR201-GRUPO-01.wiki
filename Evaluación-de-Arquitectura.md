@@ -15,7 +15,7 @@
 > **2. Complejidad vs. Mantenibilidad:** El registro detallado de acciones puede agregar complejidad al sistema, lo que puede dificultar su mantenimiento a largo plazo, ya que cada cambio en el registro de acciones podría requerir modificaciones significativas en el código. Esto plantea como principal riesgo la _Ralentización del Desarrollo_, pues requiere realizar una revisión sobre cada funcionalidad nueva añadida al sistema para que cumpla con el registro de acciones.
 
 
-* ## **Usabilidad-Facilidad de uso**
+* ## **Usabilidad-Facilidad de uso**:
 
 > Este concern viene ligado con la preocupación de los stakeholders sobre la usabilidad y la experiencia del usuario al interactuar con el software. Está relacionado con hacer la tecnología accesible y sencilla de usar.
 
