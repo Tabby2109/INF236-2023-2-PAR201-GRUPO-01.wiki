@@ -64,10 +64,10 @@
 > Impacto: Mejora la disponibilidad y capacidad de manejar altos volúmenes de datos y solicitudes, garantizando acceso constante para todos los usuarios.
  
 
-**Trade-offs y sus riesgos**
+> **Trade-offs y sus riesgos**
  
 > 1. Implementar medidas de seguridad robustas (como cifrado y control de acceso) puede hacer que el sistema sea más difícil de usar, especialmente para usuarios menos técnicos, por otro lado el no implementar estas medida de seguridad , podría inducir accesos no autorizados y filtración de datos sensibles.
- 
+
 > 2. Compartir datos en tiempo real entre múltiples sistemas puede aumentar la complejidad del sistema y afectar su rendimiento. El sistema podría volverse más lento o experimentar tiempos de respuesta más largos debido a la sobrecarga de gestionar múltiples conexiones y sincronizaciones de datos.
  
  
