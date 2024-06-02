@@ -6,6 +6,8 @@
 
 > Lo anterior impacta en el atributo de calidad de Seguridad e impacta en decisiones de diseño de arquitectura como la necesidad de implementar un Módulo de Autenticación el cual incluya un login, así como una verificación de credenciales. Es necesario tener un módulo que se encargue de gestionar la sesión de los clientes para poder asegurar que se pueda acceder sólo mediante las cuentas de acceso de cada usuario, para que de está forma sea reconocible en el sistema el usuario que realizó la modificación. Además, impacta en la decisión de diseño de tener un registro de acciones los cuales son almacenados en una base de datos. Esta decisión impacta al tener un sistema de base de datos en la nube como Mongo DB Atlas, para permitir poder acceder desde cualquier dispositivo que maneje el personal encargado de la reserva de horas, y que en caso de que ingrese nuevo personal al centro de salud, que la cuenta de dicha persona quede almacenada en la base de datos y, al estar en la nube, sea reconocible para todos los otros dispositivos también conectados a la base de datos.
 
+> Nuestro diseño aborda directamente dichos impactos
+
 > Lo anterior plantea los siguientes **trafe-offs**, junto con sus riesgos:
 
 > **1. Seguridad vs. Usabilidad:** Implementar un sistema de autenticación robusto puede aumentar la seguridad, pero también puede complicar el proceso de acceso para los usuarios. Si se implementa un sistema de autenticación demasiado robusto incurre en riesgo de _Confusión para los Usuarios_, pues podría llevar a errores en el proceso de acceso y posiblemente a un aumento en la frustración del usuario. Es importante que el sistema de autenticación sea robusto, pero que a la vez sea usable.
