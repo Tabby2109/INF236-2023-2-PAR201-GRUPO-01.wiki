@@ -69,7 +69,7 @@ Más seguridad puede llevar a pasos adicionales para la autenticación, lo cual 
 > Descripción: Utilizar servicios en la nube para alojar el sistema de citas y agendas permite una mayor escalabilidad, disponibilidad y seguridad.
 > Impacto: Mejora la disponibilidad y capacidad de manejar altos volúmenes de datos y solicitudes, garantizando acceso constante para todos los usuarios.
 
-> Entre los requisitos derivados de la Compartición de Recursos y Datos podemos destacar el **Control de Acceso**, el cual es implementado con un sistema de login para garantizar que solo los usuarios autorizados puedan acceder a los recursos y datos compartidos.
+> Entre los requisitos derivados de la Compartición de Recursos y Datos podemos destacar el **Control de Acceso**, el cual es implementado con un sistema de login para garantizar que solo los usuarios autorizados puedan acceder a los recursos y datos compartidos. Además, podemos destacar Compatibilidad, la cual es implementada a través de utilizar un mismo sistema estándar para el almacenamiento de datos en la base de datos, así como la obtención de éstos.
 
 > **Trade-offs y sus riesgos**
  
