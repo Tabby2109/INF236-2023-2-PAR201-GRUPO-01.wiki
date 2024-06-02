@@ -38,6 +38,7 @@ Enfocarse demasiado en la simplicidad podría limitar la inclusión de funcional
 >2. **Seguridad vs Conveniencia**:
 Más seguridad puede llevar a pasos adicionales para la autenticación, lo cual puede ser tedioso y molesto para los usuarios. Mientras más seguridad se implemente, más se puede afectar la conveniencia del usuario.
 
+> En resumen, el concern de Usabilidad-Facilidad de Uso es crucial para asegurar que el sistema de citas y agendas hospitalarias sea accesible y eficiente para todos los usuarios. Al enfocarse en una experiencia de usuario (UX) intuitiva y el desarrollo de una aplicación web accesible, se mejora significativamente la usabilidad del sistema. Sin embargo, es importante gestionar los trade-offs y mitigar los riesgos asociados para asegurar que el sistema no solo sea fácil de usar, sino también seguro, disponible y consistente.
 
 
 * ## **Compartición de Recursos y Datos:** 
