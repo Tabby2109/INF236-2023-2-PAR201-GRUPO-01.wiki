@@ -33,8 +33,10 @@
 
 > Los trade-offs asociados a la facilidad de uso, son la pérdida de funcionalidad avanzada, ya que debe existir un balance entre la facilidad de uso, la funcionalidad y el user-friendliness. Mientras más tenga de uno, menos tendré de la otra. Inherentemente, un software mientras más complejo y más funcionalidades posea, será más difícil su uso apropiado, tornándose en un software profesional. Por el contrario, uno más general e intuitivo perderá capacidades. Seguridad o conveniencia, más seguridad puede llevar a pasos adicionales para la autenticación y, dependiendo del contexto, como en este, podría no llegar a valer la molestia y hasta convertirse en algo tedioso.
 
+
+
 * ## **Compartición de Recursos y Datos:** 
- 
+
 > El concern de Compartición de Recursos y Datos se refiere a cómo los diferentes actores (jefe de unidad, TENS, secretarias y pacientes) comparten y acceden a los recursos y datos dentro del sistema de citas y agendas. En este contexto, se trata de gestionar la forma en que estos usuarios interactúan con la agenda y las citas, asegurando que la información esté disponible y sea consistente, mientras se mantienen los controles de acceso necesarios para proteger la privacidad y la integridad de los datos.
 
 > Es fundamental que los datos y recursos generados en el sistema, como las citas y la información del paciente, estén disponibles y accesibles para todos los roles relevantes dentro del servicio de imagenología. Por ejemplo:
