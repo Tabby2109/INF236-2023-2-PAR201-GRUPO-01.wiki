@@ -23,12 +23,12 @@
 
 > A la hora de diseñar las interfaces del proyecto, se tomó en cuenta:
 
-UX(User Experience): 
-* Descripción: Se priorizó el desarrollo de una interfaz de usuario intuitiva y simple. La intención fue mejorar la experiencia del usuario para entregar mayor satisfacción y eficiencia a todos los actores involucrados.
+> **UX(User Experience)**: 
+> * Descripción: Se priorizó el desarrollo de una interfaz de usuario intuitiva y simple. La intención fue mejorar la experiencia del usuario para entregar mayor satisfacción y eficiencia a todos los actores involucrados.
 Impacto: Una buena experiencia de usuario reduce el tiempo de capacitación, disminuye la frustración del usuario y aumenta la productividad y la satisfacción general.
 
-Aplicación web: 
-* Descripción: Se desarrolló una aplicación web para facilitar el uso por parte de los diferentes actores y sus interacciones, permitiendo un acceso más sencillo y universal al sistema.
+> **Aplicación web**: 
+> * Descripción: Se desarrolló una aplicación web para facilitar el uso por parte de los diferentes actores y sus interacciones, permitiendo un acceso más sencillo y universal al sistema.
 Impacto: Las aplicaciones web son accesibles desde cualquier dispositivo con conexión a internet, lo que facilita el acceso y la interacción de todos los usuarios, independientemente de su ubicación o dispositivo.
 
 > **Trade-offs y sus riesgos**
