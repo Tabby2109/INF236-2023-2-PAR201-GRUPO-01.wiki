@@ -63,7 +63,8 @@
 > Descripción: Utilizar servicios en la nube para alojar el sistema de citas y agendas permite una mayor escalabilidad, disponibilidad y seguridad.
 > Impacto: Mejora la disponibilidad y capacidad de manejar altos volúmenes de datos y solicitudes, garantizando acceso constante para todos los usuarios.
  
-> Trade-offs y sus riesgos
+
+**Trade-offs y sus riesgos**
  
 > 1. Implementar medidas de seguridad robustas (como cifrado y control de acceso) puede hacer que el sistema sea más difícil de usar, especialmente para usuarios menos técnicos, por otro lado el no implementar estas medida de seguridad , podría inducir accesos no autorizados y filtración de datos sensibles.
  
