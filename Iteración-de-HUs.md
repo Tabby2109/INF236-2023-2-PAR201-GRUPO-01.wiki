@@ -19,5 +19,5 @@
 > ### Acciones Realizadas
 > Para abordar estos problemas y mejorar la usabilidad, se implementaron los siguientes cambios en la interfaz:
 
-> 1.	Reorganización de la Navegación: Simplificamos la estructura de navegación, agrupando funcionalidades relacionadas y destacando las más utilizadas.
+> 1.	Reorganización de la Navegación: Simplificamos la estructura de navegación.
 > 2.	Mejoras en el Diseño Visual: Rediseñamos elementos clave de la interfaz siguiendo principios de diseño centrado en el usuario, como la consistencia, el uso adecuado del espacio en blanco, y la jerarquía visual clara.
