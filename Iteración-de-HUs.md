@@ -12,8 +12,8 @@
 > ###  Identificación del Concern Principal
 > Durante la evaluación de arquitectura, se identificaron varios concerns relevantes para el sistema, tales como **Autorización, Usabilidad-Facilidad y Comparticion de recursos y datos**. De estos, la **usabilidad y facilidad de uso** fue determinada como la principal área que requiere atención y mejora. Este concern es crucial porque una interfaz intuitiva y fácil de usar impacta directamente en la eficiencia y satisfacción de los usuarios.
 > ### Problemas Detectados
-> 1. 	Interfaz Poco Intuitiva: Los usuarios reportaron que ciertas funcionalidades no eran fácilmente accesibles o comprensibles sin una curva de aprendizaje.
-> 2.	Navegación Compleja: La estructura de navegación resultaba confusa para algunos usuarios, lo que dificultaba la realización de tareas comunes.
+> 1. 	Interfaz Poco Intuitiva: ciertas funcionalidades no eran fácilmente accesibles o comprensibles sin una curva de aprendizaje.
+> 2.	Navegación Compleja: La estructura de navegación resulta confusa, lo que dificultaba la realización de tareas comunes.
 > 3.	Diseño Visual: Elementos de diseño que no seguían los principios de diseño centrado en el usuario, haciendo que la interfaz se sintiera desordenada y poco atractiva.
 
 > ### Acciones Realizadas
