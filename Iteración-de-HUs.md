@@ -14,7 +14,7 @@
 > ### Problemas Detectados
 > 1. 	Interfaz Poco Intuitiva: Los usuarios reportaron que ciertas funcionalidades no eran fácilmente accesibles o comprensibles sin una curva de aprendizaje.
 > 2.	Navegación Compleja: La estructura de navegación resultaba confusa para algunos usuarios, lo que dificultaba la realización de tareas comunes.
-> 3.	Diseño Visual: Elementos de diseño que no seguían los principios de diseño centrado en el usuario, haciendo que la interfaz se sintiera desordenada y poco atractiva.}
+> 3.	Diseño Visual: Elementos de diseño que no seguían los principios de diseño centrado en el usuario, haciendo que la interfaz se sintiera desordenada y poco atractiva.
 
 > ### Acciones Realizadas
 > Para abordar estos problemas y mejorar la usabilidad, se implementaron los siguientes cambios en la interfaz:
