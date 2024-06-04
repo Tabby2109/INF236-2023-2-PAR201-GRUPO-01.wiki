@@ -22,13 +22,13 @@
 > 1.	Reorganización de la Navegación: Simplificamos la estructura de navegación.
 > 2.	Mejoras en el Diseño Visual: Rediseñamos elementos clave de la interfaz siguiendo principios de diseño centrado en el usuario, como la consistencia, el uso adecuado del espacio en blanco, y la jerarquía visual clara.
 
-Antes:
+## Antes:
 * Ver citas pendientes por rut:
 ![image](https://github.com/Tabby2109/INF236-2023-2-PAR201-GRUPO-01/assets/141444036/56edfc43-f79e-42af-9ef4-248a8cf97140)
 * Reservar horas:
 ![image](https://github.com/Tabby2109/INF236-2023-2-PAR201-GRUPO-01/assets/141444036/da08b6cc-7762-4903-b228-534a799833c3)
 
-Después:
+## Después:
 * Ver citas pendientes por rut:
 ![image](https://github.com/Tabby2109/INF236-2023-2-PAR201-GRUPO-01/assets/141444036/a4b44278-29c5-4e49-9906-999b43af421d)
 * Reservar horas:
