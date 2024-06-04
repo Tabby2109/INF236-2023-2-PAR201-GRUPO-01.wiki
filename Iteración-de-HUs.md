@@ -32,6 +32,9 @@
 * Ver citas pendientes por rut:
 
 ![image](https://github.com/Tabby2109/INF236-2023-2-PAR201-GRUPO-01/assets/141444036/a4b44278-29c5-4e49-9906-999b43af421d)
-* Reservar horas:
 ![image](https://github.com/Tabby2109/INF236-2023-2-PAR201-GRUPO-01/assets/141444036/6aa5b0e0-3e5d-4f04-ae7d-632147b5d988)
+
+* Reservar horas:
+
+![image](https://github.com/Tabby2109/INF236-2023-2-PAR201-GRUPO-01/assets/141444036/d2d9a7fe-e3ca-4f7e-93a7-27bfe70da54f)
 
