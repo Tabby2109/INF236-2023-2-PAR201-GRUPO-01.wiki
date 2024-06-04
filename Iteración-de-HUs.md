@@ -22,6 +22,12 @@
 > 1.	Reorganización de la Navegación: Simplificamos la estructura de navegación.
 > 2.	Mejoras en el Diseño Visual: Rediseñamos elementos clave de la interfaz siguiendo principios de diseño centrado en el usuario, como la consistencia, el uso adecuado del espacio en blanco, y la jerarquía visual clara.
 
+> ### Rationale:
+
+>Facilidad de Uso: Simplificar la estructura de navegación reduce la carga cognitiva de los usuarios, permitiendo que encuentren la información y funciones que necesitan de manera más rápida y eficiente. Esto es crucial para mejorar la experiencia del usuario y reducir el tiempo de aprendizaje.
+
+> Consistencia y Previsibilidad: Una navegación reorganizada de manera lógica y consistente hace que la interfaz sea más predecible. Los usuarios pueden anticipar dónde encontrar ciertas funciones, lo que reduce la frustración y mejora la satisfacción general con la aplicación.
+
 ## Antes:
 * Ver citas pendientes por rut:
 ![image](https://github.com/Tabby2109/INF236-2023-2-PAR201-GRUPO-01/assets/141444036/56edfc43-f79e-42af-9ef4-248a8cf97140)
