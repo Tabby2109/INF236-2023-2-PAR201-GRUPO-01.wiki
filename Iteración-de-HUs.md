@@ -17,7 +17,7 @@
 > 3.	Diseño Visual: Elementos de diseño que no seguían los principios de diseño centrado en el usuario, haciendo que la interfaz se sintiera desordenada y poco atractiva.
 
 > ### Acciones Realizadas
-> Para abordar estos problemas y mejorar la usabilidad, se implementaron los siguientes cambios en la interfaz, asociadas con las HU's 4, 6 y 7, las cuales fueron evaluadas y desarrolladas durante esta fase del proyecto de Ingeniería de Software:
+> Para abordar estos problemas y mejorar la usabilidad, se implementaron los siguientes cambios en la interfaz, asociadas con las HU's 4, 6 y 7, desarrolladas y testeadas en los Hitos 2 y 3, durante esta fase del proyecto de Ingeniería de Software:
 
 > 1.	Reorganización de la Navegación: Simplificamos la estructura de navegación.
 > 2.	Mejoras en el Diseño Visual: Rediseñamos elementos clave de la interfaz siguiendo principios de diseño centrado en el usuario, como la consistencia, el uso adecuado del espacio en blanco, y la jerarquía visual clara.
