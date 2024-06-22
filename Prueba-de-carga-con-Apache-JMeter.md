@@ -12,6 +12,8 @@
 
 > Para ello realiza una petición HTTP de tipo GET en el path /Usuario/19.506.834-2/alex123 en el puerto 5000. Se simula el ingreso de un usuario arbitrario cuyo nombre (identificador) es 19.506.834-2 y su contraseña alex123.
 
+***
+
 > **2. HU6: Búsqueda de citas pendientes.**
 > Este grupo de hilos testea el rendimiento de la API relacionada la HU6: _Como Jefe de Unidad, quiero con el rut de la persona se pueda buscar si tiene citas pendientes, para evitar que se reserve una hora adicional para un examen que ya esta reservado_. 
 
