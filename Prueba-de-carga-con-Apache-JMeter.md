@@ -36,4 +36,4 @@
 
 > Donde podemos notar que una vez cumplidos aproximadamente 13 segundos del inicio del test (inicia a las 11:17:20), se excede el tiempo esperado de respuesta, es decir cuando se tienen alrededor de 150 usuarios concurrentes. Podemos afirmar que a partir de los 150 usuarios, el sistema sobrepasa el segundo esperado de tiempo de respuesta.
 
-> 
+> Consideramos que el cambio anterior en el tiempo de respuesta se debe producir principalmente a limitaciones del hardware en el servidor, principalmente CPU/Ram. El grado de concurrencia en el que puede procesar el servidor de forma "simultánea" no es ilimitado y seguramente al ir aumentando de forma progresiva los usuarios concurrentes, esa limitación permite sol
