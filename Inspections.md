@@ -25,5 +25,6 @@ HTML nativo, agregue una función adecuada y soporte para tabulación, mouse, te
 * Confuso para las tecnologías de asistencia: Es posible que las tecnologías de asistencia no anuncien correctamente los elementos no interactivos con los controladores interactivos. ****Esto puede dificultar que los usuarios comprendan cómo interactuar con el contenido.****
 * Violación de los estándares HTML: el uso de controladores interactivos en elementos no interactivos puede verse como un mal uso de HTML, ya que va en contra del uso previsto de estos elementos.
 Al exigir que los controladores interactivos solo se utilicen en elementos interactivos, esta regla ayuda a crear una experiencia más predecible y fácil de usar para todos los usuarios, y garantiza que el contenido web
-cumpla con los estándares y las mejores prácticas de
+cumpla con los estándares y las mejores prácticas de accesibilidad.
+> Para abordar el problema de controladores interactivos en elementos no interactivos, revisaremos y refactorizaremos el código para asegurar que solo los elementos diseñados para ser interactivos (como botones y enlaces) tengan controladores de eventos. Añadiremos atributos ARIA y utilizaremos elementos HTML semánticos para mejorar la accesibilidad. También verificaremos el cumplimiento de los estándares HTML usando validadores y proporcionando capacitación sobre mejores prácticas de accesibilidad. Estas acciones mejorarán la experiencia del usuario y garantizarán la accesibilidad y coherencia del contenido web.
 
