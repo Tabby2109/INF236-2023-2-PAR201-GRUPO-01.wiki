@@ -14,7 +14,9 @@ Para ello realiza una petición HTTP de tipo GET en el path /Usuario/19.506.834-
 2. HU6: Búsqueda de citas pendientes
 Este grupo de hilos testea el rendimiento de la API relacionada la HU6: _Como Jefe de Unidad, quiero con el rut de la persona se pueda buscar si tiene citas pendientes, para evitar que se reserve una hora adicional para un examen que ya esta reservado_. 
 
-Para ello realiza una petición HTTP de tipo GET en el path /Citas/21.219.902-8/Fri%20Jun%2021%202024%2023:57:41%20GMT-0400%20(hora%20est%C3%A1ndar%20de%20Chile) en el puerto 5000. Se simula la búsqueda de citas pendientes para un usuario cuyo rut es 21.219.902-8 a partir de la fecha ingresada en el segundo parámetro de ruta, Fri Jun 21 2024 23:57:41 GMT-0400 (hora estándar de Chile), el formato en el que se codifica la fecha desde el cliente en la aplicación web para ser enviado al backend.
+Para ello realiza una petición HTTP de tipo GET en el path /Citas/21.219.902-8/Fri%20Jun%2021%202024%2023:57:41%20GMT-0400%20(hora%20est%C3%A1ndar%20de%20Chile) en el puerto 5000.
+
+Se simula la búsqueda de citas pendientes para un usuario cuyo rut es 21.219.902-8 a partir de la fecha ingresada en el segundo parámetro de ruta, Fri Jun 21 2024 23:57:41 GMT-0400 (hora estándar de Chile). El anterior parámetro está así pues es el formato en el que se codifica la fecha desde el cliente en la aplicación web para ser enviado al backend.
 
 <img width="1169" alt="Tiempo Respuesta HU4" src="https://github.com/Tabby2109/INF236-2023-2-PAR201-GRUPO-01/assets/141444036/5eaece0b-369c-4f4b-9574-5a6743019127">
 
