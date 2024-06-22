@@ -34,4 +34,4 @@
 
 ![UsersCount](https://github.com/Tabby2109/INF236-2023-2-PAR201-GRUPO-01/assets/141444036/ee012b38-bcc1-416c-9704-160218117780)
 
-> Donde podemos notar que una vez cumplidos aproximadamente 13 segundos del inicio del test (inicia a las 11::), se excede el tiempo esperado de respuesta, es decir cuando se tienen
+> Donde podemos notar que una vez cumplidos aproximadamente 13 segundos del inicio del test (inicia a las 11:17:20), se excede el tiempo esperado de respuesta, es decir cuando se tienen alrededor de 150 usuarios concurrentes.
