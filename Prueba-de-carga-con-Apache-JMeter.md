@@ -16,7 +16,7 @@ Este grupo de hilos testea el rendimiento de la API relacionada la HU6: _Como Je
 
 Para ello realiza una petición HTTP de tipo GET en el path /Citas/21.219.902-8/Fri%20Jun%2021%202024%2023:57:41%20GMT-0400%20(hora%20est%C3%A1ndar%20de%20Chile) en el puerto 5000.
 
-Se simula la búsqueda de citas pendientes para un usuario cuyo rut es 21.219.902-8 a partir de la fecha ingresada en el segundo parámetro de ruta, Fri Jun 21 2024 23:57:41 GMT-0400 (hora estándar de Chile), es decir todas las citas que son posteriores a la fecha ingresada. El anterior parámetro esta así pues es el formato en el que se codifica la fecha desde el cliente en la aplicación web para ser enviado al backend.
+Se simula la búsqueda de citas pendientes para un usuario cuyo rut es 21.219.902-8 a partir de la fecha ingresada en el segundo parámetro de ruta, Fri Jun 21 2024 23:57:41 GMT-0400 (hora estándar de Chile), es decir todas las citas que son posteriores a la fecha ingresada. El anterior parámetro esta así pues es el formato que utilizamos para codificar la fecha desde el cliente en la aplicación web para ser enviado al backend.
 
 <img width="1169" alt="Tiempo Respuesta HU4" src="https://github.com/Tabby2109/INF236-2023-2-PAR201-GRUPO-01/assets/141444036/5eaece0b-369c-4f4b-9574-5a6743019127">
 
