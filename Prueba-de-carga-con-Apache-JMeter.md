@@ -1,4 +1,4 @@
-Plan de pruebas:
+# Plan de pruebas:
 
 Se desarrollaron 3 pruebas, cada una representada por un conjunto de hilos (usuarios concurrentes), donde cada uno realiza peticiones HTTP a una de las API correspondientes a las HU 4, 5, 6. 
 
