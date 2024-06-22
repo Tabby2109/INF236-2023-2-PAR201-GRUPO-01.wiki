@@ -12,12 +12,12 @@
 
 > Para ello realiza una petición HTTP de tipo GET en el path /Usuario/19.506.834-2/alex123 en el puerto 5000. Se simula el ingreso de un usuario arbitrario cuyo nombre (identificador) es 19.506.834-2 y su contraseña alex123.
 
-2. HU6: Búsqueda de citas pendientes
-Este grupo de hilos testea el rendimiento de la API relacionada la HU6: _Como Jefe de Unidad, quiero con el rut de la persona se pueda buscar si tiene citas pendientes, para evitar que se reserve una hora adicional para un examen que ya esta reservado_. 
+> 2. HU6: Búsqueda de citas pendientes
+> Este grupo de hilos testea el rendimiento de la API relacionada la HU6: _Como Jefe de Unidad, quiero con el rut de la persona se pueda buscar si tiene citas pendientes, para evitar que se reserve una hora adicional para un examen que ya esta reservado_. 
 
-Para ello realiza una petición HTTP de tipo GET en el path /Citas/21.219.902-8/Fri%20Jun%2021%202024%2023:57:41%20GMT-0400%20(hora%20est%C3%A1ndar%20de%20Chile) en el puerto 5000.
+> Para ello realiza una petición HTTP de tipo GET en el path /Citas/21.219.902-8/Fri%20Jun%2021%202024%2023:57:41%20GMT-0400%20(hora%20est%C3%A1ndar%20de%20Chile) en el puerto 5000.
 
-Se simula la búsqueda de citas pendientes para un rut 21.219.902-8 a partir de la fecha ingresada en el segundo parámetro de ruta, Fri Jun 21 2024 23:57:41 GMT-0400 (hora estándar de Chile), es decir todas las citas que son posteriores a la fecha ingresada. El anterior parámetro esta así pues es el formato que utilizamos para codificar el conjunto fecha y hora desde el cliente en la aplicación web para ser enviado al backend.
+> Se simula la búsqueda de citas pendientes para un rut 21.219.902-8 a partir de la fecha ingresada en el segundo parámetro de ruta, Fri Jun 21 2024 23:57:41 GMT-0400 (hora estándar de Chile), es decir todas las citas que son posteriores a la fecha ingresada. El anterior parámetro esta así pues es el formato que utilizamos para codificar el conjunto fecha y hora desde el cliente en la aplicación web para ser enviado al backend.
 
 3. HU4: Seguridad en la información de citas.
 Este grupo de hilos testea el rendimiento de la API relacionada la HU4: _Como Jefe de unidad, quiero tener un sistema que permita visualizar citas medicas, para encargarme de la gestión de las citas que se realizan durante un día_. 
