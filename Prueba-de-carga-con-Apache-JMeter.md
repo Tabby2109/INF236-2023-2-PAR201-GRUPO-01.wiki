@@ -19,10 +19,10 @@
 
 > Se simula la búsqueda de citas pendientes para un rut 21.219.902-8 a partir de la fecha ingresada en el segundo parámetro de ruta, Fri Jun 21 2024 23:57:41 GMT-0400 (hora estándar de Chile), es decir todas las citas que son posteriores a la fecha ingresada. El anterior parámetro esta así pues es el formato que utilizamos para codificar el conjunto fecha y hora desde el cliente en la aplicación web para ser enviado al backend.
 
-3. HU4: Seguridad en la información de citas.
-Este grupo de hilos testea el rendimiento de la API relacionada la HU4: _Como Jefe de unidad, quiero tener un sistema que permita visualizar citas medicas, para encargarme de la gestión de las citas que se realizan durante un día_. 
+> **3. HU4: Seguridad en la información de citas.**
+> Este grupo de hilos testea el rendimiento de la API relacionada la HU4: _Como Jefe de unidad, quiero tener un sistema que permita visualizar citas medicas, para encargarme de la gestión de las citas que se realizan durante un día_. 
 
-Para ello realiza una petición HTTP de tipo GET en el path /Citas/2024-06-28 en el puerto 5000. Se simula la búsqueda de citas para la fecha 2024-06-28.
+> Para ello realiza una petición HTTP de tipo GET en el path /Citas/2024-06-28 en el puerto 5000. Se simula la búsqueda de citas para la fecha 2024-06-28.
 
 <img width="1169" alt="Tiempo Respuesta HU4" src="https://github.com/Tabby2109/INF236-2023-2-PAR201-GRUPO-01/assets/141444036/5eaece0b-369c-4f4b-9574-5a6743019127">
 
