@@ -14,7 +14,7 @@
 
 
 # Problema con Evite elementos interactivos no nativos. Si no es posible utilizar
-HTML nativo, agregue una función adecuada y soporte para tabulación, mouse, teclado y entradas táctiles a un elemento de contenido interactivo.
+HTML nativo, agregue una función adecuada y soporte para tabulación, mouse, teclado y entradas táctiles a un elemento de contenido interactivo (app.js).
 
 > ![falla2](https://github.com/Tabby2109/INF236-2023-2-PAR201-GRUPO-01/assets/119150243/b85f3577-741d-4c6b-9f79-0e050b03e088)
 
