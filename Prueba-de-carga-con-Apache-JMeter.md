@@ -1,5 +1,5 @@
 Plan de pruebas:
-Se desarrollaron 3 pruebas, cada una representada por un conjunto de hilos (usuarios concurrentes) cada uno realizando peticiones HTTP a una de las API correspondientes a las HU 4, 5, 6. 
+Se desarrollaron 3 pruebas, cada una representada por un conjunto de hilos (usuarios concurrentes), donde cada uno realizando peticiones HTTP a una de las API correspondientes a las HU 4, 5, 6. 
 
 Los nombres de los grupos de hilos son los siguientes:
 
