@@ -21,7 +21,7 @@ Se simula la búsqueda de citas pendientes para un rut 21.219.902-8 a partir de 
 3. HU4: Seguridad en la información de citas.
 Este grupo de hilos testea el rendimiento de la API relacionada la HU5: _Como Médico Imageneólogo, quiero un autentificador para evitar que cualquiera pueda ingresar al sistema_. 
 
-Para ello realiza una petición HTTP de tipo GET en el path /Usuario/19.506.834-2/alex123 en el puerto 5000. Se simula el ingreso de un usuario arbitrario cuyo nombre (identificador) es 19.506.834-2 y su contraseña alex123.
+Para ello realiza una petición HTTP de tipo GET en el path /Citas/2024-06-28 en el puerto 5000. Se simula el ingreso de un usuario arbitrario cuyo nombre (identificador) es 19.506.834-2 y su contraseña alex123.
 
 <img width="1169" alt="Tiempo Respuesta HU4" src="https://github.com/Tabby2109/INF236-2023-2-PAR201-GRUPO-01/assets/141444036/5eaece0b-369c-4f4b-9574-5a6743019127">
 
