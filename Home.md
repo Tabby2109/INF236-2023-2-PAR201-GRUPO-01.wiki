@@ -19,7 +19,7 @@
 > * [Evaluación de Arquitectura](Evaluación-de-Arquitectura)
 > * [Iteración de HUs](Iteración-de-HUs)
 > * [Inspections](Inspections)
-> * [Prueba de carga con Apache JMeter] (Prueba-de-carga-con-Apache-JMeter)
+> * [Prueba de carga con Apache JMeter](Prueba-de-carga-con-Apache-JMeter)
 
 ***
 
