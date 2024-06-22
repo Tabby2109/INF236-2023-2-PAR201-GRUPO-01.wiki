@@ -1,7 +1,8 @@
 Plan de pruebas:
-Se desarrollaron 3 pruebas, cada una representada por un conjunto de hilos (usuarios concurrentes), donde cada uno realizando peticiones HTTP a una de las API correspondientes a las HU 4, 5, 6. 
+Se desarrollaron 3 pruebas, cada una representada por un conjunto de hilos (usuarios concurrentes), donde cada uno realiza peticiones HTTP a una de las API correspondientes a las HU 4, 5, 6. 
+Para testear el rendimiento se utilizaron los grupos de hilos de tipo Ultimate Thread Group, los cuales van incrementando de forma gradual el número de usuarios concurrentes en un determinado intervalo de tiempo. En este caso, se configuró para todas las pruebas que el número de usuarios concurrentes llegará hasta 1000 en un intervalo de tiempo de 60 segundos. 
 
-Los nombres de los grupos de hilos son los siguientes:
+Los grupos de pruebas (grupos de hilos) son los siguientes:
 
 1. HU5: Seguridad en la información de citas.
 Este grupo de hilos testea el rendimiento de la API relacionada la HU5
