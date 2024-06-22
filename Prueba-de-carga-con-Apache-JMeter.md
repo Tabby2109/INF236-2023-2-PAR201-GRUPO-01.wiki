@@ -2,7 +2,7 @@
 
 > Se desarrollaron 3 pruebas, cada una representada por un conjunto de hilos (usuarios concurrentes), donde cada uno realiza peticiones HTTP a una de las API correspondientes a las HU 4, 5, 6.
 
-> Para testear el rendimiento se utilizaron los grupos de hilos de tipo Ultimate Thread Group, los cuales van incrementando de forma gradual el número de usuarios concurrentes en un determinado intervalo de tiempo. En este caso, se configuró para todas las pruebas que el número de usuarios concurrentes llegará hasta 1000 en un intervalo de tiempo de 60 segundos. 
+> Para testear el rendimiento se utilizaron los grupos de hilos de tipo Ultimate Thread Group, los cuales van incrementando de forma gradual el número de usuarios concurrentes en un determinado intervalo de tiempo. En este caso, se configuró para todas las pruebas que el número de usuarios concurrentes llegará hasta 1000 en un intervalo de tiempo de 60 segundos. El tiempo esperado de respuesta para cada una de éstas pruebas es de máximo 1 segundo.
 
 > Los grupos de pruebas (grupos de hilos) son los siguientes:
 
@@ -28,7 +28,10 @@
 
 > Para ello realiza una petición HTTP de tipo GET en el path /Citas/2024-06-28 en el puerto 5000. Se simula la búsqueda de citas para la fecha 2024-06-28.
 
+> La prueba que fue ejecutada es la correspondiente a la HU4, pues se espera que sea una de las funcionalidades del sistema más usadas en una puesta en marcha del sistema. Los resultados obtenidos son los siguientes:
+
 <img width="1169" alt="Tiempo Respuesta HU4" src="https://github.com/Tabby2109/INF236-2023-2-PAR201-GRUPO-01/assets/141444036/5eaece0b-369c-4f4b-9574-5a6743019127">
 
-
 ![UsersCount](https://github.com/Tabby2109/INF236-2023-2-PAR201-GRUPO-01/assets/141444036/ee012b38-bcc1-416c-9704-160218117780)
+
+> Donde podemos notar que una vez cumplidos aproximadamente 13 segundos del inicio del test, se excede el tiempo esperado de respuesta, es decir cuando se tienen
