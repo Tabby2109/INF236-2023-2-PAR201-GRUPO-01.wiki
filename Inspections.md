@@ -1,4 +1,5 @@
-# problema encontrado en inspección en reservas:
+# Problema con 'rut' en validacion de accesorios (registro.js)
+
 > ![rutfalla](https://github.com/Tabby2109/INF236-2023-2-PAR201-GRUPO-01/assets/119150243/996f16c4-b2b4-4154-b60d-25f483ded183)
 > ![rut](https://github.com/Tabby2109/INF236-2023-2-PAR201-GRUPO-01/assets/119150243/9bbb50a7-b6d1-411d-9c9f-7c1a65a4e57c)
 
