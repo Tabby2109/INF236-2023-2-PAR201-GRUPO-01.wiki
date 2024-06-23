@@ -31,3 +31,7 @@ Al exigir que los controladores interactivos solo se utilicen en elementos inter
 cumpla con los estándares y las mejores prácticas de accesibilidad.
 > Para abordar el problema de controladores interactivos en elementos no interactivos, revisaremos y refactorizaremos el código para asegurar que solo los elementos diseñados para ser interactivos (como botones y enlaces) tengan controladores de eventos. Añadiremos atributos ARIA y utilizaremos elementos HTML semánticos para mejorar la accesibilidad. También verificaremos el cumplimiento de los estándares HTML usando validadores y proporcionando capacitación sobre mejores prácticas de accesibilidad. Estas acciones mejorarán la experiencia del usuario y garantizarán la accesibilidad y coherencia del contenido web.
 
+> En especifico se reemplazaron los dic con clase clickeable y manejadores onClick a fovor the "button" con la misma clase. Esto permite que los elementos nativos sean interactivos y asegura accesibilidad
+![pass2](https://github.com/Tabby2109/INF236-2023-2-PAR201-GRUPO-01/assets/115563015/dd593155-a783-4820-885a-cdd6636fa353)
+
+
