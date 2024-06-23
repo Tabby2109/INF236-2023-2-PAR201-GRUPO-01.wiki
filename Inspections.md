@@ -9,6 +9,7 @@
 
 > Para abordar la falta de seguridad y claridad de tipos al pasar accesorios (props) en JavaScript, utilizaremos PropTypes de React. Estas acciones aumentarán la robustez y claridad de los componentes, facilitando su uso correcto y reduciendo errores.
 
+> En particular se importo Prototypes y se uso este para el componente reserva
 
 ***
 
