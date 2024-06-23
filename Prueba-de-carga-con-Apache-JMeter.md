@@ -40,4 +40,4 @@
 
 > Para mejorar lo anterior se debería optimizar la API que gestiona la anterior petición HTTP, por ejemplo con la implementación de índices en la base de datos para mejorar los tiempos de búsqueda y con ello los tiempos de respuesta de cada petición, o en un escenario más ambicioso, se podría mejorar los recursos de hardware del servidor.
 
-> Para mayor detalle, revisar el archivo [Test.jmx](https://github.com/Tabby2109/INF236-2023-2-PAR201-GRUPO-01/blob/main/loadtest/Tests.jmx).
+> Para mayor detalle, revisar el archivo [Test.jmx](https://github.com/Tabby2109/INF236-2023-2-PAR201-GRUPO-01/blob/main/loadtest/Tests.jmx), el cual fue usado para crear las 3 pruebas y la ejecución de una de éstas.
