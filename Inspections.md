@@ -9,7 +9,9 @@
 
 > Para abordar la falta de seguridad y claridad de tipos al pasar accesorios (props) en JavaScript, utilizaremos PropTypes de React. Estas acciones aumentarán la robustez y claridad de los componentes, facilitando su uso correcto y reduciendo errores.
 
-> En particular se importo Prototypes y se uso este para el componente reserva
+> En particular se importo Proptypes y se u añadio la definicion de Proptypes al componente reserva, lo cual nos permite verificar dinamicamente las propiedades de nuestros componentes. Facilitando la deteccion errores y garantiza que el componente se utilice correcta.
+![pass1](https://github.com/Tabby2109/INF236-2023-2-PAR201-GRUPO-01/assets/115563015/4cd44f9d-8be3-4b8b-a496-61ba42d65d4a)
+
 
 ***
 
