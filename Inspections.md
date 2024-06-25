@@ -33,4 +33,4 @@ cumpla con los estándares y las mejores prácticas de accesibilidad.
 > En especifico se reemplazaron los div con clase clickeable y manejadores onClick a favor the "button" con la misma clase. Esto permite que los elementos nativos sean interactivos y asegura accesibilidad.
 ![pass2](https://github.com/Tabby2109/INF236-2023-2-PAR201-GRUPO-01/assets/115563015/dd593155-a783-4820-885a-cdd6636fa353)
 
-> Material adicional se encuentra en [Inspections]()
+> Material adicional se encuentra en [Inspections](https://github.com/Tabby2109/INF236-2023-2-PAR201-GRUPO-01/tree/main/inspections)
