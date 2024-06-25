@@ -9,7 +9,7 @@
 
 > Para abordar la falta de seguridad y claridad de tipos al pasar accesorios (props) en JavaScript, utilizaremos PropTypes de React. Estas acciones aumentarán la robustez y claridad de los componentes, facilitando su uso correcto y reduciendo errores.
 
-> En particular se importo Proptypes y se u añadio la definicion de Proptypes al componente reserva, lo cual nos permite verificar dinamicamente las propiedades de nuestros componentes. Facilitando la deteccion errores y garantiza que el componente se utilice correcta.
+> En particular se importó Proptypes y se añadió la definición de Proptypes al componente reserva, lo cual nos permite verificar dinámicamente las propiedades de nuestros componentes. Facilitando la detección de errores y garantizando que el componente se utilice de forma correcta.
 ![pass1](https://github.com/Tabby2109/INF236-2023-2-PAR201-GRUPO-01/assets/115563015/4cd44f9d-8be3-4b8b-a496-61ba42d65d4a)
 
 
@@ -31,7 +31,7 @@ Al exigir que los controladores interactivos solo se utilicen en elementos inter
 cumpla con los estándares y las mejores prácticas de accesibilidad.
 > Para abordar el problema de controladores interactivos en elementos no interactivos, revisaremos y refactorizaremos el código para asegurar que solo los elementos diseñados para ser interactivos (como botones y enlaces) tengan controladores de eventos. Añadiremos atributos ARIA y utilizaremos elementos HTML semánticos para mejorar la accesibilidad. También verificaremos el cumplimiento de los estándares HTML usando validadores y proporcionando capacitación sobre mejores prácticas de accesibilidad. Estas acciones mejorarán la experiencia del usuario y garantizarán la accesibilidad y coherencia del contenido web.
 
-> En especifico se reemplazaron los dic con clase clickeable y manejadores onClick a fovor the "button" con la misma clase. Esto permite que los elementos nativos sean interactivos y asegura accesibilidad
+> En especifico se reemplazaron los div con clase clickeable y manejadores onClick a favor the "button" con la misma clase. Esto permite que los elementos nativos sean interactivos y asegura accesibilidad.
 ![pass2](https://github.com/Tabby2109/INF236-2023-2-PAR201-GRUPO-01/assets/115563015/dd593155-a783-4820-885a-cdd6636fa353)
 
 
