@@ -12,7 +12,6 @@
 > En particular se importó Proptypes y se añadió la definición de Proptypes al componente reserva, lo cual nos permite verificar dinámicamente las propiedades de nuestros componentes. Facilitando la detección de errores y garantizando que el componente se utilice de forma correcta.
 ![pass1](https://github.com/Tabby2109/INF236-2023-2-PAR201-GRUPO-01/assets/115563015/4cd44f9d-8be3-4b8b-a496-61ba42d65d4a)
 
-
 ***
 
 
@@ -34,4 +33,4 @@ cumpla con los estándares y las mejores prácticas de accesibilidad.
 > En especifico se reemplazaron los div con clase clickeable y manejadores onClick a favor the "button" con la misma clase. Esto permite que los elementos nativos sean interactivos y asegura accesibilidad.
 ![pass2](https://github.com/Tabby2109/INF236-2023-2-PAR201-GRUPO-01/assets/115563015/dd593155-a783-4820-885a-cdd6636fa353)
 
-
+> Material adicional se encuentra en [Inspections]()
